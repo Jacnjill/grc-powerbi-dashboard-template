@@ -1,0 +1,18 @@
+# Internal Audit Planner sample data
+
+These files are **fictional sample data and templates** for the Internal Audit Planner. They describe a made-up organisation, Example Org, with entities HQ (UK), Entity FR, Entity DE and Entity ES. They are not from a real organisation and must not be used as live evidence. Every row in the workbook and CSVs is flagged `Fictional sample`.
+
+| File | Contents |
+| --- | --- |
+| `Internal_Audit_Plan_SAMPLE.xlsx` | Three tabs: Plan (116 clause and Annex A rows), Calendar (control-months for 2027), and Key |
+| `plan.csv` | CSV copy of the Plan tab |
+| `calendar.csv` | CSV copy of the Calendar tab |
+| `Internal_Audit_Report_TEMPLATE.docx` | Generic control-based audit report, with placeholder fields |
+| `Internal_Audit_Process_TEMPLATE.docx` | Generic internal audit process, with placeholder fields |
+
+Regenerate from the repository root with:
+
+```bash
+pip install -r scripts/requirements.txt
+python3 scripts/generate_internal_audit_plan.py
+```

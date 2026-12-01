@@ -90,4 +90,11 @@ nav:
   - Risk-candidate rules: 04-risk-candidate-rules.md
   - Theme and style: 05-theme-and-style.md
   - Build checklist: 06-build-checklist.md
+  - Internal Audit Planner:
+      - Overview: internal-audit-planner/index.md
+      - Method: internal-audit-planner/method.md
+      - How to use the template: internal-audit-planner/how-to-use.md
+      - Audit template and process: internal-audit-planner/template-and-process.md
+      - Sample plan: internal-audit-planner/sample-plan.md
+      - Downloads: internal-audit-planner/downloads.md
   - Downloads: downloads.md

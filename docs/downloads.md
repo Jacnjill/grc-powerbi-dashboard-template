@@ -54,3 +54,24 @@ Copy these into blank queries in Power BI Desktop after creating the parameters.
 | [08-risk-themes.m](downloads/powerquery/08-risk-themes.m) | Dim Risk Theme |
 
 The same files live in [`powerquery/`](https://github.com/Jacnjill/grc-powerbi-dashboard-template/tree/main/powerquery) in the repository.
+
+
+## Internal Audit Planner
+
+A control-based ISO/IEC 27001:2022 audit plan for a fictional Example Org, plus generic Word templates. See the [Internal Audit Planner](internal-audit-planner/index.md) section for the method and a walkthrough. These files are **fictional** and must not be used as live evidence.
+
+Site links and [raw GitHub URLs](internal-audit-planner/downloads.md) are also listed on the planner downloads page.
+
+| File | Description | Raw GitHub URL |
+| --- | --- | --- |
+| [Internal_Audit_Plan_SAMPLE.xlsx](downloads/Internal_Audit_Plan_SAMPLE.xlsx) | Plan, Calendar and Key tabs (116 fictional rows) | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Plan_SAMPLE.xlsx](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Plan_SAMPLE.xlsx) |
+| [plan.csv](downloads/plan.csv) | CSV copy of the Plan tab | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/plan.csv](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/plan.csv) |
+| [calendar.csv](downloads/calendar.csv) | CSV copy of the Calendar tab | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/calendar.csv](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/calendar.csv) |
+| [Internal_Audit_Report_TEMPLATE.docx](downloads/Internal_Audit_Report_TEMPLATE.docx) | Generic control-based audit report template | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Report_TEMPLATE.docx](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Report_TEMPLATE.docx) |
+| [Internal_Audit_Process_TEMPLATE.docx](downloads/Internal_Audit_Process_TEMPLATE.docx) | Generic internal audit process template | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Process_TEMPLATE.docx](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Process_TEMPLATE.docx) |
+| [generate_internal_audit_plan.py](downloads/generate_internal_audit_plan.py) | Regenerates the planner workbook, CSVs and Word templates | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/scripts/generate_internal_audit_plan.py](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/scripts/generate_internal_audit_plan.py) |
+
+```bash
+pip install -r scripts/requirements.txt
+python3 scripts/generate_internal_audit_plan.py
+```

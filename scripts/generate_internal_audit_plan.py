@@ -1,0 +1,1312 @@
+#!/usr/bin/env python3
+"""Generate the fictional Internal Audit Planner sample workbook, CSVs and Word templates.
+
+All rows are flagged "Fictional sample". Nothing in this file is live evidence
+or a real organisation. Re-run from the repository root:
+
+    python3 scripts/generate_internal_audit_plan.py
+"""
+
+from __future__ import annotations
+
+import csv
+from collections import Counter
+from pathlib import Path
+
+from docx import Document
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.shared import Cm, Pt, RGBColor
+from openpyxl import Workbook
+from openpyxl.formatting.rule import FormulaRule
+from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+from openpyxl.utils import get_column_letter
+from openpyxl.workbook.properties import CalcProperties
+from openpyxl.worksheet.datavalidation import DataValidation
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT_DIR = ROOT / "sample-data" / "internal-audit-planner"
+OUT_XLSX = OUT_DIR / "Internal_Audit_Plan_SAMPLE.xlsx"
+OUT_REPORT = OUT_DIR / "Internal_Audit_Report_TEMPLATE.docx"
+OUT_PROCESS = OUT_DIR / "Internal_Audit_Process_TEMPLATE.docx"
+DATA_FLAG = "Fictional sample"
+
+NAVY = "1B365D"
+NAVY_RGB = RGBColor(0x1B, 0x36, 0x5D)
+HEADER_FONT = Font(name="Calibri", bold=True, color="FFFFFF")
+HEADER_FILL = PatternFill("solid", fgColor=NAVY)
+BODY_FONT = Font(name="Calibri", size=11, color="3D4F61")
+THIN = Border(
+    left=Side(style="thin", color="D0D5DA"),
+    right=Side(style="thin", color="D0D5DA"),
+    top=Side(style="thin", color="D0D5DA"),
+    bottom=Side(style="thin", color="D0D5DA"),
+)
+WRAP = Alignment(vertical="center", wrap_text=True)
+LEFT = Alignment(vertical="center", horizontal="left", wrap_text=True)
+CENTRE = Alignment(vertical="center", horizontal="center")
+HIGH_FILL = PatternFill("solid", fgColor="F4C7C3")
+MEDIUM_FILL = PatternFill("solid", fgColor="FCE8B2")
+STANDARD_FILL = PatternFill("solid", fgColor="C8E6C9")
+X_FILL = PatternFill("solid", fgColor="1B365D")
+X_FONT = Font(name="Calibri", size=11, color="FFFFFF", bold=True)
+
+MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep"]
+STATUS_PLANNED = "Planned"
+STATUS_LATER = "Scheduled in later year"
+STATUS_VALUES = "Planned,In progress,Complete,Deferred,Cancelled,Scheduled in later year"
+
+# Operation: Central = tested once at HQ (UK); Local = tested at every entity
+# in the same month (remote where possible); Physical = tested on site during
+# the planned visit months.
+CENTRAL = "Central"
+LOCAL = "Local"
+PHYSICAL = "Physical"
+
+# ISO/IEC 27001:2022 clauses (4.1-10.2) and Annex A controls (A.5.1-A.8.34).
+# operation is a planning assumption for the sample, not a live Statement of Applicability.
+CATALOGUE: list[tuple[str, str, str, str]] = [
+    ("4.1", "Understanding the organisation and its context", "Clause", CENTRAL),
+    ("4.2", "Understanding the needs and expectations of interested parties", "Clause", CENTRAL),
+    ("4.3", "Determining the scope of the ISMS", "Clause", CENTRAL),
+    ("4.4", "Information security management system", "Clause", CENTRAL),
+    ("5.1", "Leadership and commitment", "Clause", CENTRAL),
+    ("5.2", "Policy", "Clause", CENTRAL),
+    ("5.3", "Organisational roles, responsibilities and authorities", "Clause", CENTRAL),
+    ("6.1", "Actions to address risks and opportunities", "Clause", CENTRAL),
+    ("6.2", "Information security objectives and planning to achieve them", "Clause", CENTRAL),
+    ("6.3", "Planning of changes", "Clause", CENTRAL),
+    ("7.1", "Resources", "Clause", CENTRAL),
+    ("7.2", "Competence", "Clause", CENTRAL),
+    ("7.3", "Awareness", "Clause", CENTRAL),
+    ("7.4", "Communication", "Clause", CENTRAL),
+    ("7.5", "Documented information", "Clause", CENTRAL),
+    ("8.1", "Operational planning and control", "Clause", CENTRAL),
+    ("8.2", "Information security risk assessment", "Clause", CENTRAL),
+    ("8.3", "Information security risk treatment", "Clause", CENTRAL),
+    ("9.1", "Monitoring, measurement, analysis and evaluation", "Clause", CENTRAL),
+    ("9.2", "Internal audit", "Clause", CENTRAL),
+    ("9.3", "Management review", "Clause", CENTRAL),
+    ("10.1", "Continual improvement", "Clause", CENTRAL),
+    ("10.2", "Nonconformity and corrective action", "Clause", CENTRAL),
+    ("A.5.1", "Policies for information security", "Organisational", CENTRAL),
+    ("A.5.2", "Information security roles and responsibilities", "Organisational", CENTRAL),
+    ("A.5.3", "Segregation of duties", "Organisational", CENTRAL),
+    ("A.5.4", "Management responsibilities", "Organisational", CENTRAL),
+    ("A.5.5", "Contact with authorities", "Organisational", CENTRAL),
+    ("A.5.6", "Contact with special interest groups", "Organisational", CENTRAL),
+    ("A.5.7", "Threat intelligence", "Organisational", CENTRAL),
+    ("A.5.8", "Information security in project management", "Organisational", CENTRAL),
+    ("A.5.9", "Inventory of information and other associated assets", "Organisational", LOCAL),
+    ("A.5.10", "Acceptable use of information and other associated assets", "Organisational", LOCAL),
+    ("A.5.11", "Return of assets", "Organisational", LOCAL),
+    ("A.5.12", "Classification of information", "Organisational", LOCAL),
+    ("A.5.13", "Labelling of information", "Organisational", LOCAL),
+    ("A.5.14", "Information transfer", "Organisational", CENTRAL),
+    ("A.5.15", "Access control", "Organisational", LOCAL),
+    ("A.5.16", "Identity management", "Organisational", LOCAL),
+    ("A.5.17", "Authentication information", "Organisational", LOCAL),
+    ("A.5.18", "Access rights", "Organisational", LOCAL),
+    ("A.5.19", "Information security in supplier relationships", "Organisational", LOCAL),
+    ("A.5.20", "Addressing information security within supplier agreements", "Organisational", LOCAL),
+    ("A.5.21", "Managing information security in the ICT supply chain", "Organisational", LOCAL),
+    ("A.5.22", "Monitoring, review and change management of supplier services", "Organisational", LOCAL),
+    ("A.5.23", "Information security for use of cloud services", "Organisational", CENTRAL),
+    ("A.5.24", "Information security incident management planning and preparation", "Organisational", LOCAL),
+    ("A.5.25", "Assessment and decision on information security events", "Organisational", CENTRAL),
+    ("A.5.26", "Response to information security incidents", "Organisational", LOCAL),
+    ("A.5.27", "Learning from information security incidents", "Organisational", CENTRAL),
+    ("A.5.28", "Collection of evidence", "Organisational", CENTRAL),
+    ("A.5.29", "Information security during disruption", "Organisational", CENTRAL),
+    ("A.5.30", "ICT readiness for business continuity", "Organisational", CENTRAL),
+    ("A.5.31", "Legal, statutory, regulatory and contractual requirements", "Organisational", LOCAL),
+    ("A.5.32", "Intellectual property rights", "Organisational", LOCAL),
+    ("A.5.33", "Protection of records", "Organisational", LOCAL),
+    ("A.5.34", "Privacy and protection of PII", "Organisational", LOCAL),
+    ("A.5.35", "Independent review of information security", "Organisational", CENTRAL),
+    ("A.5.36", "Compliance with policies, rules and standards for information security", "Organisational", CENTRAL),
+    ("A.5.37", "Documented operating procedures", "Organisational", CENTRAL),
+    ("A.6.1", "Screening", "People", LOCAL),
+    ("A.6.2", "Terms and conditions of employment", "People", LOCAL),
+    ("A.6.3", "Information security awareness, education and training", "People", LOCAL),
+    ("A.6.4", "Disciplinary process", "People", LOCAL),
+    ("A.6.5", "Responsibilities after termination or change of employment", "People", LOCAL),
+    ("A.6.6", "Confidentiality or non-disclosure agreements", "People", LOCAL),
+    ("A.6.7", "Remote working", "People", LOCAL),
+    ("A.6.8", "Information security event reporting", "People", LOCAL),
+    ("A.7.1", "Physical security perimeters", "Physical", PHYSICAL),
+    ("A.7.2", "Physical entry", "Physical", PHYSICAL),
+    ("A.7.3", "Securing offices, rooms and facilities", "Physical", PHYSICAL),
+    ("A.7.4", "Physical security monitoring", "Physical", PHYSICAL),
+    ("A.7.5", "Protecting against physical and environmental threats", "Physical", PHYSICAL),
+    ("A.7.6", "Working in secure areas", "Physical", PHYSICAL),
+    ("A.7.7", "Clear desk and clear screen", "Physical", PHYSICAL),
+    ("A.7.8", "Equipment siting and protection", "Physical", PHYSICAL),
+    ("A.7.9", "Security of assets off-premises", "Physical", PHYSICAL),
+    ("A.7.10", "Storage media", "Physical", PHYSICAL),
+    ("A.7.11", "Supporting utilities", "Physical", PHYSICAL),
+    ("A.7.12", "Cabling security", "Physical", PHYSICAL),
+    ("A.7.13", "Equipment maintenance", "Physical", PHYSICAL),
+    ("A.7.14", "Secure disposal or re-use of equipment", "Physical", PHYSICAL),
+    ("A.8.1", "User endpoint devices", "Technological", LOCAL),
+    ("A.8.2", "Privileged access rights", "Technological", CENTRAL),
+    ("A.8.3", "Information access restriction", "Technological", CENTRAL),
+    ("A.8.4", "Access to source code", "Technological", CENTRAL),
+    ("A.8.5", "Secure authentication", "Technological", CENTRAL),
+    ("A.8.6", "Capacity management", "Technological", CENTRAL),
+    ("A.8.7", "Protection against malware", "Technological", CENTRAL),
+    ("A.8.8", "Management of technical vulnerabilities", "Technological", CENTRAL),
+    ("A.8.9", "Configuration management", "Technological", LOCAL),
+    ("A.8.10", "Information deletion", "Technological", LOCAL),
+    ("A.8.11", "Data masking", "Technological", LOCAL),
+    ("A.8.12", "Data leakage prevention", "Technological", LOCAL),
+    ("A.8.13", "Information backup", "Technological", CENTRAL),
+    ("A.8.14", "Redundancy of information processing facilities", "Technological", CENTRAL),
+    ("A.8.15", "Logging", "Technological", CENTRAL),
+    ("A.8.16", "Monitoring activities", "Technological", CENTRAL),
+    ("A.8.17", "Clock synchronisation", "Technological", CENTRAL),
+    ("A.8.18", "Use of privileged utility programs", "Technological", CENTRAL),
+    ("A.8.19", "Installation of software on operational systems", "Technological", CENTRAL),
+    ("A.8.20", "Networks security", "Technological", LOCAL),
+    ("A.8.21", "Security of network services", "Technological", CENTRAL),
+    ("A.8.22", "Segregation of networks", "Technological", CENTRAL),
+    ("A.8.23", "Web filtering", "Technological", CENTRAL),
+    ("A.8.24", "Use of cryptography", "Technological", CENTRAL),
+    ("A.8.25", "Secure development life cycle", "Technological", CENTRAL),
+    ("A.8.26", "Application security requirements", "Technological", CENTRAL),
+    ("A.8.27", "Secure system architecture and engineering principles", "Technological", CENTRAL),
+    ("A.8.28", "Secure coding", "Technological", CENTRAL),
+    ("A.8.29", "Security testing in development and acceptance", "Technological", CENTRAL),
+    ("A.8.30", "Outsourced development", "Technological", CENTRAL),
+    ("A.8.31", "Separation of development, test and production environments", "Technological", CENTRAL),
+    ("A.8.32", "Change management", "Technological", CENTRAL),
+    ("A.8.33", "Test information", "Technological", CENTRAL),
+    ("A.8.34", "Protection of information systems during audit testing", "Technological", CENTRAL),
+]
+
+# Fictional sample drivers for Example Org. Codes such as F-001 are sample
+# finding identifiers, not live references. The highest tier on a control wins.
+DRIVERS: dict[str, list[tuple[str, str]]] = {
+    "5.3": [("high", "Open minor NC F-018: role matrix not updated after a reorganisation.")],
+    "6.1": [("high", "2025 planning audit report was never issued (sample gap F-006).")],
+    "6.2": [("high", "Covered by the unissued 2025 planning report (F-006); objectives not re-tested.")],
+    "6.3": [("high", "Covered by the unissued 2025 planning report (F-006); change-planning not re-tested.")],
+    "7.3": [("high", "Awareness audit scheduled in 2026 was deferred and not re-booked (F-011).")],
+    "9.2": [("high", "Previous internal audit of the programme ran late; place 9.2 first in the year.")],
+    "10.1": [("high", "Several findings (F-025, F-028) were closed pending re-test next cycle.")],
+    "10.2": [("high", "Open CAPA ageing: two minor NCs already past their six-month target (F-018, F-021).")],
+    "A.5.9": [("high", "Asset inventory audit deferred in 2026 during a platform migration (F-004).")],
+    "A.5.10": [("high", "Linked to the deferred asset inventory audit (F-004); acceptable-use exceptions unreviewed.")],
+    "A.5.11": [("high", "Linked to the deferred asset inventory audit (F-004); leaver return-of-asset checks incomplete.")],
+    "A.5.12": [("high", "Open minor NC F-014: classification not applied to a shared workspace in Entity ES.")],
+    "A.5.13": [("high", "Outstanding audit trail F-017: labelling standard not rolled out in Entity FR.")],
+    "A.5.15": [("high", "Outstanding audit trail F-030: joiner access profiles still provisioned from a legacy list.")],
+    "A.5.16": [("high", "Outstanding audit trail F-030: identity records for contractors not complete.")],
+    "A.5.18": [("high", "Open minor NC F-032: access for a leaver in Entity DE remained active for 11 days.")],
+    "A.5.19": [("high", "Finding F-025 closed pending re-test: supplier due-diligence questionnaire not applied consistently.")],
+    "A.5.20": [("high", "Outstanding audit trail F-002: two Entity FR contracts missing a right-to-audit clause.")],
+    "A.5.23": [("high", "Repeat OFIs F-022 and F-023, and sample maturity rated 2 (Documented).")],
+    "A.5.30": [("high", "Outstanding audit trail F-007: annual recovery test overdue since the previous cycle.")],
+    "A.5.31": [("high", "Persistent OFI F-027 open more than 90 days: register of applicable requirements incomplete.")],
+    "A.5.33": [("high", "Outstanding audit trail F-011: records retention not evidenced for a legal hold store.")],
+    "A.5.34": [("high", "Open minor NC F-012: retention schedule not applied to a shared mailbox containing PII.")],
+    "A.5.36": [("high", "Never audited in the previous cycle; no SoA exclusion recorded in the sample.")],
+    "A.6.3": [("high", "Awareness audit deferred with clause 7.3 (F-011); completion rates uneven across entities.")],
+    "A.7.2": [("high", "Open minor NC F-003: visitor log incomplete for two days at Entity DE.")],
+    "A.7.3": [("high", "Open observation cluster F-035: secure-room door closer failed twice at HQ (UK).")],
+    "A.7.4": [("high", "Open minor NC F-009: CCTV retention at HQ (UK) shorter than the stated period.")],
+    "A.7.5": [("high", "Open minor NC F-036: flood sensor in an HQ comms room not included in the maintenance plan.")],
+    "A.7.8": [("high", "Repeat observations F-037: cabinets left unlocked during a previous HQ walk-round.")],
+    "A.7.13": [("high", "Outstanding audit trail F-016: maintenance records missing for a UPS at Entity ES.")],
+    "A.8.1": [("high", "Linked to deferred asset work (F-004); endpoint inventory out of date in Entity FR.")],
+    "A.8.2": [("high", "Open minor NC F-001: standing privileged accounts not reviewed in the last quarter.")],
+    "A.8.8": [("high", "Open minor NC F-033: patch SLA breached for 14 high-severity items.")],
+    "A.8.9": [("high", "Open minor NC F-019: configuration baselines not applied to a newly built server class.")],
+    "A.8.10": [("high", "Outstanding audit trail F-011: deletion process not evidenced for a retired file share.")],
+    "A.8.11": [("high", "Finding F-028 closed pending re-test: data-masking rule not applied in a lower environment.")],
+    "A.8.12": [("high", "Sample maturity rated 2, with open OFI F-029 on egress monitoring coverage.")],
+    "A.8.13": [("high", "Outstanding audit trail F-015: restore test evidence not retained for one critical system.")],
+    "A.8.15": [("high", "Open minor NC F-021: SIEM coverage gap for a business application in Entity ES.")],
+    "A.8.20": [("high", "Open observation F-034: guest wireless segmentation not verified at Entity FR.")],
+    "A.8.24": [("high", "Sample maturity rated 2; OFI F-026 on key-rotation records.")],
+    "4.1": [("medium", "Last tested two years ago; context register has been updated since.")],
+    "4.2": [("medium", "Observation F-040: interested-party list missing one regulator contact.")],
+    "4.3": [("medium", "Scope statement last tested two years ago; confirm all four entities remain in scope.")],
+    "4.4": [("medium", "ISMS process map last tested two years ago.")],
+    "5.1": [("medium", "Leadership evidence last sampled two years ago at HQ; local entities only partly covered.")],
+    "5.2": [("medium", "Observation F-013: policy review slipped by one quarter, since completed.")],
+    "7.1": [("medium", "Resourcing of the ISMS last tested two years ago.")],
+    "7.2": [("medium", "Observation F-041: competence records incomplete for two new internal auditors.")],
+    "7.4": [("medium", "Internal communication process last tested two years ago.")],
+    "7.5": [("medium", "Repeat observations F-042 and F-043 on document version control.")],
+    "8.1": [("medium", "Operational planning last tested only once in the previous cycle.")],
+    "8.2": [("medium", "Risk assessment method last tested only once; treat as a core clause (annual recommended).")],
+    "8.3": [("medium", "Risk treatment plan last tested only once; treat as a core clause (annual recommended).")],
+    "9.1": [("medium", "Monitoring measures last tested only once; treat as a core clause (annual recommended).")],
+    "9.3": [("medium", "Management review last tested only once; treat as a core clause (annual recommended).")],
+    "A.5.2": [("medium", "OFI F-044: role descriptions do not yet mention the new AI acceptable-use rule.")],
+    "A.5.4": [("medium", "Management responsibilities last tested only once, and only at HQ.")],
+    "A.5.7": [("medium", "Threat-intelligence feed last tested only once.")],
+    "A.5.8": [("medium", "OFI F-045: project security checkpoint skipped on one small change.")],
+    "A.5.14": [("medium", "Information transfer last tested only once.")],
+    "A.5.17": [("medium", "Observation F-046: authenticator reset process documented but not recently sampled at Entity FR.")],
+    "A.5.21": [("medium", "ICT supply-chain monitoring last tested only once, at HQ.")],
+    "A.5.22": [("medium", "Repeat OFIs F-047 and F-048 on supplier service-review minutes.")],
+    "A.5.24": [("medium", "Incident plan last tested only once; Entity DE playbook is a year older than HQ.")],
+    "A.5.25": [("medium", "Event decision log last tested only once.")],
+    "A.5.26": [("medium", "Incident response last tested only once across the four entities.")],
+    "A.5.27": [("medium", "Lessons-learned register last tested only once.")],
+    "A.5.29": [("medium", "Security during disruption last tested only once.")],
+    "A.5.32": [("medium", "IP guidance last tested only once, and only at HQ.")],
+    "A.5.35": [("medium", "Independent review arrangements last tested only once.")],
+    "A.5.37": [("medium", "OFI F-049: two operating procedures past their review date.")],
+    "A.6.2": [("medium", "Employment terms last tested only at HQ and Entity FR.")],
+    "A.6.4": [("medium", "Disciplinary process last tested only once.")],
+    "A.6.5": [("medium", "Leaver responsibilities last tested only once; sample alongside access rights.")],
+    "A.6.7": [("medium", "Remote-working standard last tested only once, at HQ.")],
+    "A.6.8": [("medium", "Event-reporting channel last tested only once.")],
+    "A.7.1": [("medium", "Perimeter controls last tested only once in the previous cycle.")],
+    "A.7.6": [("medium", "Secure-area working rules last tested only once.")],
+    "A.7.7": [("medium", "Clear-desk results from monthly checks to be sampled at each site visit.")],
+    "A.7.9": [("medium", "Off-premises asset rules last tested only once.")],
+    "A.7.10": [("medium", "Storage-media handling last tested only once.")],
+    "A.7.11": [("medium", "Supporting utilities last tested only once.")],
+    "A.7.14": [("medium", "Disposal records last tested only once.")],
+    "A.8.3": [("medium", "Access restriction last tested only once.")],
+    "A.8.4": [("medium", "Source-code access last tested only once.")],
+    "A.8.5": [("medium", "OFI F-050: MFA bypass exceptions not reviewed in the last quarter.")],
+    "A.8.6": [("medium", "Capacity management last tested only once.")],
+    "A.8.7": [("medium", "Malware controls last tested only once.")],
+    "A.8.14": [("medium", "Redundancy arrangements last tested only once.")],
+    "A.8.16": [("medium", "Monitoring use-cases last tested only once.")],
+    "A.8.19": [("medium", "Software installation control last tested only once.")],
+    "A.8.21": [("medium", "Network service security last tested only once.")],
+    "A.8.22": [("medium", "Network segregation last tested only once.")],
+    "A.8.25": [("medium", "Observation F-051: secure SDLC checkpoint missed on one low-risk change.")],
+    "A.8.26": [("medium", "Application security requirements last tested only once.")],
+    "A.8.28": [("medium", "Secure-coding standard last tested only once.")],
+    "A.8.29": [("medium", "Security testing last tested only once.")],
+    "A.8.32": [("medium", "OFI F-052: emergency change records missing a post-implementation review.")],
+}
+
+# Sample maturity (1 Informal to 5 Continuously improving). Low maturity (<=2)
+# is itself a High-tier driver. "Not rated" is left on some rows so the column
+# is obviously a placeholder the user can overwrite.
+MATURITY: dict[str, str] = {
+    "5.3": "3", "6.1": "3", "6.2": "3", "6.3": "3", "7.3": "3", "9.2": "3",
+    "10.1": "3", "10.2": "3", "A.5.9": "3", "A.5.10": "3", "A.5.11": "3",
+    "A.5.12": "3", "A.5.13": "3", "A.5.15": "3", "A.5.16": "3", "A.5.18": "3",
+    "A.5.19": "3", "A.5.20": "3", "A.5.23": "2", "A.5.30": "3", "A.5.31": "3",
+    "A.5.33": "3", "A.5.34": "3", "A.5.36": "2", "A.6.3": "3", "A.7.2": "3",
+    "A.7.3": "3", "A.7.4": "3", "A.7.5": "3", "A.7.8": "3", "A.7.13": "3",
+    "A.8.1": "3", "A.8.2": "3", "A.8.8": "3", "A.8.9": "3", "A.8.10": "3",
+    "A.8.11": "3", "A.8.12": "2", "A.8.13": "3", "A.8.15": "3", "A.8.20": "3",
+    "A.8.24": "2", "4.2": "4", "5.2": "4", "7.2": "4", "7.5": "4", "A.5.2": "4",
+    "A.5.8": "4", "A.5.17": "4", "A.5.22": "4", "A.5.37": "4", "A.8.5": "4",
+    "A.8.25": "4", "A.8.32": "4",
+}
+
+# Forced month for non-physical 2027 work. Physical months are derived.
+FORCE_MONTH: dict[str, str] = {
+    "4.1": "Jan", "4.2": "Jan", "4.3": "Jan", "4.4": "Jan",
+    "5.1": "Jan", "5.2": "Jan", "5.3": "Jan", "9.2": "Jan",
+    "A.5.12": "Jan", "A.5.13": "Jan", "A.5.23": "Jan", "A.5.30": "Jan",
+    "A.5.36": "Jan", "A.8.2": "Jan", "A.8.8": "Jan", "A.8.24": "Jan",
+    "6.1": "Feb", "6.2": "Feb", "6.3": "Feb",
+    "7.1": "Feb", "7.2": "Feb", "7.3": "Feb", "7.4": "Feb", "7.5": "Feb",
+    "A.5.9": "Feb", "A.5.10": "Feb", "A.5.11": "Feb", "A.6.3": "Feb",
+    "A.8.1": "Feb", "A.8.10": "Feb",
+    "10.1": "Mar", "10.2": "Mar",
+    "A.5.15": "Mar", "A.5.16": "Mar", "A.5.17": "Mar", "A.5.18": "Mar",
+    "A.5.31": "Mar", "A.5.33": "Mar", "A.5.34": "Mar",
+    "A.8.15": "Mar", "A.8.20": "Mar",
+    "A.8.9": "Apr", "A.8.11": "Apr", "A.8.12": "Apr",
+    "A.5.19": "May", "A.5.20": "May", "A.5.21": "May", "A.5.22": "May",
+    "A.6.2": "Feb", "A.6.4": "Feb", "A.6.5": "Feb", "A.6.7": "Sep",
+    "A.5.24": "Jun", "A.5.26": "Jun", "A.8.13": "Jun",
+    "8.1": "Jul", "8.2": "Jul", "8.3": "Jul",
+    "9.1": "Aug", "9.3": "Aug",
+    "A.6.8": "Sep",
+}
+
+# Further 2027 placements. July and August accept Central work only.
+PREFERRED_FILL_ORDER = [
+    ("A.8.3", "Jul"), ("A.8.4", "Jul"), ("A.8.5", "Jul"), ("A.8.6", "Jul"),
+    ("A.8.7", "Jul"), ("A.8.14", "Jul"), ("A.8.16", "Jul"), ("A.8.19", "Jul"),
+    ("A.8.21", "Jul"), ("A.8.22", "Jul"),
+    ("A.5.7", "Aug"), ("A.5.8", "Aug"), ("A.5.14", "Aug"), ("A.5.25", "Aug"),
+    ("A.5.27", "Aug"), ("A.5.29", "Aug"), ("A.5.35", "Aug"),
+    ("A.8.25", "Aug"), ("A.8.26", "Aug"), ("A.8.28", "Aug"),
+    ("A.8.29", "Aug"), ("A.8.32", "Aug"),
+    ("A.5.2", "Jul"), ("A.5.4", "Jul"), ("A.5.32", "Jun"), ("A.5.37", "Apr"),
+]
+
+AUDITEE_BY_PREFIX = {
+    "4.": "ISMS owner",
+    "5.": "ISMS owner / Leadership",
+    "6.": "ISMS owner / Risk",
+    "7.": "ISMS owner / Human Resources",
+    "8.": "ISMS owner / Risk",
+    "9.": "ISMS owner",
+    "10.": "ISMS owner",
+}
+
+
+def auditee_for(cid: str, theme: str) -> str:
+    if cid.startswith("A.6"):
+        return "Human Resources (all entities)"
+    if cid.startswith("A.7"):
+        return "Facilities (all entities)"
+    if cid in {"A.5.31", "A.5.32", "A.5.33", "A.5.34"}:
+        return "Legal / Privacy (all entities)"
+    if cid in {"A.5.19", "A.5.20", "A.5.21", "A.5.22"}:
+        return "Procurement / Information Security"
+    if cid in {"A.5.24", "A.5.25", "A.5.26", "A.5.27", "A.5.28"}:
+        return "Incident management lead"
+    if cid in {"A.5.29", "A.5.30"}:
+        return "Business continuity lead"
+    if cid.startswith("A.5.9") or cid in {"A.5.10", "A.5.11"}:
+        return "IT Operations / Information Security"
+    if cid.startswith("A.8"):
+        if cid in {"A.8.25", "A.8.26", "A.8.27", "A.8.28", "A.8.29", "A.8.30", "A.8.31", "A.8.33"}:
+            return "Software delivery lead"
+        return "IT Operations / IT Security"
+    for prefix, role in AUDITEE_BY_PREFIX.items():
+        if cid.startswith(prefix):
+            return role
+    if theme == "People":
+        return "Human Resources (all entities)"
+    return "Information Security"
+
+
+def entities_for(operation: str) -> str:
+    if operation == CENTRAL:
+        return "HQ (UK) (central)"
+    if operation == LOCAL:
+        return "HQ (UK), Entity FR, Entity DE, Entity ES"
+    return "HQ (UK); Entity FR; Entity DE; Entity ES (on-site)"
+
+
+def fieldwork_for(operation: str, months: list[str]) -> str:
+    if operation == PHYSICAL:
+        bits = []
+        if "Mar" in months:
+            bits.append("Mar: HQ (UK) follow-up")
+        if "Apr" in months:
+            bits.append("Apr: Entity FR on-site")
+        if "May" in months:
+            bits.append("May: Entity ES on-site")
+        if "Jun" in months:
+            bits.append("Jun: Entity DE on-site")
+        if "Sep" in months:
+            bits.append("Sep: HQ (UK) walk-rounds")
+        return "; ".join(bits) if bits else "On-site at each entity"
+    if operation == LOCAL:
+        return "All entities, remote where possible"
+    return "HQ (UK), desk-based / remote"
+
+
+def planned_month_label(operation: str, months: list[str]) -> str:
+    if not months:
+        return "Not in 2027 (see cycle flags)"
+    if operation == PHYSICAL:
+        return fieldwork_for(operation, months)
+    return months[0]
+
+
+def tier_of(cid: str, theme: str) -> tuple[str, str, str]:
+    """Return (priority label, rationale, coverage note)."""
+    drivers = DRIVERS.get(cid, [])
+    reasons = [r for _, r in drivers]
+    maturity = MATURITY.get(cid, "")
+    if maturity and maturity.isdigit() and int(maturity) <= 2:
+        if not any("maturity rated 2" in r.lower() for r in reasons):
+            reasons.append(f"Sample CIP maturity rated {maturity} (Documented or below).")
+        level = "high"
+    elif drivers:
+        level = "high" if any(t == "high" for t, _ in drivers) else "medium"
+    else:
+        level = "standard"
+        reasons.append("Sample prior cycle: conformed, no open trail, no re-test flag.")
+
+    if level == "high":
+        label = "1 - High"
+    elif level == "medium":
+        label = "2 - Medium"
+    else:
+        label = "3 - Standard"
+
+    rationale = " ".join(reasons)
+    if level == "standard":
+        coverage = "Sample prior cycle: requirements met; no open finding or trail."
+    elif level == "high":
+        coverage = "Sample prior cycle: flagged for annual re-test (see rationale)."
+    else:
+        coverage = "Sample prior cycle: thin coverage or open OFI/observation (see rationale)."
+    return label, rationale, coverage
+
+
+def cycle_flags(cid: str, theme: str, priority: str) -> tuple[str, str]:
+    """Return (2028, 2029) flags."""
+    if priority.startswith("1"):
+        return "Y", "Y"
+    if priority.startswith("2"):
+        if cid in {"8.2", "8.3", "9.1", "9.3"}:
+            return "Y", "Y"
+        if theme in {"Clause", "Organisational"}:
+            return "", "Y"
+        return "Y", ""
+    digits = "".join(ch for ch in cid if ch.isdigit())
+    n = int(digits) if digits else 0
+    if n % 2 == 0:
+        return "Y", ""
+    return "", "Y"
+
+
+def months_for(cid: str, operation: str, priority: str, force: dict[str, str]) -> list[str]:
+    if priority.startswith("3") and cid not in force:
+        return []
+    if operation == PHYSICAL:
+        months = ["Apr", "May", "Jun", "Sep"]
+        if priority.startswith("1"):
+            months = ["Mar"] + months
+        return months
+    month = force.get(cid)
+    return [month] if month else []
+
+
+def build_rows() -> list[dict]:
+    force = dict(FORCE_MONTH)
+    force.update({cid: month for cid, month in PREFERRED_FILL_ORDER})
+
+    rows = []
+    for cid, name, theme, operation in CATALOGUE:
+        priority, rationale, coverage = tier_of(cid, theme)
+        months = months_for(cid, operation, priority, force)
+        in_2027 = bool(months)
+        y2028, y2029 = cycle_flags(cid, theme, priority)
+        maturity = MATURITY.get(cid, "Not rated")
+        status = STATUS_PLANNED if in_2027 else STATUS_LATER
+        row = {
+            "Control ID": cid,
+            "Control / clause name": name,
+            "Theme": theme,
+            "Operation": operation,
+            "Entities in scope": entities_for(operation),
+            "Priority": priority,
+            "Priority rationale (sample)": rationale,
+            "Sample prior coverage": coverage,
+            "CIP maturity rating (sample)": maturity,
+            "Planned month(s) 2027": planned_month_label(operation, months),
+            "2027": "Y" if in_2027 else "",
+            "2028 cycle": y2028,
+            "2029 cycle": y2029,
+            "Auditor": "",
+            "Auditee": auditee_for(cid, theme),
+            "Status": status,
+            "Data flag": DATA_FLAG,
+            "_months": months,
+        }
+        for m in MONTHS:
+            row[m] = "X" if m in months else ""
+        rows.append(row)
+
+    for row in rows:
+        if not (row["2027"] or row["2028 cycle"] or row["2029 cycle"]):
+            raise SystemExit(f"{row['Control ID']} has no year in the cycle")
+    return rows
+
+
+PLAN_COLS = [
+    "Control ID", "Control / clause name", "Theme", "Operation",
+    "Entities in scope", "Priority", "Priority rationale (sample)",
+    "Sample prior coverage", "CIP maturity rating (sample)",
+    "Planned month(s) 2027", "2027", *MONTHS, "2028 cycle", "2029 cycle",
+    "Auditor", "Auditee", "Status", "Data flag",
+]
+
+CAL_COLS = [
+    "Month", "Control ID", "Control / clause name", "Theme", "Priority",
+    "Entities / fieldwork", "Planned month(s) 2027 (all)", "Why now (short)",
+    "Data flag",
+]
+
+
+def calendar_rows(plan: list[dict]) -> list[dict]:
+    out = []
+    for m in MONTHS:
+        for row in plan:
+            if row[m] == "X":
+                field = fieldwork_for(
+                    row["Operation"],
+                    [m] if row["Operation"] != PHYSICAL else row["_months"],
+                )
+                if row["Operation"] == PHYSICAL:
+                    field = fieldwork_for(PHYSICAL, [m])
+                out.append({
+                    "Month": f"{m} 2027",
+                    "Control ID": row["Control ID"],
+                    "Control / clause name": row["Control / clause name"],
+                    "Theme": row["Theme"],
+                    "Priority": row["Priority"],
+                    "Entities / fieldwork": field,
+                    "Planned month(s) 2027 (all)": row["Planned month(s) 2027"],
+                    "Why now (short)": row["Priority rationale (sample)"],
+                    "Data flag": DATA_FLAG,
+                })
+    return out
+
+
+def load_summary(plan: list[dict]) -> list[list]:
+    header = [
+        "Month", "No. of controls", "of which High", "of which Medium",
+        "Clauses", "Annex A", "International entities in scope?",
+        "Site visits / mode",
+    ]
+    mode = {
+        "Jan": ("Yes (remote)", "Remote / HQ (UK) desk-based"),
+        "Feb": ("Yes (remote)", "Remote / HQ (UK) desk-based"),
+        "Mar": ("Yes (remote)", "HQ (UK) physical follow-up; other work remote"),
+        "Apr": ("Yes", "Entity FR on-site (physical); other work remote"),
+        "May": ("Yes", "Entity ES on-site (physical); other work remote"),
+        "Jun": ("Yes", "Entity DE on-site (physical); other work remote"),
+        "Jul": ("No (HQ only)", "Remote / HQ (UK) desk-based"),
+        "Aug": ("No (HQ only)", "Remote / HQ (UK) desk-based"),
+        "Sep": ("No (HQ only)", "HQ (UK) walk-rounds; remaining local work remote"),
+    }
+    rows = [header]
+    for m in MONTHS:
+        items = [r for r in plan if r[m] == "X"]
+        if m in {"Jul", "Aug"}:
+            if any(r["Operation"] in {LOCAL, PHYSICAL} for r in items):
+                raise SystemExit(f"{m} contains international or physical work")
+            intl_label, site = mode[m]
+        elif m == "Sep":
+            intl = any(r["Operation"] == LOCAL for r in items)
+            if intl:
+                intl_label, site = ("Yes (remote)", "HQ (UK) walk-rounds; local controls remote")
+            else:
+                intl_label, site = mode[m]
+        else:
+            intl = any(r["Operation"] in {LOCAL, PHYSICAL} for r in items)
+            default_label, site = mode[m]
+            if m in {"Apr", "May", "Jun"}:
+                intl_label = "Yes" if intl else "No (HQ only)"
+            else:
+                intl_label = "Yes (remote)" if intl else "No (HQ only)"
+        rows.append([
+            f"{m} 2027",
+            len(items),
+            sum(1 for r in items if r["Priority"].startswith("1")),
+            sum(1 for r in items if r["Priority"].startswith("2")),
+            sum(1 for r in items if r["Theme"] == "Clause"),
+            sum(1 for r in items if r["Theme"] != "Clause"),
+            intl_label,
+            site,
+        ])
+    return rows
+
+
+def _style_header_row(ws, cols: list[str], row: int = 1) -> None:
+    for col_idx, name in enumerate(cols, start=1):
+        cell = ws.cell(row, col_idx, name)
+        cell.font = HEADER_FONT
+        cell.fill = HEADER_FILL
+        cell.alignment = Alignment(vertical="center", horizontal="center", wrap_text=True)
+        cell.border = THIN
+    ws.row_dimensions[row].height = 28
+
+
+def _style_body(ws, cols: list[str], n_rows: int, start_row: int = 2, wrap_cols: set[str] | None = None) -> None:
+    wrap_cols = wrap_cols or set()
+    for r in range(start_row, start_row + n_rows):
+        ws.row_dimensions[r].height = 32
+        for c, name in enumerate(cols, start=1):
+            cell = ws.cell(r, c)
+            cell.font = BODY_FONT
+            cell.border = THIN
+            if name in MONTHS or name in {"2027", "2028 cycle", "2029 cycle"}:
+                cell.alignment = CENTRE
+                if cell.value == "X":
+                    cell.fill = X_FILL
+                    cell.font = X_FONT
+            elif name in wrap_cols:
+                cell.alignment = WRAP
+            else:
+                cell.alignment = LEFT
+
+
+def _widths(ws, cols: list[str], mapping: dict[str, float], default: float = 14) -> None:
+    for col_idx, name in enumerate(cols, start=1):
+        ws.column_dimensions[get_column_letter(col_idx)].width = mapping.get(name, default)
+
+
+def _priority_cf(ws, col_letter: str, first: int, last: int) -> None:
+    rng = f"{col_letter}{first}:{col_letter}{last}"
+    rules = [
+        ('"1 - High"', HIGH_FILL, Font(name="Calibri", color="9C2B27", bold=True)),
+        ('"2 - Medium"', MEDIUM_FILL, Font(name="Calibri", color="8A5A00", bold=True)),
+        ('"3 - Standard"', STANDARD_FILL, Font(name="Calibri", color="1E6B3A", bold=True)),
+    ]
+    for formula, fill, font in rules:
+        rule = FormulaRule(formula=[f"{col_letter}{first}={formula}"], fill=fill, font=font)
+        ws.conditional_formatting.add(rng, rule)
+
+
+def write_key_sheet(ws) -> None:
+    ws.sheet_properties.tabColor = NAVY
+    title = ws.cell(1, 1, "Internal Audit Plan 2027-2029 — fictional sample (Example Org)")
+    title.font = Font(name="Calibri", bold=True, size=16, color=NAVY)
+    ws.merge_cells("A1:B1")
+    subtitle = ws.cell(2, 1, "FICTIONAL SAMPLE DATA — not live evidence. Every row is flagged \"Fictional sample\".")
+    subtitle.font = Font(name="Calibri", italic=True, size=11, color="9C2B27")
+    ws.merge_cells("A2:B2")
+
+    sections = [
+        (
+            "What this workbook is",
+            [
+                "A reusable template for a control-based ISO/IEC 27001:2022 internal audit plan.",
+                "Example Org is a fictional four-entity organisation: HQ (UK), Entity FR, Entity DE and Entity ES.",
+                "The Plan tab has one row for every clause (4.1-10.2, 23 lines) and every Annex A control (A.5.1-A.8.34, 93 lines), 116 lines in total.",
+                "Priorities, findings (F-001 onwards), maturity ratings and prior-coverage notes are invented to show the method. Replace them with your own Continual Improvement Plan, findings register and Statement of Applicability.",
+                "Auditor names are left blank so you can assign them under ISO/IEC 27001:2022 clause 9.2.2 (auditors do not audit their own work).",
+            ],
+        ),
+        (
+            "What \"control-based\" means",
+            [
+                "Every clause and every applicable Annex A control is scheduled independently, on its own line, within a three-year cycle.",
+                "Department, process or site is where a control is tested, not the unit of the plan. Fieldwork can still be combined (for example one Entity FR visit tests every physical control due that month), but each control is concluded separately so coverage is provable.",
+                "A department-based plan can miss a control that does not sit neatly in a team audit, and it cannot set frequency from the risk of each control.",
+            ],
+        ),
+        (
+            "Priority tiers and frequency",
+            [
+                "1 - High — audited every year 2027, 2028 and 2029. Used when the sample has an open nonconformity, an outstanding audit trail, a missed or deferred audit, a control never audited, an unissued report, a finding closed pending re-test, or CIP maturity of 2 or below.",
+                "2 - Medium — audited in 2027 and once more in the cycle (People, Physical and Technological in 2028; Clauses and Organisational in 2029). Used for repeated OFIs or observations, or thin prior coverage. Core clauses 8.2, 8.3, 9.1 and 9.3 are treated as annual even at Medium.",
+                "3 - Standard — audited once in the cycle, in 2028 or 2029, not in 2027. Used where the sample prior cycle met requirements with no open trail.",
+                "All 23 clauses are audited in 2027 in this sample, with 9.2 in January, so the audit programme itself is tested first.",
+                "When you plug in live maturity data, any control rated 2 or below should move up one tier if it is not already High. Re-score after each audit and at the annual plan review.",
+            ],
+        ),
+        (
+            "Scheduling constraints in the sample",
+            [
+                "Window: January to September 2027.",
+                "No international (Entity FR, Entity DE, Entity ES) fieldwork in July or August. Those months are HQ (UK) only.",
+                "Physical controls follow site visits: Entity FR in April, Entity ES in May, Entity DE in June, HQ (UK) walk-rounds in September. High-priority physical controls also have an HQ follow-up in March.",
+                "Centrally operated controls are tested once, at HQ (UK). Locally operated non-physical controls are tested at all four entities in the same month, remotely where possible.",
+                "Monthly load is balanced at about 13-17 controls. The Calendar tab counts each control-month (a physical control due in four months counts four times).",
+            ],
+        ),
+        (
+            "Colour key",
+            [
+                "Priority 1 - High — rose. Priority 2 - Medium — amber. Priority 3 - Standard — green.",
+                "A month cell marked X (navy) means the control is planned in that month.",
+                "Suggested 3-year overview colours, if you keep a heatmap: green = conforms; yellow = observation / OFI / gap; orange = minor NC; red = major NC; purple = outstanding audit trail.",
+            ],
+        ),
+        (
+            "How to replace the sample data",
+            [
+                "1. Confirm which controls are Central, Local or Physical against your Statement of Applicability and operating model.",
+                "2. Overwrite the rationale, prior coverage and maturity columns from your findings register and Continual Improvement Plan.",
+                "3. Re-apply the priority rules (or move a row up one tier where maturity is 2 or below).",
+                "4. Adjust months to your certification timetable, then check the Calendar load and the July/August constraint.",
+                "5. Assign auditors and auditees. Keep Status within the drop-down list.",
+                "Status values: Planned; In progress; Complete; Deferred; Cancelled; Scheduled in later year.",
+            ],
+        ),
+    ]
+
+    r = 4
+    for heading, bullets in sections:
+        cell = ws.cell(r, 1, heading)
+        cell.font = Font(name="Calibri", bold=True, size=13, color="FFFFFF")
+        cell.fill = HEADER_FILL
+        ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=2)
+        r += 1
+        for bullet in bullets:
+            ws.cell(r, 1, "•").font = BODY_FONT
+            body = ws.cell(r, 2, bullet)
+            body.font = BODY_FONT
+            body.alignment = WRAP
+            ws.row_dimensions[r].height = 36
+            r += 1
+        r += 1
+
+    swatch_row = r
+    ws.cell(swatch_row, 1, "Swatches").font = Font(name="Calibri", bold=True, color="FFFFFF")
+    ws.cell(swatch_row, 1).fill = HEADER_FILL
+    for col, label, fill, font_color in (
+        (2, "1 - High", HIGH_FILL, "9C2B27"),
+        (3, "2 - Medium", MEDIUM_FILL, "8A5A00"),
+        (4, "3 - Standard", STANDARD_FILL, "1E6B3A"),
+        (5, "X = planned", X_FILL, "FFFFFF"),
+    ):
+        cell = ws.cell(swatch_row, col, label)
+        cell.fill = fill
+        cell.font = Font(name="Calibri", bold=True, color=font_color)
+        cell.alignment = CENTRE
+        cell.border = THIN
+
+    ws.column_dimensions["A"].width = 18
+    ws.column_dimensions["B"].width = 110
+    for col in "CDEF":
+        ws.column_dimensions[col].width = 16
+    ws.freeze_panes = "A4"
+    ws.oddHeader.left.text = "FICTIONAL SAMPLE DATA — not live evidence"
+    ws.oddFooter.left.text = "GRC Power BI dashboard template — Internal Audit Planner"
+    ws.page_setup.orientation = "landscape"
+    ws.page_setup.fitToPage = True
+    ws.page_setup.fitToWidth = 1
+    ws.page_setup.fitToHeight = 0
+    ws.sheet_view.showGridLines = False
+
+
+def write_workbook(plan: list[dict], cal: list[dict], summary: list[list]) -> None:
+    wb = Workbook()
+    wb.properties.title = "Internal Audit Plan 2027-2029 — fictional sample"
+    wb.properties.subject = "FICTIONAL SAMPLE DATA — do not use as live evidence"
+    wb.properties.creator = "GRC Power BI dashboard template"
+    wb.properties.description = (
+        "Fictional sample control-based internal audit plan for Example Org. "
+        "Every row is flagged 'Fictional sample'. It is not a real organisation."
+    )
+    wb.calculation = CalcProperties(calcMode="auto")
+
+    ws = wb.active
+    ws.title = "Plan"
+    ws.sheet_properties.tabColor = NAVY
+    _style_header_row(ws, PLAN_COLS)
+    for r, row in enumerate(plan, start=2):
+        for c, name in enumerate(PLAN_COLS, start=1):
+            ws.cell(r, c, row.get(name, ""))
+    _style_body(
+        ws, PLAN_COLS, len(plan),
+        wrap_cols={
+            "Control / clause name", "Entities in scope",
+            "Priority rationale (sample)", "Sample prior coverage",
+            "Planned month(s) 2027", "Auditee",
+        },
+    )
+    last = len(plan) + 1
+    ws.freeze_panes = "A2"
+    ws.auto_filter.ref = f"A1:{get_column_letter(len(PLAN_COLS))}{last}"
+    _priority_cf(ws, "F", 2, last)
+    dv = DataValidation(type="list", formula1=f'"{STATUS_VALUES}"', allow_blank=False)
+    status_col = get_column_letter(PLAN_COLS.index("Status") + 1)
+    dv.add(f"{status_col}2:{status_col}{last}")
+    dv.error = "Choose a status from the list."
+    dv.errorTitle = "Invalid status"
+    dv.prompt = "Select a status"
+    dv.promptTitle = "Status"
+    ws.add_data_validation(dv)
+    _widths(ws, PLAN_COLS, {
+        "Control ID": 12, "Control / clause name": 56, "Theme": 16,
+        "Operation": 12, "Entities in scope": 46, "Priority": 14,
+        "Priority rationale (sample)": 64, "Sample prior coverage": 44,
+        "CIP maturity rating (sample)": 16, "Planned month(s) 2027": 44,
+        "2027": 8, "2028 cycle": 12, "2029 cycle": 12, "Auditor": 16,
+        "Auditee": 36, "Status": 24, "Data flag": 18,
+        **{m: 6 for m in MONTHS},
+    })
+    ws.oddHeader.left.text = "FICTIONAL SAMPLE DATA — not live evidence"
+    ws.oddFooter.left.text = "GRC Power BI dashboard template — Internal Audit Planner"
+    ws.page_setup.orientation = "landscape"
+    ws.page_setup.fitToPage = True
+    ws.page_setup.fitToWidth = 1
+    ws.page_setup.fitToHeight = 0
+    ws.sheet_view.zoomScale = 90
+
+    ws2 = wb.create_sheet("Calendar")
+    ws2.sheet_properties.tabColor = NAVY
+    _style_header_row(ws2, CAL_COLS)
+    for r, row in enumerate(cal, start=2):
+        for c, name in enumerate(CAL_COLS, start=1):
+            ws2.cell(r, c, row.get(name, ""))
+    _style_body(
+        ws2, CAL_COLS, len(cal),
+        wrap_cols={
+            "Control / clause name", "Entities / fieldwork",
+            "Planned month(s) 2027 (all)", "Why now (short)",
+        },
+    )
+    last_cal = len(cal) + 1
+    ws2.freeze_panes = "A2"
+    ws2.auto_filter.ref = f"A1:{get_column_letter(len(CAL_COLS))}{last_cal}"
+    _priority_cf(ws2, "E", 2, last_cal)
+    _widths(ws2, CAL_COLS, {
+        "Month": 12, "Control ID": 12, "Control / clause name": 56,
+        "Theme": 16, "Priority": 14, "Entities / fieldwork": 52,
+        "Planned month(s) 2027 (all)": 44, "Why now (short)": 64,
+        "Data flag": 18,
+    })
+
+    sum_start_col = len(CAL_COLS) + 2
+    for r, rec in enumerate(summary, start=1):
+        for c, val in enumerate(rec, start=sum_start_col):
+            cell = ws2.cell(r, c, val)
+            cell.border = THIN
+            if r == 1:
+                cell.font = HEADER_FONT
+                cell.fill = HEADER_FILL
+                cell.alignment = Alignment(vertical="center", horizontal="center", wrap_text=True)
+            else:
+                cell.font = BODY_FONT
+                cell.alignment = WRAP if c >= sum_start_col + 6 else CENTRE
+    for i, width in enumerate((14, 16, 16, 16, 12, 12, 28, 52), start=sum_start_col):
+        ws2.column_dimensions[get_column_letter(i)].width = width
+    ws2.oddHeader.left.text = "FICTIONAL SAMPLE DATA — not live evidence"
+    ws2.oddFooter.left.text = "GRC Power BI dashboard template — Internal Audit Planner"
+    ws2.page_setup.orientation = "landscape"
+    ws2.page_setup.fitToPage = True
+    ws2.page_setup.fitToWidth = 1
+    ws2.page_setup.fitToHeight = 0
+    ws2.sheet_view.zoomScale = 90
+
+    ws3 = wb.create_sheet("Key")
+    write_key_sheet(ws3)
+
+    OUT_XLSX.parent.mkdir(parents=True, exist_ok=True)
+    wb.save(OUT_XLSX)
+
+
+def _write_csv(path: Path, cols: list[str], rows: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", newline="", encoding="utf-8") as fh:
+        writer = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore")
+        writer.writeheader()
+        for row in rows:
+            writer.writerow({col: row.get(col, "") for col in cols})
+
+
+def _shade_header(cell, colour: str = "1B365D") -> None:
+    tc = cell._tc
+    tcPr = tc.get_or_add_tcPr()
+    shd = OxmlElement("w:shd")
+    shd.set(qn("w:fill"), colour)
+    shd.set(qn("w:val"), "clear")
+    tcPr.append(shd)
+    for p in cell.paragraphs:
+        for run in p.runs:
+            run.font.color.rgb = RGBColor(0xFF, 0xFF, 0xFF)
+            run.font.bold = True
+            run.font.size = Pt(10)
+            run.font.name = "Calibri"
+
+
+def _set_run(run, text=None, *, size=11, bold=False, colour=None, italic=False) -> None:
+    if text is not None:
+        run.text = text
+    run.font.name = "Calibri"
+    run.font.size = Pt(size)
+    run.bold = bold
+    run.italic = italic
+    if colour is not None:
+        run.font.color.rgb = colour
+
+
+def _add_heading(doc: Document, text: str, level: int = 1) -> None:
+    h = doc.add_heading(text, level=level)
+    for run in h.runs:
+        run.font.color.rgb = NAVY_RGB
+        run.font.name = "Calibri"
+
+
+def _p(doc: Document, text: str, *, italic=False, bold=False, size=11) -> None:
+    para = doc.add_paragraph()
+    run = para.add_run(text)
+    _set_run(run, text, size=size, bold=bold, italic=italic)
+    para.paragraph_format.space_after = Pt(8)
+
+
+def _placeholder_table(doc: Document, rows: list[tuple[str, str]]) -> None:
+    table = doc.add_table(rows=len(rows), cols=2)
+    table.style = "Table Grid"
+    for i, (label, value) in enumerate(rows):
+        table.cell(i, 0).text = label
+        table.cell(i, 1).text = value
+        _shade_header(table.cell(i, 0))
+        for para in table.cell(i, 1).paragraphs:
+            for run in para.runs:
+                run.font.name = "Calibri"
+                run.font.size = Pt(11)
+                run.font.color.rgb = RGBColor(0x3D, 0x4F, 0x61)
+    for cell in table.columns[0].cells:
+        cell.width = Cm(5.5)
+    for cell in table.columns[1].cells:
+        cell.width = Cm(11.5)
+
+
+def _set_cell(cell, text, *, header=False) -> None:
+    cell.text = text
+    if header:
+        _shade_header(cell)
+    else:
+        for para in cell.paragraphs:
+            for run in para.runs:
+                run.font.name = "Calibri"
+                run.font.size = Pt(10)
+                run.font.color.rgb = RGBColor(0x3D, 0x4F, 0x61)
+
+
+def write_report_template() -> None:
+    doc = Document()
+    section = doc.sections[0]
+    section.left_margin = Cm(2)
+    section.right_margin = Cm(2)
+    section.top_margin = Cm(1.8)
+    section.bottom_margin = Cm(1.8)
+    header = section.header.paragraphs[0]
+    _set_run(
+        header.add_run(
+            "Internal Audit Report template — ISO/IEC 27001:2022  |  Replace all [placeholders] before issue"
+        ),
+        size=9, italic=True, colour=RGBColor(0x9C, 0x2B, 0x27),
+    )
+    footer = section.footer.paragraphs[0]
+    _set_run(
+        footer.add_run("Template only. Not live evidence. Not a report of any real organisation."),
+        size=8, italic=True, colour=RGBColor(0x3D, 0x4F, 0x61),
+    )
+
+    title = doc.add_paragraph()
+    title.alignment = WD_ALIGN_PARAGRAPH.LEFT
+    _set_run(title.add_run("Internal Audit Report – ISO/IEC 27001:2022"), size=20, bold=True, colour=NAVY_RGB)
+
+    _p(
+        doc,
+        "Anything in square brackets [like this] must be updated or deleted before the report is issued to auditees. This is a generic template for a control-based audit. It is not a completed report.",
+        italic=True,
+    )
+
+    _placeholder_table(doc, [
+        ("Functions / areas", "[Clause(s) / Annex A control(s) audited — ID and title, e.g. A.5.12 Classification of information]"),
+        ("Entity / site(s)", "[HQ (UK) / Entity FR / Entity DE / Entity ES] — [site(s)] or “Central — all entities”"),
+        ("Ref", "[Entity code][three-digit number], e.g. HQ018, FR018"),
+        ("Auditors", "[Name(s)]  — must not audit their own work (ISO/IEC 27001:2022 clause 9.2.2)"),
+        ("Date of audit", "[Date or date range]"),
+        ("Auditees", "[Name(s) and role(s)]"),
+        ("Other roles (delete if not needed)", "[Name(s)]"),
+        ("Period covered", "[Start date] to [end date]"),
+    ])
+
+    _add_heading(doc, "1. Audit scope and criteria", 1)
+    _p(
+        doc,
+        "This audit assessed the design and operating effectiveness of the following ISO/IEC 27001:2022 clause(s) / Annex A control(s): [IDs and titles], as applied at [entity / site(s)], for the period [dates]. Each clause or control is concluded individually in the Control Test Record (Section 5). Where the control is operated by more than one team, the teams sampled are: [teams].",
+    )
+    _p(doc, "Audit criteria", bold=True)
+    for item in [
+        "The ISO/IEC 27001:2022 clauses and Annex A controls in scope (see Appendix A).",
+        "The organisation’s documented policies, procedures and Statement of Applicability.",
+        "The test, population and sample defined for each control before fieldwork (Control Test Record).",
+        "The status of findings, observations and audit trails raised against the same control(s) in previous audits (Continual Improvement Plan / findings register).",
+        "Evidence of operation, continual improvement, and measures or trend analysis where these exist.",
+        "See Appendix B – Evidence reviewed for the list of evidence.",
+    ]:
+        doc.add_paragraph(item, style="List Bullet")
+
+    _add_heading(doc, "2. Sessions", 1)
+    sess = doc.add_table(rows=4, cols=3)
+    sess.style = "Table Grid"
+    for i, h in enumerate(("Date", "Attendees", "Topic")):
+        _set_cell(sess.cell(0, i), h, header=True)
+    for r in range(1, 4):
+        for c in range(3):
+            _set_cell(sess.cell(r, c), "[ ]")
+
+    _add_heading(doc, "3. Executive summary", 1)
+    _p(doc, "[Short narrative: what was tested, overall conclusion, notable strengths, and the issues that need leadership attention.]")
+
+    _add_heading(doc, "4. Audit outcomes", 1)
+    out = doc.add_table(rows=6, cols=2)
+    out.style = "Table Grid"
+    _set_cell(out.cell(0, 0), "Outcome", header=True)
+    _set_cell(out.cell(0, 1), "Count", header=True)
+    for i, label in enumerate(
+        (
+            "Major nonconformity",
+            "Minor nonconformity",
+            "Opportunity for improvement (OFI)",
+            "Observation",
+            "Outstanding audit trail(s)",
+        ),
+        start=1,
+    ):
+        _set_cell(out.cell(i, 0), label)
+        _set_cell(out.cell(i, 1), "[n]")
+
+    _p(doc, "Outstanding actions from previous audits: [summary, or “None open”. Each open point is either closed in this report or carried to Section 7.]")
+
+    _add_heading(doc, "5. Control Test Record", 1)
+    _p(
+        doc,
+        "One line per clause or control in scope. Each line gives a conclusion so that the three-year overview and the Continual Improvement Plan maturity rating can be updated control by control. Complete the test, population and sample before fieldwork.",
+    )
+    rec = doc.add_table(rows=4, cols=7)
+    rec.style = "Table Grid"
+    headers = [
+        "Clause / control",
+        "Entity / site",
+        "Test performed",
+        "Sample (population / size)",
+        "Evidence (name, system / reference and version)",
+        "Conclusion (Conforms / Observation / OFI / Minor NC / Major NC)",
+        "Finding / trail ref",
+    ]
+    for i, h in enumerate(headers):
+        _set_cell(rec.cell(0, i), h, header=True)
+    for r in range(1, 4):
+        for c in range(7):
+            _set_cell(rec.cell(r, c), "[e.g. A.5.12]" if r == 1 and c == 0 else "[ ]")
+
+    _add_heading(doc, "6. Findings", 1)
+    _add_heading(doc, "6.1 Nonconformity (Major or Minor)", 2)
+    _p(doc, "Major NC: a situation that raises significant doubt about the ability of the ISMS to achieve its intended outcomes, a systemic failure, or multiple related minor nonconformities.")
+    _p(doc, "Minor NC: a single, isolated failure to meet a requirement that does not significantly affect the ability of the ISMS to achieve its intended outcomes.")
+    for label in (
+        "Classification: [Major / Minor] NC",
+        "Statement: [ ]",
+        "Requirement (clause / control): [ ]",
+        "Objective evidence: [ ]",
+        "Root cause: [ ]",
+        "Correction (close within 1 month): [ ]",
+        "Corrective action: [ ]",
+        "Owner: [role]",
+        "Plan by (within 30 days of the report): [date]",
+        "Target: Major — close within 3 months. Minor — close within 6 months.",
+    ):
+        doc.add_paragraph(label, style="List Bullet")
+
+    _add_heading(doc, "6.2 Opportunity for improvement", 2)
+    for label in (
+        "Statement: [ ]",
+        "Owner: [role]",
+        "Target: 6 months. If not resolved within 1 year, record a deadline amendment or an agreed decision not to proceed.",
+    ):
+        doc.add_paragraph(label, style="List Bullet")
+
+    _add_heading(doc, "6.3 Observation", 2)
+    _p(
+        doc,
+        "Observation: a condition that does not currently breach a requirement but could lead to nonconformity if not addressed. No formal corrective action is required; the owner records a response, and the point is re-checked at the next audit of the control.",
+    )
+    for label in (
+        "Statement: [ ]",
+        "Clause / control: [ ]",
+        "Owner response: [ ]",
+    ):
+        doc.add_paragraph(label, style="List Bullet")
+
+    _add_heading(doc, "7. Outstanding audit trail(s)", 1)
+    _p(doc, "An audit trail is closed only when the auditor has verified the evidence. Record every open point below.")
+    trail = doc.add_table(rows=3, cols=6)
+    trail.style = "Table Grid"
+    for i, h in enumerate((
+        "Description", "Clause / control", "Owner", "Target date",
+        "Logged in (CIP / plan comments)", "Re-test planned in (month / year)",
+    )):
+        _set_cell(trail.cell(0, i), h, header=True)
+    for r in range(1, 3):
+        for c in range(6):
+            _set_cell(trail.cell(r, c), "[ ]")
+
+    _add_heading(doc, "Appendix A – Scope of audit", 1)
+    _p(doc, "Key: green = conforms; yellow = observation / OFI / gap; orange = minor NC; red = major NC; purple = outstanding audit trail.")
+    _p(doc, "List every clause and Annex A control in scope, including 6.3 Planning of changes where clause 6 is tested. Mark the conclusion for each.")
+    scope = doc.add_table(rows=3, cols=3)
+    scope.style = "Table Grid"
+    for i, h in enumerate(("ISO/IEC 27001 clause / control", "Title", "Conclusion")):
+        _set_cell(scope.cell(0, i), h, header=True)
+    _set_cell(scope.cell(1, 0), "[e.g. 6.3]")
+    _set_cell(scope.cell(1, 1), "[Planning of changes]")
+    _set_cell(scope.cell(1, 2), "[ ]")
+    _set_cell(scope.cell(2, 0), "[e.g. A.5.12]")
+    _set_cell(scope.cell(2, 1), "[Classification of information]")
+    _set_cell(scope.cell(2, 2), "[ ]")
+
+    _add_heading(doc, "Appendix B – Evidence reviewed", 1)
+    _p(doc, "List each item of evidence: name, system or repository reference and version (or screenshot reference), and the control(s) it supports.")
+    ev = doc.add_table(rows=3, cols=4)
+    ev.style = "Table Grid"
+    for i, h in enumerate(("Name", "System / reference and version", "Control(s)", "Notes")):
+        _set_cell(ev.cell(0, i), h, header=True)
+    for r in range(1, 3):
+        for c in range(4):
+            _set_cell(ev.cell(r, c), "[ ]")
+
+    doc.save(OUT_REPORT)
+
+
+def write_process_template() -> None:
+    doc = Document()
+    section = doc.sections[0]
+    section.left_margin = Cm(2)
+    section.right_margin = Cm(2)
+    section.top_margin = Cm(1.8)
+    section.bottom_margin = Cm(1.8)
+    header = section.header.paragraphs[0]
+    _set_run(
+        header.add_run("Internal Audit Process template — ISO/IEC 27001:2022  |  Replace all [placeholders]"),
+        size=9, italic=True, colour=RGBColor(0x9C, 0x2B, 0x27),
+    )
+    footer = section.footer.paragraphs[0]
+    _set_run(
+        footer.add_run("Template only. Not a live process of any real organisation."),
+        size=8, italic=True, colour=RGBColor(0x3D, 0x4F, 0x61),
+    )
+
+    title = doc.add_paragraph()
+    _set_run(title.add_run("Internal Audit Process"), size=20, bold=True, colour=NAVY_RGB)
+    _p(
+        doc,
+        "A generic process for a control-based ISO/IEC 27001:2022 internal audit programme. Square brackets mark fields to complete for your organisation.",
+        italic=True,
+    )
+
+    _add_heading(doc, "1. Purpose", 1)
+    _p(
+        doc,
+        "The purpose of this process is to assess and evaluate the effectiveness of [Organisation]’s information security management system (ISMS) and to identify nonconformity, observation or opportunity for improvement. The process supports ISO/IEC 27001:2022 clause 9.2.",
+    )
+
+    _add_heading(doc, "2. Scope", 1)
+    _p(
+        doc,
+        "This process applies to all entities within the ISMS scope, as defined in the Statement of Applicability and the ISMS scope statement. In this template the example entities are HQ (UK), Entity FR, Entity DE and Entity ES. Replace these with your own entities.",
+    )
+
+    _add_heading(doc, "3. Audit process", 1)
+    _p(doc, "Planning → Audit and evidence → Reporting → Follow-up → Closure")
+
+    _add_heading(doc, "3.1 Step 1 – Planning", 2)
+    _p(
+        doc,
+        "1.1 The Information Security team maintains a control-based Internal Audit Plan in which every ISO/IEC 27001:2022 clause (4–10) and every applicable Annex A control is scheduled independently, on its own line, within a three-year cycle.",
+    )
+    _p(
+        doc,
+        "Audit frequency is set by risk: controls with open nonconformities, outstanding audit trails, audits that did not take place or were put on hold, findings closed pending re-test, or low maturity in the Continual Improvement Plan are audited annually; controls with repeated observations or OFIs at least twice in the cycle; all other applicable controls and clauses at least once in the cycle. The plan remains flexible, but any audit moved or put on hold is re-scheduled in the same cycle and the reason is recorded in the plan.",
+    )
+    _p(
+        doc,
+        "For each control the plan records the entities or sites in scope. Centrally operated controls are tested once; locally operated controls are tested at each entity. International (non-headquarters) fieldwork is not scheduled in July or August; physical controls are tested during planned site visits.",
+    )
+    _p(doc, "1.2 The plan is then sent to the [Information Security Board / governance forum] for review and approval.")
+    _p(
+        doc,
+        "1.3 Auditor selection. Auditors are selected to ensure objectivity and impartiality of the audit process and do not audit their own work or area of responsibility (ISO/IEC 27001:2022 clause 9.2.2). Auditor competence and training are recorded in the [Internal Auditor Tracking] sheet.",
+    )
+
+    _add_heading(doc, "3.2 Step 2 – Audit and evidence", 2)
+    _p(
+        doc,
+        "Before fieldwork, the auditor records for each clause or control the audit criteria, the test to be performed, the population and the sample, in the Control Test Record of the audit template.",
+    )
+    _p(doc, "Evidence may be gathered by: (a) interview; (b) research; (c) email or collaboration tools with the auditee; (d) questionnaires; (e) compliance testing; (f) observation.")
+
+    _add_heading(doc, "3.3 Step 3 – Reporting", 2)
+    _p(
+        doc,
+        "3.1 Use the audit template. Name the report “[reference no.] - [audit title] - [date]”, where the reference is the entity code and a sequential number (for example HQ018, FR018). The report is issued to the auditee(s) within [20] working days of the last fieldwork session.",
+    )
+    _p(
+        doc,
+        "Include the finding type, the ISO/IEC 27001 clause(s) or control(s), owner and target date; the root cause; and evidence referenced by name, system or repository reference, and version. Open points are recorded under Outstanding audit trail(s) with an owner and a target date.",
+    )
+    _p(doc, "3.2 Finding classification", bold=True)
+    for item in [
+        "Major NC: a situation that raises significant doubt about the ability of the ISMS to achieve its intended outcomes, a systemic failure, or multiple related minor nonconformities.",
+        "Minor NC: a single, isolated failure to meet a requirement that does not significantly affect the ability of the ISMS to achieve its intended outcomes.",
+        "OFI: an improvement that would strengthen a control that already meets the requirement.",
+        "Observation: a condition that does not currently breach a requirement but could lead to nonconformity if not addressed. No formal corrective action is required; the owner records a response, and the point is re-checked at the next audit of the control.",
+    ]:
+        doc.add_paragraph(item, style="List Bullet")
+    _p(
+        doc,
+        "Response timescales (aligned with the audit template): correction within 1 month; corrective action plan within 30 days of the report; Major NC closed within 3 months; Minor NC and OFI within 6 months; OFIs not resolved within 1 year require a deadline amendment or an agreed decision not to proceed.",
+    )
+    _p(doc, "3.3 The report is delivered back to the auditee(s) and the agreed actions are logged.")
+
+    _add_heading(doc, "3.4 Step 4 – Logging, follow-up and closure", 2)
+    _p(
+        doc,
+        "4.1 Findings are logged in the Continual Improvement Plan (or findings register); maturity is recorded under the controls maturity analysis; the three-year overview is updated for each clause or control tested, using its individual conclusion; audit trails are recorded in the plan with a named owner and target date, and the control’s next scheduled audit re-tests them.",
+    )
+    _p(doc, "4.2 Follow up and verify implementation; record status in the Continual Improvement Plan; agree new dates where needed.")
+    _p(
+        doc,
+        "4.3 Formally close the finding and update maturity. A finding is closed only after the auditor has verified effectiveness. Findings closed partially (“to a degree”) or administratively (for example because the auditee has left the organisation) are flagged in the Continual Improvement Plan and re-tested at the next scheduled audit of the control.",
+    )
+
+    _add_heading(doc, "4. Recurring operational checks", 1)
+    _p(
+        doc,
+        "If the organisation runs a monthly clear-desk / clear-screen (or similar) check, treat it as a separate operational process whose results feed the scheduled audit of the related control (for example A.7.7). Record the check procedure and its report location in [your document register], not as a substitute for the planned control audit.",
+    )
+
+    _add_heading(doc, "5. Records", 1)
+    for item in [
+        "Approved Internal Audit Plan (control-based, three-year cycle).",
+        "Internal auditor competence and independence records.",
+        "Completed audit reports, Control Test Records and evidence lists.",
+        "Continual Improvement Plan / findings register, including audit trails and re-test flags.",
+        "Three-year control overview (or equivalent coverage record).",
+    ]:
+        doc.add_paragraph(item, style="List Bullet")
+
+    doc.save(OUT_PROCESS)
+
+
+def summarise(plan: list[dict], cal: list[dict]) -> None:
+    pri = Counter(r["Priority"] for r in plan)
+    in_2027 = [r for r in plan if r["2027"] == "Y"]
+    print(f"Controls / clauses: {len(plan)}")
+    print(f"  Priorities: {dict(pri)}")
+    print(f"  In 2027: {len(in_2027)}")
+    print(f"  2028 flags: {sum(1 for r in plan if r['2028 cycle'] == 'Y')}")
+    print(f"  2029 flags: {sum(1 for r in plan if r['2029 cycle'] == 'Y')}")
+    print("  Monthly load:")
+    for m in MONTHS:
+        items = [r for r in plan if r[m] == "X"]
+        print(f"    {m}: {len(items)}")
+        if not (13 <= len(items) <= 17):
+            print(f"    WARNING: {m} load {len(items)} is outside 13-17")
+        if m in {"Jul", "Aug"}:
+            bad = [r["Control ID"] for r in items if r["Operation"] in {LOCAL, PHYSICAL}]
+            if bad:
+                raise SystemExit(f"{m} has international rows: {bad}")
+    print(f"  Calendar rows (control-months): {len(cal)}")
+
+
+def main() -> None:
+    if len(CATALOGUE) != 116:
+        raise SystemExit(f"Expected 116 rows, got {len(CATALOGUE)}")
+    clause_n = sum(1 for cid, *_ in CATALOGUE if not cid.startswith("A."))
+    annex_n = sum(1 for cid, *_ in CATALOGUE if cid.startswith("A."))
+    if clause_n != 23 or annex_n != 93:
+        raise SystemExit(f"Expected 23 clauses and 93 Annex A, got {clause_n} and {annex_n}")
+
+    plan = build_rows()
+    cal = calendar_rows(plan)
+    summary = load_summary(plan)
+    write_workbook(plan, cal, summary)
+    _write_csv(OUT_DIR / "plan.csv", PLAN_COLS, plan)
+    _write_csv(OUT_DIR / "calendar.csv", CAL_COLS, cal)
+    write_report_template()
+    write_process_template()
+    summarise(plan, cal)
+    print(f"Wrote {OUT_XLSX}")
+    print(f"Wrote {OUT_DIR / 'plan.csv'} and {OUT_DIR / 'calendar.csv'}")
+    print(f"Wrote {OUT_REPORT}")
+    print(f"Wrote {OUT_PROCESS}")
+
+
+if __name__ == "__main__":
+    main()

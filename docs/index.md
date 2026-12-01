@@ -22,6 +22,7 @@ All placeholders are generic (`<Entity>`, `<Country>`, `<Owner>`). There is no c
 - An [executive colour theme](05-theme-and-style.md), including a valid Power BI theme file
 - [Fictional sample data](downloads.md) so you can prototype before connecting a live workbook
 - A step-by-step [Desktop build, publishing and reuse checklist](06-build-checklist.md)
+- A [control-based Internal Audit Planner](internal-audit-planner/index.md), with a fictional sample plan, calendar and Word templates
 
 ## Quick start
 
@@ -32,6 +33,8 @@ All placeholders are generic (`<Entity>`, `<Country>`, `<Owner>`). There is no c
 5. Import [`powerbi-theme.json`](downloads/powerbi-theme.json) (**View → Browse for themes**).
 6. Build the four report pages from the [page specification](03-report-pages.md).
 7. Work through the [build checklist](06-build-checklist.md) before publishing.
+
+The [Internal Audit Planner](internal-audit-planner/index.md) is a separate kit in the same repository: a method and a sample 2027–2029 control-based audit plan, plus generic report and process templates. It does not require Power BI.
 
 If your column names differ, keep the mapping table as the single source of truth and rename columns in Power Query. Leave the DAX names and page specifications unchanged where you can.
 

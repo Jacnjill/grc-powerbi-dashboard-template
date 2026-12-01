@@ -14,6 +14,7 @@ This repository is a **design and build kit**, not a pre-built `.pbix`. It gives
 - An executive colour theme, including a valid Power BI theme file
 - Fictional sample data so you can prototype before connecting a live workbook
 - A step-by-step Desktop build, publishing and reuse checklist
+- A control-based Internal Audit Planner, with a fictional sample plan, calendar and Word templates
 
 All placeholders are generic (`<Entity>`, `<Country>`, `<Owner>`). There is no client or organisation-specific content. Every sample record is clearly marked as fictional.
 
@@ -27,6 +28,8 @@ All placeholders are generic (`<Entity>`, `<Country>`, `<Owner>`). There is no c
 6. Import `theme/powerbi-theme.json` (**View → Browse for themes**).
 7. Build the four report pages from `docs/03-report-pages.md`.
 8. Work through `docs/06-build-checklist.md` before publishing.
+
+To use the Internal Audit Planner, start at the [Internal Audit Planner](https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/) section of the documentation site, or open `sample-data/internal-audit-planner/Internal_Audit_Plan_SAMPLE.xlsx`.
 
 If your column names differ, keep the mapping table as the single source of truth and rename columns in Power Query. Leave the DAX names and page specifications unchanged where you can.
 
@@ -46,6 +49,9 @@ If your column names differ, keep the mapping table as the single source of trut
 | `theme/powerbi-theme.json` | Importable Power BI theme |
 | `sample-data/` | Sample workbook and CSV copies (fictional) |
 | `scripts/generate_sample_data.py` | Regenerates the sample workbook and CSVs |
+| `docs/internal-audit-planner/` | Control-based internal audit planner (method, templates, sample plan) |
+| `sample-data/internal-audit-planner/` | Fictional 2027–2029 audit plan, CSVs and Word templates |
+| `scripts/generate_internal_audit_plan.py` | Regenerates the audit-plan workbook, CSVs and Word templates |
 
 ## What the dashboard is for
 
@@ -103,7 +109,7 @@ A GitHub Actions workflow that rebuilds the site on every push to `main` is prov
 - The source Excel workbook, or the sample file in `sample-data/`
 - Permission to publish to a Power BI workspace, if you intend to share the report
 
-Python 3 with `openpyxl` is optional and is only needed if you want to regenerate the sample workbook.
+Python 3 with `openpyxl` (and `python-docx` for the audit planner templates) is optional and is only needed if you want to regenerate the sample files.
 
 ## Licence and disclaimer
 
