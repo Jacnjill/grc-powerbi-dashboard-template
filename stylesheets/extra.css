@@ -134,3 +134,40 @@
 [data-md-color-scheme="slate"] .matrix-preview tbody td:nth-child(2) {
   background-color: var(--md-default-bg-color);
 }
+
+.matrix-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin: 0.4rem 0 1rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--md-default-fg-color--lightest, #d0d5da);
+  border-radius: 4px;
+  background: var(--md-code-bg-color, #f5f7f9);
+}
+
+.matrix-toolbar label {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.matrix-toolbar-hint {
+  color: var(--md-default-fg-color--light, #5b6770);
+  font-size: 0.85em;
+}
+
+.matrix-preview .matrix-full-desc {
+  display: none;
+}
+
+body:has(#matrix-show-full:checked) .matrix-preview .matrix-full-desc {
+  display: table-cell;
+  white-space: normal;
+  min-width: 16rem;
+  max-width: 28rem;
+}
+
+body:has(#matrix-show-full:checked) .matrix-preview thead th.matrix-full-desc {
+  display: table-cell;
+}
