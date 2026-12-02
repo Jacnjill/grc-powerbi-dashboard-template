@@ -37,7 +37,8 @@ ISO/IEC 27001:2022 clause 9.2 requires a programme that takes into account impor
 - A [step-by-step guide](how-to-use.md) for replacing the sample data with your own findings, maturity ratings and Continual Improvement Plan.
 - Recommended changes to a generic [audit report template and process](template-and-process.md), including a per-control test record and an Observation finding type.
 - A [worked sample plan](sample-plan.md) for Example Org, with a January excerpt and a 2027 calendar.
-- [Downloads](downloads.md): an Excel workbook, CSV copies, Word templates, and the generator script.
+- A [location matrix](location-matrix.md): every clause and Annex A control as its own column, and a row for each location where the test is performed.
+- [Downloads](downloads.md): Excel workbooks, CSV copies, Word templates, and the generator script.
 
 This section sits alongside the [Power BI dashboard template](../index.md). The planner produces the forward audit programme; the dashboard shows whether findings from that programme are actually being closed.
 

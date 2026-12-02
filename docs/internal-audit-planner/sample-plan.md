@@ -65,6 +65,8 @@ Each cell is a control-month. Physical controls due at every site visit are coun
 
 Site visits in the sample are: Entity FR in April, Entity ES in May, Entity DE in June, and HQ (UK) walk-rounds in September.
 
+The same plan is also published as a [location matrix](location-matrix.md): one column per clause and Annex A control, and one row per location, with the planned month in each cell.
+
 ## What you should change
 
 Overwrite the sample rationales, finding IDs, maturity ratings and entity model before this plan is used for a real programme. The [how to use](how-to-use.md) page lists the steps. To rebuild the fictional workbook after you have edited the generator:

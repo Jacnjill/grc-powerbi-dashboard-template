@@ -1,0 +1,465 @@
+Location,Control ID,Control / clause name,Theme,Operation,Priority,2027,2028,2029,All years,Data flag
+HQ (UK),4.1,Understanding the organisation and its context,Clause,Central,2 - Medium,Jan 2027,,Jan 2029,Jan 2027; Jan 2029,Fictional sample
+HQ (UK),4.2,Understanding the needs and expectations of interested parties,Clause,Central,2 - Medium,Jan 2027,,Jan 2029,Jan 2027; Jan 2029,Fictional sample
+HQ (UK),4.3,Determining the scope of the ISMS,Clause,Central,2 - Medium,Jan 2027,,Jan 2029,Jan 2027; Jan 2029,Fictional sample
+HQ (UK),4.4,Information security management system,Clause,Central,2 - Medium,Jan 2027,,Jan 2029,Jan 2027; Jan 2029,Fictional sample
+HQ (UK),5.1,Leadership and commitment,Clause,Central,2 - Medium,Jan 2027,,Jan 2029,Jan 2027; Jan 2029,Fictional sample
+HQ (UK),5.2,Policy,Clause,Central,2 - Medium,Jan 2027,,Jan 2029,Jan 2027; Jan 2029,Fictional sample
+HQ (UK),5.3,"Organisational roles, responsibilities and authorities",Clause,Central,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+HQ (UK),6.1,Actions to address risks and opportunities,Clause,Central,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+HQ (UK),6.2,Information security objectives and planning to achieve them,Clause,Central,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+HQ (UK),6.3,Planning of changes,Clause,Central,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+HQ (UK),7.1,Resources,Clause,Central,2 - Medium,Feb 2027,,Feb 2029,Feb 2027; Feb 2029,Fictional sample
+HQ (UK),7.2,Competence,Clause,Central,2 - Medium,Feb 2027,,Feb 2029,Feb 2027; Feb 2029,Fictional sample
+HQ (UK),7.3,Awareness,Clause,Central,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+HQ (UK),7.4,Communication,Clause,Central,2 - Medium,Feb 2027,,Feb 2029,Feb 2027; Feb 2029,Fictional sample
+HQ (UK),7.5,Documented information,Clause,Central,2 - Medium,Feb 2027,,Feb 2029,Feb 2027; Feb 2029,Fictional sample
+HQ (UK),8.1,Operational planning and control,Clause,Central,2 - Medium,Jul 2027,,Jul 2029,Jul 2027; Jul 2029,Fictional sample
+HQ (UK),8.2,Information security risk assessment,Clause,Central,2 - Medium,Jul 2027,Jul 2028,Jul 2029,Jul 2027; Jul 2028; Jul 2029,Fictional sample
+HQ (UK),8.3,Information security risk treatment,Clause,Central,2 - Medium,Jul 2027,Jul 2028,Jul 2029,Jul 2027; Jul 2028; Jul 2029,Fictional sample
+HQ (UK),9.1,"Monitoring, measurement, analysis and evaluation",Clause,Central,2 - Medium,Aug 2027,Aug 2028,Aug 2029,Aug 2027; Aug 2028; Aug 2029,Fictional sample
+HQ (UK),9.2,Internal audit,Clause,Central,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+HQ (UK),9.3,Management review,Clause,Central,2 - Medium,Aug 2027,Aug 2028,Aug 2029,Aug 2027; Aug 2028; Aug 2029,Fictional sample
+HQ (UK),10.1,Continual improvement,Clause,Central,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+HQ (UK),10.2,Nonconformity and corrective action,Clause,Central,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+HQ (UK),A.5.1,Policies for information security,Organisational,Central,3 - Standard,,,Jul 2029,Jul 2029,Fictional sample
+HQ (UK),A.5.2,Information security roles and responsibilities,Organisational,Central,2 - Medium,Jul 2027,,Jul 2029,Jul 2027; Jul 2029,Fictional sample
+HQ (UK),A.5.3,Segregation of duties,Organisational,Central,3 - Standard,,,Jul 2029,Jul 2029,Fictional sample
+HQ (UK),A.5.4,Management responsibilities,Organisational,Central,2 - Medium,Jul 2027,,Jul 2029,Jul 2027; Jul 2029,Fictional sample
+HQ (UK),A.5.5,Contact with authorities,Organisational,Central,3 - Standard,,,Aug 2029,Aug 2029,Fictional sample
+HQ (UK),A.5.6,Contact with special interest groups,Organisational,Central,3 - Standard,,Jul 2028,,Jul 2028,Fictional sample
+HQ (UK),A.5.7,Threat intelligence,Organisational,Central,2 - Medium,Aug 2027,,Aug 2029,Aug 2027; Aug 2029,Fictional sample
+HQ (UK),A.5.8,Information security in project management,Organisational,Central,2 - Medium,Aug 2027,,Aug 2029,Aug 2027; Aug 2029,Fictional sample
+HQ (UK),A.5.9,Inventory of information and other associated assets,Organisational,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+HQ (UK),A.5.10,Acceptable use of information and other associated assets,Organisational,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+HQ (UK),A.5.11,Return of assets,Organisational,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+HQ (UK),A.5.12,Classification of information,Organisational,Local,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+HQ (UK),A.5.13,Labelling of information,Organisational,Local,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+HQ (UK),A.5.14,Information transfer,Organisational,Central,2 - Medium,Aug 2027,,Aug 2029,Aug 2027; Aug 2029,Fictional sample
+HQ (UK),A.5.15,Access control,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+HQ (UK),A.5.16,Identity management,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+HQ (UK),A.5.17,Authentication information,Organisational,Local,2 - Medium,Mar 2027,,Mar 2029,Mar 2027; Mar 2029,Fictional sample
+HQ (UK),A.5.18,Access rights,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+HQ (UK),A.5.19,Information security in supplier relationships,Organisational,Local,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+HQ (UK),A.5.20,Addressing information security within supplier agreements,Organisational,Local,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+HQ (UK),A.5.21,Managing information security in the ICT supply chain,Organisational,Local,2 - Medium,May 2027,,May 2029,May 2027; May 2029,Fictional sample
+HQ (UK),A.5.22,"Monitoring, review and change management of supplier services",Organisational,Local,2 - Medium,May 2027,,May 2029,May 2027; May 2029,Fictional sample
+HQ (UK),A.5.23,Information security for use of cloud services,Organisational,Central,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+HQ (UK),A.5.24,Information security incident management planning and preparation,Organisational,Local,2 - Medium,Jun 2027,,Jun 2029,Jun 2027; Jun 2029,Fictional sample
+HQ (UK),A.5.25,Assessment and decision on information security events,Organisational,Central,2 - Medium,Aug 2027,,Aug 2029,Aug 2027; Aug 2029,Fictional sample
+HQ (UK),A.5.26,Response to information security incidents,Organisational,Local,2 - Medium,Jun 2027,,Jun 2029,Jun 2027; Jun 2029,Fictional sample
+HQ (UK),A.5.27,Learning from information security incidents,Organisational,Central,2 - Medium,Aug 2027,,Aug 2029,Aug 2027; Aug 2029,Fictional sample
+HQ (UK),A.5.28,Collection of evidence,Organisational,Central,3 - Standard,,Aug 2028,,Aug 2028,Fictional sample
+HQ (UK),A.5.29,Information security during disruption,Organisational,Central,2 - Medium,Aug 2027,,Aug 2029,Aug 2027; Aug 2029,Fictional sample
+HQ (UK),A.5.30,ICT readiness for business continuity,Organisational,Central,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+HQ (UK),A.5.31,"Legal, statutory, regulatory and contractual requirements",Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+HQ (UK),A.5.32,Intellectual property rights,Organisational,Local,2 - Medium,Jun 2027,,Jun 2029,Jun 2027; Jun 2029,Fictional sample
+HQ (UK),A.5.33,Protection of records,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+HQ (UK),A.5.34,Privacy and protection of PII,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+HQ (UK),A.5.35,Independent review of information security,Organisational,Central,2 - Medium,Aug 2027,,Aug 2029,Aug 2027; Aug 2029,Fictional sample
+HQ (UK),A.5.36,"Compliance with policies, rules and standards for information security",Organisational,Central,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+HQ (UK),A.5.37,Documented operating procedures,Organisational,Central,2 - Medium,Apr 2027,,Apr 2029,Apr 2027; Apr 2029,Fictional sample
+HQ (UK),A.6.1,Screening,People,Local,3 - Standard,,,Sep 2029,Sep 2029,Fictional sample
+HQ (UK),A.6.2,Terms and conditions of employment,People,Local,2 - Medium,Feb 2027,Feb 2028,,Feb 2027; Feb 2028,Fictional sample
+HQ (UK),A.6.3,"Information security awareness, education and training",People,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+HQ (UK),A.6.4,Disciplinary process,People,Local,2 - Medium,Feb 2027,Feb 2028,,Feb 2027; Feb 2028,Fictional sample
+HQ (UK),A.6.5,Responsibilities after termination or change of employment,People,Local,2 - Medium,Feb 2027,Feb 2028,,Feb 2027; Feb 2028,Fictional sample
+HQ (UK),A.6.6,Confidentiality or non-disclosure agreements,People,Local,3 - Standard,,Sep 2028,,Sep 2028,Fictional sample
+HQ (UK),A.6.7,Remote working,People,Local,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+HQ (UK),A.6.8,Information security event reporting,People,Local,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+HQ (UK),A.7.1,Physical security perimeters,Physical,Physical,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+HQ (UK),A.7.2,Physical entry,Physical,Physical,1 - High,Mar 2027; Sep 2027,Mar 2028; Sep 2028,Mar 2029; Sep 2029,Mar 2027; Sep 2027; Mar 2028; Sep 2028; Mar 2029; Sep 2029,Fictional sample
+HQ (UK),A.7.3,"Securing offices, rooms and facilities",Physical,Physical,1 - High,Mar 2027; Sep 2027,Mar 2028; Sep 2028,Mar 2029; Sep 2029,Mar 2027; Sep 2027; Mar 2028; Sep 2028; Mar 2029; Sep 2029,Fictional sample
+HQ (UK),A.7.4,Physical security monitoring,Physical,Physical,1 - High,Mar 2027; Sep 2027,Mar 2028; Sep 2028,Mar 2029; Sep 2029,Mar 2027; Sep 2027; Mar 2028; Sep 2028; Mar 2029; Sep 2029,Fictional sample
+HQ (UK),A.7.5,Protecting against physical and environmental threats,Physical,Physical,1 - High,Mar 2027; Sep 2027,Mar 2028; Sep 2028,Mar 2029; Sep 2029,Mar 2027; Sep 2027; Mar 2028; Sep 2028; Mar 2029; Sep 2029,Fictional sample
+HQ (UK),A.7.6,Working in secure areas,Physical,Physical,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+HQ (UK),A.7.7,Clear desk and clear screen,Physical,Physical,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+HQ (UK),A.7.8,Equipment siting and protection,Physical,Physical,1 - High,Mar 2027; Sep 2027,Mar 2028; Sep 2028,Mar 2029; Sep 2029,Mar 2027; Sep 2027; Mar 2028; Sep 2028; Mar 2029; Sep 2029,Fictional sample
+HQ (UK),A.7.9,Security of assets off-premises,Physical,Physical,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+HQ (UK),A.7.10,Storage media,Physical,Physical,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+HQ (UK),A.7.11,Supporting utilities,Physical,Physical,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+HQ (UK),A.7.12,Cabling security,Physical,Physical,3 - Standard,,Sep 2028,,Sep 2028,Fictional sample
+HQ (UK),A.7.13,Equipment maintenance,Physical,Physical,1 - High,Mar 2027; Sep 2027,Mar 2028; Sep 2028,Mar 2029; Sep 2029,Mar 2027; Sep 2027; Mar 2028; Sep 2028; Mar 2029; Sep 2029,Fictional sample
+HQ (UK),A.7.14,Secure disposal or re-use of equipment,Physical,Physical,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+HQ (UK),A.8.1,User endpoint devices,Technological,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+HQ (UK),A.8.2,Privileged access rights,Technological,Central,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+HQ (UK),A.8.3,Information access restriction,Technological,Central,2 - Medium,Jul 2027,Jul 2028,,Jul 2027; Jul 2028,Fictional sample
+HQ (UK),A.8.4,Access to source code,Technological,Central,2 - Medium,Jul 2027,Jul 2028,,Jul 2027; Jul 2028,Fictional sample
+HQ (UK),A.8.5,Secure authentication,Technological,Central,2 - Medium,Jul 2027,Jul 2028,,Jul 2027; Jul 2028,Fictional sample
+HQ (UK),A.8.6,Capacity management,Technological,Central,2 - Medium,Jul 2027,Jul 2028,,Jul 2027; Jul 2028,Fictional sample
+HQ (UK),A.8.7,Protection against malware,Technological,Central,2 - Medium,Jul 2027,Jul 2028,,Jul 2027; Jul 2028,Fictional sample
+HQ (UK),A.8.8,Management of technical vulnerabilities,Technological,Central,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+HQ (UK),A.8.9,Configuration management,Technological,Local,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+HQ (UK),A.8.10,Information deletion,Technological,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+HQ (UK),A.8.11,Data masking,Technological,Local,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+HQ (UK),A.8.12,Data leakage prevention,Technological,Local,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+HQ (UK),A.8.13,Information backup,Technological,Central,1 - High,Jun 2027,Jun 2028,Jun 2029,Jun 2027; Jun 2028; Jun 2029,Fictional sample
+HQ (UK),A.8.14,Redundancy of information processing facilities,Technological,Central,2 - Medium,Jul 2027,Jul 2028,,Jul 2027; Jul 2028,Fictional sample
+HQ (UK),A.8.15,Logging,Technological,Central,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+HQ (UK),A.8.16,Monitoring activities,Technological,Central,2 - Medium,Jul 2027,Jul 2028,,Jul 2027; Jul 2028,Fictional sample
+HQ (UK),A.8.17,Clock synchronisation,Technological,Central,3 - Standard,,,Aug 2029,Aug 2029,Fictional sample
+HQ (UK),A.8.18,Use of privileged utility programs,Technological,Central,3 - Standard,,Jul 2028,,Jul 2028,Fictional sample
+HQ (UK),A.8.19,Installation of software on operational systems,Technological,Central,2 - Medium,Jul 2027,Jul 2028,,Jul 2027; Jul 2028,Fictional sample
+HQ (UK),A.8.20,Networks security,Technological,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+HQ (UK),A.8.21,Security of network services,Technological,Central,2 - Medium,Jul 2027,Jul 2028,,Jul 2027; Jul 2028,Fictional sample
+HQ (UK),A.8.22,Segregation of networks,Technological,Central,2 - Medium,Jul 2027,Jul 2028,,Jul 2027; Jul 2028,Fictional sample
+HQ (UK),A.8.23,Web filtering,Technological,Central,3 - Standard,,,Aug 2029,Aug 2029,Fictional sample
+HQ (UK),A.8.24,Use of cryptography,Technological,Central,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+HQ (UK),A.8.25,Secure development life cycle,Technological,Central,2 - Medium,Aug 2027,Aug 2028,,Aug 2027; Aug 2028,Fictional sample
+HQ (UK),A.8.26,Application security requirements,Technological,Central,2 - Medium,Aug 2027,Aug 2028,,Aug 2027; Aug 2028,Fictional sample
+HQ (UK),A.8.27,Secure system architecture and engineering principles,Technological,Central,3 - Standard,,,Jul 2029,Jul 2029,Fictional sample
+HQ (UK),A.8.28,Secure coding,Technological,Central,2 - Medium,Aug 2027,Aug 2028,,Aug 2027; Aug 2028,Fictional sample
+HQ (UK),A.8.29,Security testing in development and acceptance,Technological,Central,2 - Medium,Aug 2027,Aug 2028,,Aug 2027; Aug 2028,Fictional sample
+HQ (UK),A.8.30,Outsourced development,Technological,Central,3 - Standard,,Aug 2028,,Aug 2028,Fictional sample
+HQ (UK),A.8.31,"Separation of development, test and production environments",Technological,Central,3 - Standard,,,Aug 2029,Aug 2029,Fictional sample
+HQ (UK),A.8.32,Change management,Technological,Central,2 - Medium,Aug 2027,Aug 2028,,Aug 2027; Aug 2028,Fictional sample
+HQ (UK),A.8.33,Test information,Technological,Central,3 - Standard,,,Jul 2029,Jul 2029,Fictional sample
+HQ (UK),A.8.34,Protection of information systems during audit testing,Technological,Central,3 - Standard,,Aug 2028,,Aug 2028,Fictional sample
+Entity FR,4.1,Understanding the organisation and its context,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,4.2,Understanding the needs and expectations of interested parties,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,4.3,Determining the scope of the ISMS,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,4.4,Information security management system,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,5.1,Leadership and commitment,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,5.2,Policy,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,5.3,"Organisational roles, responsibilities and authorities",Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,6.1,Actions to address risks and opportunities,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,6.2,Information security objectives and planning to achieve them,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,6.3,Planning of changes,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,7.1,Resources,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,7.2,Competence,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,7.3,Awareness,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,7.4,Communication,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,7.5,Documented information,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,8.1,Operational planning and control,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,8.2,Information security risk assessment,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,8.3,Information security risk treatment,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,9.1,"Monitoring, measurement, analysis and evaluation",Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,9.2,Internal audit,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,9.3,Management review,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,10.1,Continual improvement,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,10.2,Nonconformity and corrective action,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.1,Policies for information security,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.2,Information security roles and responsibilities,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.3,Segregation of duties,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.4,Management responsibilities,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.5,Contact with authorities,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.6,Contact with special interest groups,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.7,Threat intelligence,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.8,Information security in project management,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.9,Inventory of information and other associated assets,Organisational,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity FR,A.5.10,Acceptable use of information and other associated assets,Organisational,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity FR,A.5.11,Return of assets,Organisational,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity FR,A.5.12,Classification of information,Organisational,Local,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+Entity FR,A.5.13,Labelling of information,Organisational,Local,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+Entity FR,A.5.14,Information transfer,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.15,Access control,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity FR,A.5.16,Identity management,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity FR,A.5.17,Authentication information,Organisational,Local,2 - Medium,Mar 2027,,Mar 2029,Mar 2027; Mar 2029,Fictional sample
+Entity FR,A.5.18,Access rights,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity FR,A.5.19,Information security in supplier relationships,Organisational,Local,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+Entity FR,A.5.20,Addressing information security within supplier agreements,Organisational,Local,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+Entity FR,A.5.21,Managing information security in the ICT supply chain,Organisational,Local,2 - Medium,May 2027,,May 2029,May 2027; May 2029,Fictional sample
+Entity FR,A.5.22,"Monitoring, review and change management of supplier services",Organisational,Local,2 - Medium,May 2027,,May 2029,May 2027; May 2029,Fictional sample
+Entity FR,A.5.23,Information security for use of cloud services,Organisational,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.24,Information security incident management planning and preparation,Organisational,Local,2 - Medium,Jun 2027,,Jun 2029,Jun 2027; Jun 2029,Fictional sample
+Entity FR,A.5.25,Assessment and decision on information security events,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.26,Response to information security incidents,Organisational,Local,2 - Medium,Jun 2027,,Jun 2029,Jun 2027; Jun 2029,Fictional sample
+Entity FR,A.5.27,Learning from information security incidents,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.28,Collection of evidence,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.29,Information security during disruption,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.30,ICT readiness for business continuity,Organisational,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.31,"Legal, statutory, regulatory and contractual requirements",Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity FR,A.5.32,Intellectual property rights,Organisational,Local,2 - Medium,Jun 2027,,Jun 2029,Jun 2027; Jun 2029,Fictional sample
+Entity FR,A.5.33,Protection of records,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity FR,A.5.34,Privacy and protection of PII,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity FR,A.5.35,Independent review of information security,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.36,"Compliance with policies, rules and standards for information security",Organisational,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.5.37,Documented operating procedures,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.6.1,Screening,People,Local,3 - Standard,,,Sep 2029,Sep 2029,Fictional sample
+Entity FR,A.6.2,Terms and conditions of employment,People,Local,2 - Medium,Feb 2027,Feb 2028,,Feb 2027; Feb 2028,Fictional sample
+Entity FR,A.6.3,"Information security awareness, education and training",People,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity FR,A.6.4,Disciplinary process,People,Local,2 - Medium,Feb 2027,Feb 2028,,Feb 2027; Feb 2028,Fictional sample
+Entity FR,A.6.5,Responsibilities after termination or change of employment,People,Local,2 - Medium,Feb 2027,Feb 2028,,Feb 2027; Feb 2028,Fictional sample
+Entity FR,A.6.6,Confidentiality or non-disclosure agreements,People,Local,3 - Standard,,Sep 2028,,Sep 2028,Fictional sample
+Entity FR,A.6.7,Remote working,People,Local,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+Entity FR,A.6.8,Information security event reporting,People,Local,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+Entity FR,A.7.1,Physical security perimeters,Physical,Physical,2 - Medium,Apr 2027,Apr 2028,,Apr 2027; Apr 2028,Fictional sample
+Entity FR,A.7.2,Physical entry,Physical,Physical,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity FR,A.7.3,"Securing offices, rooms and facilities",Physical,Physical,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity FR,A.7.4,Physical security monitoring,Physical,Physical,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity FR,A.7.5,Protecting against physical and environmental threats,Physical,Physical,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity FR,A.7.6,Working in secure areas,Physical,Physical,2 - Medium,Apr 2027,Apr 2028,,Apr 2027; Apr 2028,Fictional sample
+Entity FR,A.7.7,Clear desk and clear screen,Physical,Physical,2 - Medium,Apr 2027,Apr 2028,,Apr 2027; Apr 2028,Fictional sample
+Entity FR,A.7.8,Equipment siting and protection,Physical,Physical,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity FR,A.7.9,Security of assets off-premises,Physical,Physical,2 - Medium,Apr 2027,Apr 2028,,Apr 2027; Apr 2028,Fictional sample
+Entity FR,A.7.10,Storage media,Physical,Physical,2 - Medium,Apr 2027,Apr 2028,,Apr 2027; Apr 2028,Fictional sample
+Entity FR,A.7.11,Supporting utilities,Physical,Physical,2 - Medium,Apr 2027,Apr 2028,,Apr 2027; Apr 2028,Fictional sample
+Entity FR,A.7.12,Cabling security,Physical,Physical,3 - Standard,,Apr 2028,,Apr 2028,Fictional sample
+Entity FR,A.7.13,Equipment maintenance,Physical,Physical,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity FR,A.7.14,Secure disposal or re-use of equipment,Physical,Physical,2 - Medium,Apr 2027,Apr 2028,,Apr 2027; Apr 2028,Fictional sample
+Entity FR,A.8.1,User endpoint devices,Technological,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity FR,A.8.2,Privileged access rights,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.3,Information access restriction,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.4,Access to source code,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.5,Secure authentication,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.6,Capacity management,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.7,Protection against malware,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.8,Management of technical vulnerabilities,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.9,Configuration management,Technological,Local,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity FR,A.8.10,Information deletion,Technological,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity FR,A.8.11,Data masking,Technological,Local,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity FR,A.8.12,Data leakage prevention,Technological,Local,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity FR,A.8.13,Information backup,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.14,Redundancy of information processing facilities,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.15,Logging,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.16,Monitoring activities,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.17,Clock synchronisation,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.18,Use of privileged utility programs,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.19,Installation of software on operational systems,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.20,Networks security,Technological,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity FR,A.8.21,Security of network services,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.22,Segregation of networks,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.23,Web filtering,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.24,Use of cryptography,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.25,Secure development life cycle,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.26,Application security requirements,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.27,Secure system architecture and engineering principles,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.28,Secure coding,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.29,Security testing in development and acceptance,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.30,Outsourced development,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.31,"Separation of development, test and production environments",Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.32,Change management,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.33,Test information,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity FR,A.8.34,Protection of information systems during audit testing,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,4.1,Understanding the organisation and its context,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,4.2,Understanding the needs and expectations of interested parties,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,4.3,Determining the scope of the ISMS,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,4.4,Information security management system,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,5.1,Leadership and commitment,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,5.2,Policy,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,5.3,"Organisational roles, responsibilities and authorities",Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,6.1,Actions to address risks and opportunities,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,6.2,Information security objectives and planning to achieve them,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,6.3,Planning of changes,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,7.1,Resources,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,7.2,Competence,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,7.3,Awareness,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,7.4,Communication,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,7.5,Documented information,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,8.1,Operational planning and control,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,8.2,Information security risk assessment,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,8.3,Information security risk treatment,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,9.1,"Monitoring, measurement, analysis and evaluation",Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,9.2,Internal audit,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,9.3,Management review,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,10.1,Continual improvement,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,10.2,Nonconformity and corrective action,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.1,Policies for information security,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.2,Information security roles and responsibilities,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.3,Segregation of duties,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.4,Management responsibilities,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.5,Contact with authorities,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.6,Contact with special interest groups,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.7,Threat intelligence,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.8,Information security in project management,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.9,Inventory of information and other associated assets,Organisational,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity DE,A.5.10,Acceptable use of information and other associated assets,Organisational,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity DE,A.5.11,Return of assets,Organisational,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity DE,A.5.12,Classification of information,Organisational,Local,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+Entity DE,A.5.13,Labelling of information,Organisational,Local,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+Entity DE,A.5.14,Information transfer,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.15,Access control,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity DE,A.5.16,Identity management,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity DE,A.5.17,Authentication information,Organisational,Local,2 - Medium,Mar 2027,,Mar 2029,Mar 2027; Mar 2029,Fictional sample
+Entity DE,A.5.18,Access rights,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity DE,A.5.19,Information security in supplier relationships,Organisational,Local,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+Entity DE,A.5.20,Addressing information security within supplier agreements,Organisational,Local,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+Entity DE,A.5.21,Managing information security in the ICT supply chain,Organisational,Local,2 - Medium,May 2027,,May 2029,May 2027; May 2029,Fictional sample
+Entity DE,A.5.22,"Monitoring, review and change management of supplier services",Organisational,Local,2 - Medium,May 2027,,May 2029,May 2027; May 2029,Fictional sample
+Entity DE,A.5.23,Information security for use of cloud services,Organisational,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.24,Information security incident management planning and preparation,Organisational,Local,2 - Medium,Jun 2027,,Jun 2029,Jun 2027; Jun 2029,Fictional sample
+Entity DE,A.5.25,Assessment and decision on information security events,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.26,Response to information security incidents,Organisational,Local,2 - Medium,Jun 2027,,Jun 2029,Jun 2027; Jun 2029,Fictional sample
+Entity DE,A.5.27,Learning from information security incidents,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.28,Collection of evidence,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.29,Information security during disruption,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.30,ICT readiness for business continuity,Organisational,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.31,"Legal, statutory, regulatory and contractual requirements",Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity DE,A.5.32,Intellectual property rights,Organisational,Local,2 - Medium,Jun 2027,,Jun 2029,Jun 2027; Jun 2029,Fictional sample
+Entity DE,A.5.33,Protection of records,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity DE,A.5.34,Privacy and protection of PII,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity DE,A.5.35,Independent review of information security,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.36,"Compliance with policies, rules and standards for information security",Organisational,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.5.37,Documented operating procedures,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.6.1,Screening,People,Local,3 - Standard,,,Sep 2029,Sep 2029,Fictional sample
+Entity DE,A.6.2,Terms and conditions of employment,People,Local,2 - Medium,Feb 2027,Feb 2028,,Feb 2027; Feb 2028,Fictional sample
+Entity DE,A.6.3,"Information security awareness, education and training",People,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity DE,A.6.4,Disciplinary process,People,Local,2 - Medium,Feb 2027,Feb 2028,,Feb 2027; Feb 2028,Fictional sample
+Entity DE,A.6.5,Responsibilities after termination or change of employment,People,Local,2 - Medium,Feb 2027,Feb 2028,,Feb 2027; Feb 2028,Fictional sample
+Entity DE,A.6.6,Confidentiality or non-disclosure agreements,People,Local,3 - Standard,,Sep 2028,,Sep 2028,Fictional sample
+Entity DE,A.6.7,Remote working,People,Local,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+Entity DE,A.6.8,Information security event reporting,People,Local,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+Entity DE,A.7.1,Physical security perimeters,Physical,Physical,2 - Medium,Jun 2027,Jun 2028,,Jun 2027; Jun 2028,Fictional sample
+Entity DE,A.7.2,Physical entry,Physical,Physical,1 - High,Jun 2027,Jun 2028,Jun 2029,Jun 2027; Jun 2028; Jun 2029,Fictional sample
+Entity DE,A.7.3,"Securing offices, rooms and facilities",Physical,Physical,1 - High,Jun 2027,Jun 2028,Jun 2029,Jun 2027; Jun 2028; Jun 2029,Fictional sample
+Entity DE,A.7.4,Physical security monitoring,Physical,Physical,1 - High,Jun 2027,Jun 2028,Jun 2029,Jun 2027; Jun 2028; Jun 2029,Fictional sample
+Entity DE,A.7.5,Protecting against physical and environmental threats,Physical,Physical,1 - High,Jun 2027,Jun 2028,Jun 2029,Jun 2027; Jun 2028; Jun 2029,Fictional sample
+Entity DE,A.7.6,Working in secure areas,Physical,Physical,2 - Medium,Jun 2027,Jun 2028,,Jun 2027; Jun 2028,Fictional sample
+Entity DE,A.7.7,Clear desk and clear screen,Physical,Physical,2 - Medium,Jun 2027,Jun 2028,,Jun 2027; Jun 2028,Fictional sample
+Entity DE,A.7.8,Equipment siting and protection,Physical,Physical,1 - High,Jun 2027,Jun 2028,Jun 2029,Jun 2027; Jun 2028; Jun 2029,Fictional sample
+Entity DE,A.7.9,Security of assets off-premises,Physical,Physical,2 - Medium,Jun 2027,Jun 2028,,Jun 2027; Jun 2028,Fictional sample
+Entity DE,A.7.10,Storage media,Physical,Physical,2 - Medium,Jun 2027,Jun 2028,,Jun 2027; Jun 2028,Fictional sample
+Entity DE,A.7.11,Supporting utilities,Physical,Physical,2 - Medium,Jun 2027,Jun 2028,,Jun 2027; Jun 2028,Fictional sample
+Entity DE,A.7.12,Cabling security,Physical,Physical,3 - Standard,,Jun 2028,,Jun 2028,Fictional sample
+Entity DE,A.7.13,Equipment maintenance,Physical,Physical,1 - High,Jun 2027,Jun 2028,Jun 2029,Jun 2027; Jun 2028; Jun 2029,Fictional sample
+Entity DE,A.7.14,Secure disposal or re-use of equipment,Physical,Physical,2 - Medium,Jun 2027,Jun 2028,,Jun 2027; Jun 2028,Fictional sample
+Entity DE,A.8.1,User endpoint devices,Technological,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity DE,A.8.2,Privileged access rights,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.3,Information access restriction,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.4,Access to source code,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.5,Secure authentication,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.6,Capacity management,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.7,Protection against malware,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.8,Management of technical vulnerabilities,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.9,Configuration management,Technological,Local,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity DE,A.8.10,Information deletion,Technological,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity DE,A.8.11,Data masking,Technological,Local,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity DE,A.8.12,Data leakage prevention,Technological,Local,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity DE,A.8.13,Information backup,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.14,Redundancy of information processing facilities,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.15,Logging,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.16,Monitoring activities,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.17,Clock synchronisation,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.18,Use of privileged utility programs,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.19,Installation of software on operational systems,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.20,Networks security,Technological,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity DE,A.8.21,Security of network services,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.22,Segregation of networks,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.23,Web filtering,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.24,Use of cryptography,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.25,Secure development life cycle,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.26,Application security requirements,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.27,Secure system architecture and engineering principles,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.28,Secure coding,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.29,Security testing in development and acceptance,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.30,Outsourced development,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.31,"Separation of development, test and production environments",Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.32,Change management,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.33,Test information,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity DE,A.8.34,Protection of information systems during audit testing,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,4.1,Understanding the organisation and its context,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,4.2,Understanding the needs and expectations of interested parties,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,4.3,Determining the scope of the ISMS,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,4.4,Information security management system,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,5.1,Leadership and commitment,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,5.2,Policy,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,5.3,"Organisational roles, responsibilities and authorities",Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,6.1,Actions to address risks and opportunities,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,6.2,Information security objectives and planning to achieve them,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,6.3,Planning of changes,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,7.1,Resources,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,7.2,Competence,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,7.3,Awareness,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,7.4,Communication,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,7.5,Documented information,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,8.1,Operational planning and control,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,8.2,Information security risk assessment,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,8.3,Information security risk treatment,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,9.1,"Monitoring, measurement, analysis and evaluation",Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,9.2,Internal audit,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,9.3,Management review,Clause,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,10.1,Continual improvement,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,10.2,Nonconformity and corrective action,Clause,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.1,Policies for information security,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.2,Information security roles and responsibilities,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.3,Segregation of duties,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.4,Management responsibilities,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.5,Contact with authorities,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.6,Contact with special interest groups,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.7,Threat intelligence,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.8,Information security in project management,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.9,Inventory of information and other associated assets,Organisational,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity ES,A.5.10,Acceptable use of information and other associated assets,Organisational,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity ES,A.5.11,Return of assets,Organisational,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity ES,A.5.12,Classification of information,Organisational,Local,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+Entity ES,A.5.13,Labelling of information,Organisational,Local,1 - High,Jan 2027,Jan 2028,Jan 2029,Jan 2027; Jan 2028; Jan 2029,Fictional sample
+Entity ES,A.5.14,Information transfer,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.15,Access control,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity ES,A.5.16,Identity management,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity ES,A.5.17,Authentication information,Organisational,Local,2 - Medium,Mar 2027,,Mar 2029,Mar 2027; Mar 2029,Fictional sample
+Entity ES,A.5.18,Access rights,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity ES,A.5.19,Information security in supplier relationships,Organisational,Local,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+Entity ES,A.5.20,Addressing information security within supplier agreements,Organisational,Local,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+Entity ES,A.5.21,Managing information security in the ICT supply chain,Organisational,Local,2 - Medium,May 2027,,May 2029,May 2027; May 2029,Fictional sample
+Entity ES,A.5.22,"Monitoring, review and change management of supplier services",Organisational,Local,2 - Medium,May 2027,,May 2029,May 2027; May 2029,Fictional sample
+Entity ES,A.5.23,Information security for use of cloud services,Organisational,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.24,Information security incident management planning and preparation,Organisational,Local,2 - Medium,Jun 2027,,Jun 2029,Jun 2027; Jun 2029,Fictional sample
+Entity ES,A.5.25,Assessment and decision on information security events,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.26,Response to information security incidents,Organisational,Local,2 - Medium,Jun 2027,,Jun 2029,Jun 2027; Jun 2029,Fictional sample
+Entity ES,A.5.27,Learning from information security incidents,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.28,Collection of evidence,Organisational,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.29,Information security during disruption,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.30,ICT readiness for business continuity,Organisational,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.31,"Legal, statutory, regulatory and contractual requirements",Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity ES,A.5.32,Intellectual property rights,Organisational,Local,2 - Medium,Jun 2027,,Jun 2029,Jun 2027; Jun 2029,Fictional sample
+Entity ES,A.5.33,Protection of records,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity ES,A.5.34,Privacy and protection of PII,Organisational,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity ES,A.5.35,Independent review of information security,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.36,"Compliance with policies, rules and standards for information security",Organisational,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.5.37,Documented operating procedures,Organisational,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.6.1,Screening,People,Local,3 - Standard,,,Sep 2029,Sep 2029,Fictional sample
+Entity ES,A.6.2,Terms and conditions of employment,People,Local,2 - Medium,Feb 2027,Feb 2028,,Feb 2027; Feb 2028,Fictional sample
+Entity ES,A.6.3,"Information security awareness, education and training",People,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity ES,A.6.4,Disciplinary process,People,Local,2 - Medium,Feb 2027,Feb 2028,,Feb 2027; Feb 2028,Fictional sample
+Entity ES,A.6.5,Responsibilities after termination or change of employment,People,Local,2 - Medium,Feb 2027,Feb 2028,,Feb 2027; Feb 2028,Fictional sample
+Entity ES,A.6.6,Confidentiality or non-disclosure agreements,People,Local,3 - Standard,,Sep 2028,,Sep 2028,Fictional sample
+Entity ES,A.6.7,Remote working,People,Local,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+Entity ES,A.6.8,Information security event reporting,People,Local,2 - Medium,Sep 2027,Sep 2028,,Sep 2027; Sep 2028,Fictional sample
+Entity ES,A.7.1,Physical security perimeters,Physical,Physical,2 - Medium,May 2027,May 2028,,May 2027; May 2028,Fictional sample
+Entity ES,A.7.2,Physical entry,Physical,Physical,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+Entity ES,A.7.3,"Securing offices, rooms and facilities",Physical,Physical,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+Entity ES,A.7.4,Physical security monitoring,Physical,Physical,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+Entity ES,A.7.5,Protecting against physical and environmental threats,Physical,Physical,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+Entity ES,A.7.6,Working in secure areas,Physical,Physical,2 - Medium,May 2027,May 2028,,May 2027; May 2028,Fictional sample
+Entity ES,A.7.7,Clear desk and clear screen,Physical,Physical,2 - Medium,May 2027,May 2028,,May 2027; May 2028,Fictional sample
+Entity ES,A.7.8,Equipment siting and protection,Physical,Physical,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+Entity ES,A.7.9,Security of assets off-premises,Physical,Physical,2 - Medium,May 2027,May 2028,,May 2027; May 2028,Fictional sample
+Entity ES,A.7.10,Storage media,Physical,Physical,2 - Medium,May 2027,May 2028,,May 2027; May 2028,Fictional sample
+Entity ES,A.7.11,Supporting utilities,Physical,Physical,2 - Medium,May 2027,May 2028,,May 2027; May 2028,Fictional sample
+Entity ES,A.7.12,Cabling security,Physical,Physical,3 - Standard,,May 2028,,May 2028,Fictional sample
+Entity ES,A.7.13,Equipment maintenance,Physical,Physical,1 - High,May 2027,May 2028,May 2029,May 2027; May 2028; May 2029,Fictional sample
+Entity ES,A.7.14,Secure disposal or re-use of equipment,Physical,Physical,2 - Medium,May 2027,May 2028,,May 2027; May 2028,Fictional sample
+Entity ES,A.8.1,User endpoint devices,Technological,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity ES,A.8.2,Privileged access rights,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.3,Information access restriction,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.4,Access to source code,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.5,Secure authentication,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.6,Capacity management,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.7,Protection against malware,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.8,Management of technical vulnerabilities,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.9,Configuration management,Technological,Local,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity ES,A.8.10,Information deletion,Technological,Local,1 - High,Feb 2027,Feb 2028,Feb 2029,Feb 2027; Feb 2028; Feb 2029,Fictional sample
+Entity ES,A.8.11,Data masking,Technological,Local,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity ES,A.8.12,Data leakage prevention,Technological,Local,1 - High,Apr 2027,Apr 2028,Apr 2029,Apr 2027; Apr 2028; Apr 2029,Fictional sample
+Entity ES,A.8.13,Information backup,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.14,Redundancy of information processing facilities,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.15,Logging,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.16,Monitoring activities,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.17,Clock synchronisation,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.18,Use of privileged utility programs,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.19,Installation of software on operational systems,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.20,Networks security,Technological,Local,1 - High,Mar 2027,Mar 2028,Mar 2029,Mar 2027; Mar 2028; Mar 2029,Fictional sample
+Entity ES,A.8.21,Security of network services,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.22,Segregation of networks,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.23,Web filtering,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.24,Use of cryptography,Technological,Central,1 - High,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.25,Secure development life cycle,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.26,Application security requirements,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.27,Secure system architecture and engineering principles,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.28,Secure coding,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.29,Security testing in development and acceptance,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.30,Outsourced development,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.31,"Separation of development, test and production environments",Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.32,Change management,Technological,Central,2 - Medium,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.33,Test information,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample
+Entity ES,A.8.34,Protection of information systems during audit testing,Technological,Central,3 - Standard,N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),N/A – central (HQ),Fictional sample

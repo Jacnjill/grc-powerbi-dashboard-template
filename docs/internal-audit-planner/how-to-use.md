@@ -4,7 +4,7 @@ comments: true
 
 # How to use the template
 
-Work from a copy of the [sample workbook](downloads.md). Keep the original as a reference. Every sample row is flagged *Fictional sample* and should be replaced before the plan is used in anger.
+Work from a copy of the [sample workbook](downloads.md) or the [location matrix](location-matrix.md). Keep the original as a reference. Every sample row is flagged *Fictional sample* and should be replaced before the plan is used in anger.
 
 The seven steps are: confirm the control list and operating model; plug in findings, trails and missed audits; plug in maturity; re-apply the priority rules; schedule the first year; assign people and set status; agree the plan and keep it current.
 

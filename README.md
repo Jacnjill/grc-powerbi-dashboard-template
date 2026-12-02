@@ -14,7 +14,7 @@ This repository is a **design and build kit**, not a pre-built `.pbix`. It gives
 - An executive colour theme, including a valid Power BI theme file
 - Fictional sample data so you can prototype before connecting a live workbook
 - A step-by-step Desktop build, publishing and reuse checklist
-- A control-based Internal Audit Planner, with a fictional sample plan, calendar and Word templates
+- A control-based Internal Audit Planner, with a fictional sample plan, location matrix, calendar and Word templates
 
 All placeholders are generic (`<Entity>`, `<Country>`, `<Owner>`). There is no client or organisation-specific content. Every sample record is clearly marked as fictional.
 
@@ -29,7 +29,7 @@ All placeholders are generic (`<Entity>`, `<Country>`, `<Owner>`). There is no c
 7. Build the four report pages from `docs/03-report-pages.md`.
 8. Work through `docs/06-build-checklist.md` before publishing.
 
-To use the Internal Audit Planner, start at the [Internal Audit Planner](https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/) section of the documentation site, or open `sample-data/internal-audit-planner/Internal_Audit_Plan_SAMPLE.xlsx`.
+To use the Internal Audit Planner, start at the [Internal Audit Planner](https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/) section of the documentation site, or open `sample-data/internal-audit-planner/Internal_Audit_Plan_SAMPLE.xlsx` and `sample-data/internal-audit-planner/Clause_Control_Location_Matrix_SAMPLE.xlsx`.
 
 If your column names differ, keep the mapping table as the single source of truth and rename columns in Power Query. Leave the DAX names and page specifications unchanged where you can.
 

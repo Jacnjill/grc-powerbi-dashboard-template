@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the fictional Internal Audit Planner sample workbook, CSVs and Word templates.
+"""Generate the fictional Internal Audit Planner sample workbook, location matrix, CSVs and Word templates.
 
 All rows are flagged "Fictional sample". Nothing in this file is live evidence
 or a real organisation. Re-run from the repository root:
@@ -30,6 +30,11 @@ OUT_DIR = ROOT / "sample-data" / "internal-audit-planner"
 OUT_XLSX = OUT_DIR / "Internal_Audit_Plan_SAMPLE.xlsx"
 OUT_REPORT = OUT_DIR / "Internal_Audit_Report_TEMPLATE.docx"
 OUT_PROCESS = OUT_DIR / "Internal_Audit_Process_TEMPLATE.docx"
+OUT_MATRIX_XLSX = OUT_DIR / "Clause_Control_Location_Matrix_SAMPLE.xlsx"
+OUT_MATRIX_CSV = OUT_DIR / "location_matrix.csv"
+MATRIX_PREVIEW = (
+    ROOT / "docs" / "internal-audit-planner" / "includes" / "location-matrix-preview.md"
+)
 DATA_FLAG = "Fictional sample"
 
 NAVY = "1B365D"
@@ -63,6 +68,43 @@ STATUS_VALUES = "Planned,In progress,Complete,Deferred,Cancelled,Scheduled in la
 CENTRAL = "Central"
 LOCAL = "Local"
 PHYSICAL = "Physical"
+
+LOCATIONS = ["HQ (UK)", "Entity FR", "Entity DE", "Entity ES"]
+NA_CENTRAL = "N/A – central (HQ)"
+NA_FILL = PatternFill("solid", fgColor="E6E8EB")
+NA_FONT = Font(name="Calibri", size=9, italic=True, color="5B6770")
+MATRIX_FONT = Font(name="Calibri", size=9, color="3D4F61")
+MATRIX_HEADER_ALIGN = Alignment(
+    textRotation=90, horizontal="center", vertical="bottom", wrap_text=True
+)
+# Physical fieldwork month by entity in the sample visit calendar.
+# High-tier physical controls also have an HQ (UK) follow-up in March.
+PHYSICAL_MONTHS_BY_LOCATION = {
+    "HQ (UK)": ["Sep"],
+    "Entity FR": ["Apr"],
+    "Entity ES": ["May"],
+    "Entity DE": ["Jun"],
+}
+
+# First-year months for Standard-tier rows that are not in 2027. Later years
+# reuse the 2027 month where one exists. Local work stays out of July and August.
+STANDARD_LATER_MONTH = {
+    "A.5.1": "Jul",
+    "A.5.3": "Jul",
+    "A.5.5": "Aug",
+    "A.5.6": "Jul",
+    "A.5.28": "Aug",
+    "A.6.1": "Sep",
+    "A.6.6": "Sep",
+    "A.8.17": "Aug",
+    "A.8.18": "Jul",
+    "A.8.23": "Aug",
+    "A.8.27": "Jul",
+    "A.8.30": "Aug",
+    "A.8.31": "Aug",
+    "A.8.33": "Jul",
+    "A.8.34": "Aug",
+}
 
 # ISO/IEC 27001:2022 clauses (4.1-10.2) and Annex A controls (A.5.1-A.8.34).
 # operation is a planning assumption for the sample, not a live Statement of Applicability.
@@ -1264,6 +1306,397 @@ def write_process_template() -> None:
     doc.save(OUT_PROCESS)
 
 
+
+def months_in_year(row: dict, year: int) -> list[str]:
+    """Return planned months for a control in a given year of the sample cycle."""
+    if year == 2027:
+        return list(row["_months"])
+    flag = row["2028 cycle"] if year == 2028 else row["2029 cycle"]
+    if flag != "Y":
+        return []
+    if row["_months"]:
+        return list(row["_months"])
+    if row["Operation"] == PHYSICAL:
+        months = ["Apr", "May", "Jun", "Sep"]
+        if row["Priority"].startswith("1"):
+            months = ["Mar"] + months
+        return months
+    month = STANDARD_LATER_MONTH.get(row["Control ID"])
+    return [month] if month else []
+
+
+def months_at_location(row: dict, location: str, year: int) -> list[str] | None:
+    """Return months at a location, or None when the control is only tested at HQ.
+
+    A None return means the cell should be marked N/A – central (HQ). An empty
+    list means the control is in scope at that location but not scheduled in
+    that year.
+    """
+    if row["Operation"] == CENTRAL and location != "HQ (UK)":
+        return None
+    months = months_in_year(row, year)
+    if row["Operation"] != PHYSICAL:
+        return months
+    allowed = list(PHYSICAL_MONTHS_BY_LOCATION[location])
+    if location == "HQ (UK)" and "Mar" in months:
+        allowed = ["Mar"] + allowed
+    return [m for m in months if m in allowed]
+
+
+def format_months(months: list[str] | None, year: int | None = None) -> str:
+    if months is None:
+        return NA_CENTRAL
+    if year is None:
+        return "; ".join(months)
+    return "; ".join(f"{m} {year}" for m in months)
+
+
+def matrix_cell(row: dict, location: str, year: int | None) -> str:
+    years = [2027, 2028, 2029] if year is None else [year]
+    if row["Operation"] == CENTRAL and location != "HQ (UK)":
+        return NA_CENTRAL
+    parts: list[str] = []
+    for y in years:
+        months = months_at_location(row, location, y)
+        if months:
+            parts.extend(f"{m} {y}" for m in months)
+    return "; ".join(parts)
+
+
+def header_label(cid: str, name: str) -> str:
+    return f"{cid} {name}"
+
+
+def matrix_long_rows(plan: list[dict]) -> list[dict]:
+    out = []
+    for location in LOCATIONS:
+        for row in plan:
+            rec = {
+                "Location": location,
+                "Control ID": row["Control ID"],
+                "Control / clause name": row["Control / clause name"],
+                "Theme": row["Theme"],
+                "Operation": row["Operation"],
+                "Priority": row["Priority"],
+                "2027": matrix_cell(row, location, 2027),
+                "2028": matrix_cell(row, location, 2028),
+                "2029": matrix_cell(row, location, 2029),
+                "All years": matrix_cell(row, location, None),
+                "Data flag": DATA_FLAG,
+            }
+            out.append(rec)
+    return out
+
+
+MATRIX_LONG_COLS = [
+    "Location", "Control ID", "Control / clause name", "Theme", "Operation",
+    "Priority", "2027", "2028", "2029", "All years", "Data flag",
+]
+
+
+def _priority_fill(priority: str) -> tuple[PatternFill, Font]:
+    if priority.startswith("1"):
+        return HIGH_FILL, Font(name="Calibri", size=9, color="9C2B27", bold=True)
+    if priority.startswith("2"):
+        return MEDIUM_FILL, Font(name="Calibri", size=9, color="8A5A00", bold=True)
+    return STANDARD_FILL, Font(name="Calibri", size=9, color="1E6B3A", bold=True)
+
+
+def _write_matrix_sheet(ws, plan: list[dict], year: int | None, title: str) -> None:
+    ws.sheet_properties.tabColor = NAVY
+    last_col = 1 + len(plan)
+
+    title_cell = ws.cell(1, 1, title)
+    title_cell.font = Font(name="Calibri", bold=True, size=14, color=NAVY)
+    ws.merge_cells(start_row=1, start_column=1, end_row=1, end_column=last_col)
+
+    disclaimer = ws.cell(
+        2, 1,
+        "FICTIONAL SAMPLE DATA — not live evidence. Example Org only. "
+        "Each column is one ISO/IEC 27001:2022 clause or Annex A control. "
+        "Each row is the location where the test is performed. "
+        "Cells show the planned month(s). "
+        f'"{NA_CENTRAL}" means the control is tested once at HQ and relied on by the other entities.',
+    )
+    disclaimer.font = Font(name="Calibri", italic=True, size=10, color="9C2B27")
+    disclaimer.alignment = WRAP
+    ws.merge_cells(start_row=2, start_column=1, end_row=2, end_column=last_col)
+    ws.row_dimensions[1].height = 22
+    ws.row_dimensions[2].height = 36
+
+    loc_header = ws.cell(3, 1, "Location")
+    loc_header.font = HEADER_FONT
+    loc_header.fill = HEADER_FILL
+    loc_header.alignment = Alignment(vertical="center", horizontal="center", wrap_text=True)
+    loc_header.border = THIN
+
+    for c, row in enumerate(plan, start=2):
+        cell = ws.cell(3, c, header_label(row["Control ID"], row["Control / clause name"]))
+        cell.font = HEADER_FONT
+        cell.fill = HEADER_FILL
+        cell.alignment = MATRIX_HEADER_ALIGN
+        cell.border = THIN
+        ws.column_dimensions[get_column_letter(c)].width = 8
+    ws.row_dimensions[3].height = 150
+    ws.column_dimensions["A"].width = 16
+
+    for r, location in enumerate(LOCATIONS, start=4):
+        loc_cell = ws.cell(r, r and 1, location)
+        loc_cell = ws.cell(r, 1, location)
+        loc_cell.font = Font(name="Calibri", size=11, bold=True, color="3D4F61")
+        loc_cell.fill = PatternFill("solid", fgColor="EEF2F5")
+        loc_cell.alignment = Alignment(vertical="center", horizontal="left", wrap_text=True)
+        loc_cell.border = THIN
+        ws.row_dimensions[r].height = 36
+        for c, row in enumerate(plan, start=2):
+            value = matrix_cell(row, location, year)
+            cell = ws.cell(r, c, value)
+            cell.alignment = Alignment(vertical="center", horizontal="center", wrap_text=True)
+            cell.border = THIN
+            if value == NA_CENTRAL:
+                cell.fill = NA_FILL
+                cell.font = NA_FONT
+            elif value:
+                fill, font = _priority_fill(row["Priority"])
+                cell.fill = fill
+                cell.font = font
+            else:
+                cell.font = MATRIX_FONT
+
+    # Group clause columns and Annex A columns so they can be collapsed.
+    clause_n = sum(1 for row in plan if not row["Control ID"].startswith("A."))
+    annex_start = 2 + clause_n
+    ws.column_dimensions.group("B", get_column_letter(1 + clause_n), hidden=False)
+    ws.column_dimensions.group(
+        get_column_letter(annex_start), get_column_letter(last_col), hidden=False
+    )
+
+    ws.freeze_panes = "B4"
+    ws.auto_filter.ref = f"A3:{get_column_letter(last_col)}7"
+    ws.oddHeader.left.text = "FICTIONAL SAMPLE DATA — not live evidence"
+    ws.oddFooter.left.text = "GRC Power BI dashboard template — Internal Audit Planner — location matrix"
+    ws.page_setup.orientation = "landscape"
+    ws.page_setup.paperSize = ws.PAPERSIZE_A3
+    ws.page_setup.fitToPage = False
+    ws.print_title_rows = "1:3"
+    ws.print_title_cols = "A:A"
+    ws.sheet_view.zoomScale = 80
+    ws.sheet_view.showGridLines = False
+
+
+def write_matrix_key_sheet(ws) -> None:
+    ws.sheet_properties.tabColor = NAVY
+    title = ws.cell(1, 1, "Clause and Annex A location matrix — fictional sample (Example Org)")
+    title.font = Font(name="Calibri", bold=True, size=16, color=NAVY)
+    ws.merge_cells("A1:B1")
+    subtitle = ws.cell(2, 1, "FICTIONAL SAMPLE DATA — not live evidence. Every cell is derived from the sample plan.")
+    subtitle.font = Font(name="Calibri", italic=True, size=11, color="9C2B27")
+    ws.merge_cells("A2:B2")
+
+    sections = [
+        (
+            "What this workbook is",
+            [
+                "A location-by-control view of the fictional Example Org internal audit plan for 2027-2029.",
+                "Each column is one ISO/IEC 27001:2022 requirement: 23 clauses (4.1-10.2) and 93 Annex A controls (A.5.1-A.8.34), 116 columns in total. The header is the control ID and its short title.",
+                "Each row is a location where testing is performed: HQ (UK), Entity FR, Entity DE and Entity ES.",
+                "The All years sheet lists every planned month in the cycle. The 2027, 2028 and 2029 sheets show that year only.",
+                "This matrix is generated from the same sample plan as Internal_Audit_Plan_SAMPLE.xlsx. It is not live evidence and is not from a real organisation.",
+            ],
+        ),
+        (
+            "How to read a cell",
+            [
+                "A coloured cell lists the month(s) and year(s) when that control is planned at that location, for example \"Mar 2027; Mar 2029\".",
+                f"\"{NA_CENTRAL}\" (grey, italic) means the control is operated once for the group and is tested only at HQ (UK). The other entities rely on that test.",
+                "A blank cell means the control is in scope at that location but is not scheduled in the year (or years) shown on the sheet.",
+                "Colour follows the sample priority tier of the control: High (rose), Medium (amber), Standard (green).",
+            ],
+        ),
+        (
+            "Where a test is performed",
+            [
+                "Central controls are tested once, at HQ (UK), desk-based or remotely.",
+                "Local controls are tested at all four entities in the same month, remotely where possible.",
+                "Physical controls follow the sample visit calendar: Entity FR in April, Entity ES in May, Entity DE in June, and HQ (UK) walk-rounds in September. High-tier physical controls also have an HQ follow-up in March.",
+                "There is no Entity FR, Entity DE or Entity ES fieldwork in July or August.",
+            ],
+        ),
+        (
+            "Later-year months",
+            [
+                "Where a control already has a 2027 month, 2028 and 2029 reuse that same month pattern, including the March HQ follow-up for High-tier physical controls.",
+                "Standard-tier controls are not in 2027. They are given a later-year month as follows (still inside January-September, with no international work in July or August):",
+                "HQ-only (Central): A.5.1, A.5.3, A.5.6, A.8.18, A.8.27, A.8.33 in July; A.5.5, A.5.28, A.8.17, A.8.23, A.8.30, A.8.31, A.8.34 in August.",
+                "All entities (Local): A.6.1 and A.6.6 in September.",
+                "On-site (Physical): A.7.12 follows the visit calendar in 2028 (April, May, June, September).",
+            ],
+        ),
+        (
+            "How to replace the sample data",
+            [
+                "Start from the Plan tab in Internal_Audit_Plan_SAMPLE.xlsx (or plan.csv), or edit the generator and re-run it. Do not treat these months as live bookings.",
+                "Confirm Central, Local and Physical against your Statement of Applicability, then overwrite findings, maturity and dates with your own programme.",
+                "pip install -r scripts/requirements.txt && python3 scripts/generate_internal_audit_plan.py",
+            ],
+        ),
+    ]
+
+    r = 4
+    for heading, bullets in sections:
+        cell = ws.cell(r, 1, heading)
+        cell.font = Font(name="Calibri", bold=True, size=13, color="FFFFFF")
+        cell.fill = HEADER_FILL
+        ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=2)
+        r += 1
+        for bullet in bullets:
+            ws.cell(r, 1, "•").font = BODY_FONT
+            body = ws.cell(r, 2, bullet)
+            body.font = BODY_FONT
+            body.alignment = WRAP
+            ws.row_dimensions[r].height = 36
+            r += 1
+        r += 1
+
+    swatch_row = r
+    ws.cell(swatch_row, 1, "Swatches").font = Font(name="Calibri", bold=True, color="FFFFFF")
+    ws.cell(swatch_row, 1).fill = HEADER_FILL
+    for col, label, fill, font_color in (
+        (2, "1 - High", HIGH_FILL, "9C2B27"),
+        (3, "2 - Medium", MEDIUM_FILL, "8A5A00"),
+        (4, "3 - Standard", STANDARD_FILL, "1E6B3A"),
+        (5, NA_CENTRAL, NA_FILL, "5B6770"),
+    ):
+        cell = ws.cell(swatch_row, col, label)
+        cell.fill = fill
+        cell.font = Font(name="Calibri", bold=True, italic=(col == 5), color=font_color, size=9 if col == 5 else 11)
+        cell.alignment = CENTRE
+        cell.border = THIN
+        ws.column_dimensions[get_column_letter(col)].width = 28 if col == 5 else 16
+
+    ws.column_dimensions["A"].width = 18
+    ws.column_dimensions["B"].width = 110
+    ws.freeze_panes = "A4"
+    ws.oddHeader.left.text = "FICTIONAL SAMPLE DATA — not live evidence"
+    ws.oddFooter.left.text = "GRC Power BI dashboard template — Internal Audit Planner — location matrix"
+    ws.page_setup.orientation = "landscape"
+    ws.page_setup.fitToPage = True
+    ws.page_setup.fitToWidth = 1
+    ws.page_setup.fitToHeight = 0
+    ws.sheet_view.showGridLines = False
+
+
+def write_matrix_workbook(plan: list[dict]) -> None:
+    wb = Workbook()
+    wb.properties.title = "Clause and Annex A location matrix 2027-2029 — fictional sample"
+    wb.properties.subject = "FICTIONAL SAMPLE DATA — do not use as live evidence"
+    wb.properties.creator = "GRC Power BI dashboard template"
+    wb.properties.description = (
+        "Fictional sample location-by-control internal audit matrix for Example Org. "
+        "Every cell is flagged as sample data. It is not a real organisation."
+    )
+    wb.calculation = CalcProperties(calcMode="auto")
+
+    sheets = [
+        ("All years", None, "Location matrix — all years 2027-2029 — fictional sample (Example Org)"),
+        ("2027", 2027, "Location matrix — 2027 — fictional sample (Example Org)"),
+        ("2028", 2028, "Location matrix — 2028 — fictional sample (Example Org)"),
+        ("2029", 2029, "Location matrix — 2029 — fictional sample (Example Org)"),
+    ]
+    first = True
+    for name, year, title in sheets:
+        if first:
+            ws = wb.active
+            ws.title = name
+            first = False
+        else:
+            ws = wb.create_sheet(name)
+        _write_matrix_sheet(ws, plan, year, title)
+
+    write_matrix_key_sheet(wb.create_sheet("Key"))
+    OUT_MATRIX_XLSX.parent.mkdir(parents=True, exist_ok=True)
+    wb.save(OUT_MATRIX_XLSX)
+
+
+def _html_escape(value: str) -> str:
+    return (
+        value.replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+        .replace('"', "&quot;")
+    )
+
+
+def _priority_class(priority: str) -> str:
+    if priority.startswith("1"):
+        return "matrix-high"
+    if priority.startswith("2"):
+        return "matrix-medium"
+    return "matrix-standard"
+
+
+def _preview_table(plan: list[dict], year: int | None) -> str:
+    lines = [
+        '<div class="matrix-scroll">',
+        '<table class="matrix-preview">',
+        "<thead>",
+        "<tr>",
+        "<th>Control</th>",
+        "<th>Name</th>",
+        "<th>Priority</th>",
+        "<th>Operation</th>",
+    ]
+    for location in LOCATIONS:
+        lines.append(f"<th>{_html_escape(location)}</th>")
+    lines.append("</tr>")
+    lines.append("</thead>")
+    lines.append("<tbody>")
+    for row in plan:
+        lines.append("<tr>")
+        lines.append(f'<th scope="row">{_html_escape(row["Control ID"])}</th>')
+        lines.append(f'<td>{_html_escape(row["Control / clause name"])}</td>')
+        pri = row["Priority"]
+        lines.append(f'<td class="{_priority_class(pri)}">{_html_escape(pri)}</td>')
+        lines.append(f'<td>{_html_escape(row["Operation"])}</td>')
+        for location in LOCATIONS:
+            value = matrix_cell(row, location, year)
+            css = ""
+            if value == NA_CENTRAL:
+                css = ' class="matrix-na"'
+            elif value:
+                css = f' class="{_priority_class(row["Priority"])}"'
+            shown = _html_escape(value).replace("; ", "<br>") if value else ""
+            lines.append(f"<td{css}>{shown}</td>")
+        lines.append("</tr>")
+    lines.append("</tbody>")
+    lines.append("</table>")
+    lines.append("</div>")
+    return "\n".join(lines)
+
+
+def write_matrix_preview(plan: list[dict]) -> None:
+    tabs = [
+        ("All years", None),
+        ("2027", 2027),
+        ("2028", 2028),
+        ("2029", 2029),
+    ]
+    chunks = [
+        "<!-- Generated by scripts/generate_internal_audit_plan.py. Do not edit by hand. -->",
+        "",
+        "The tables below are a transposed view of the workbook: each row is a clause or Annex A control, and each column is a location. Download the Excel file for the wide layout (one column per requirement).",
+        "",
+    ]
+    for label, year in tabs:
+        chunks.append(f'=== "{label}"')
+        chunks.append("")
+        for line in _preview_table(plan, year).splitlines():
+            chunks.append(f"    {line}")
+        chunks.append("")
+    MATRIX_PREVIEW.parent.mkdir(parents=True, exist_ok=True)
+    MATRIX_PREVIEW.write_text("\n".join(chunks) + "\n", encoding="utf-8")
+
+
 def summarise(plan: list[dict], cal: list[dict]) -> None:
     pri = Counter(r["Priority"] for r in plan)
     in_2027 = [r for r in plan if r["2027"] == "Y"]
@@ -1299,11 +1732,18 @@ def main() -> None:
     write_workbook(plan, cal, summary)
     _write_csv(OUT_DIR / "plan.csv", PLAN_COLS, plan)
     _write_csv(OUT_DIR / "calendar.csv", CAL_COLS, cal)
+    write_matrix_workbook(plan)
+    long_rows = matrix_long_rows(plan)
+    _write_csv(OUT_MATRIX_CSV, MATRIX_LONG_COLS, long_rows)
+    write_matrix_preview(plan)
     write_report_template()
     write_process_template()
     summarise(plan, cal)
     print(f"Wrote {OUT_XLSX}")
     print(f"Wrote {OUT_DIR / 'plan.csv'} and {OUT_DIR / 'calendar.csv'}")
+    print(f"Wrote {OUT_MATRIX_XLSX}")
+    print(f"Wrote {OUT_MATRIX_CSV}")
+    print(f"Wrote {MATRIX_PREVIEW}")
     print(f"Wrote {OUT_REPORT}")
     print(f"Wrote {OUT_PROCESS}")
 

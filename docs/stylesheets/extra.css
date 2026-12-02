@@ -29,3 +29,108 @@
 [data-md-color-scheme="slate"] .md-typeset table:not([class]) th {
   background-color: #2E6B8A;
 }
+
+
+/* Transposed location-matrix preview: sticky first columns, priority fills. */
+.matrix-scroll {
+  overflow: auto;
+  max-height: 70vh;
+  margin: 0.8rem 0 1.2rem;
+  border: 1px solid var(--md-default-fg-color--lightest, #d0d5da);
+  border-radius: 4px;
+}
+
+.matrix-preview {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.72rem;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.matrix-preview th,
+.matrix-preview td {
+  padding: 0.35rem 0.55rem;
+  border-right: 1px solid var(--md-default-fg-color--lightest, #e6e8eb);
+  border-bottom: 1px solid var(--md-default-fg-color--lightest, #e6e8eb);
+  vertical-align: top;
+}
+
+.matrix-preview thead th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background-color: #1B365D;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.matrix-preview tbody th,
+.matrix-preview thead th:nth-child(1),
+.matrix-preview thead th:nth-child(2) {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background-color: var(--md-default-bg-color, #ffffff);
+}
+
+.matrix-preview thead th:nth-child(1),
+.matrix-preview thead th:nth-child(2) {
+  z-index: 4;
+  background-color: #1B365D;
+  color: #ffffff;
+}
+
+.matrix-preview tbody th {
+  min-width: 4.2rem;
+  font-weight: 600;
+}
+
+.matrix-preview td:nth-child(2),
+.matrix-preview thead th:nth-child(2) {
+  position: sticky;
+  left: 4.2rem;
+  min-width: 16rem;
+  max-width: 22rem;
+  white-space: normal;
+}
+
+.matrix-preview tbody td:nth-child(2) {
+  position: sticky;
+  left: 4.2rem;
+  z-index: 2;
+  background-color: var(--md-default-bg-color, #ffffff);
+  white-space: normal;
+}
+
+.matrix-preview .matrix-high {
+  background-color: #F4C7C3;
+  color: #9C2B27;
+}
+
+.matrix-preview .matrix-medium {
+  background-color: #FCE8B2;
+  color: #8A5A00;
+}
+
+.matrix-preview .matrix-standard {
+  background-color: #C8E6C9;
+  color: #1E6B3A;
+}
+
+.matrix-preview .matrix-na {
+  background-color: #E6E8EB;
+  color: #5B6770;
+  font-style: italic;
+}
+
+[data-md-color-scheme="slate"] .matrix-preview thead th,
+[data-md-color-scheme="slate"] .matrix-preview thead th:nth-child(1),
+[data-md-color-scheme="slate"] .matrix-preview thead th:nth-child(2) {
+  background-color: #2E6B8A;
+}
+
+[data-md-color-scheme="slate"] .matrix-preview tbody th,
+[data-md-color-scheme="slate"] .matrix-preview tbody td:nth-child(2) {
+  background-color: var(--md-default-bg-color);
+}
