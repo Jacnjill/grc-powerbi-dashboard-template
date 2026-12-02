@@ -12,14 +12,28 @@ The workbook and the tables on this page are **fictional**. They belong to Examp
 
 | File | Description | Raw GitHub URL |
 | --- | --- | --- |
-| [Clause_Control_Location_Matrix_SAMPLE.xlsx](../downloads/Clause_Control_Location_Matrix_SAMPLE.xlsx) | Workbook with All years, 2027, 2028, 2029 and Key tabs. One column per clause (4.1–10.2) and Annex A control (A.5.1–A.8.34). Four location rows. Cells show the planned month(s). | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Clause_Control_Location_Matrix_SAMPLE.xlsx](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Clause_Control_Location_Matrix_SAMPLE.xlsx) |
-| [location_matrix.csv](../downloads/location_matrix.csv) | Long CSV of the same data: one row per location and control, with 2027, 2028, 2029 and All years columns. | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/location_matrix.csv](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/location_matrix.csv) |
+| [Clause_Control_Location_Matrix_SAMPLE.xlsx](../downloads/Clause_Control_Location_Matrix_SAMPLE.xlsx) | Workbook with All years, 2027, 2028, 2029, Header text and Key tabs. One column per clause (4.1–10.2) and Annex A control (A.5.1–A.8.34). Four location rows. Switch Short or Full headers in cell B2. | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Clause_Control_Location_Matrix_SAMPLE.xlsx](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Clause_Control_Location_Matrix_SAMPLE.xlsx) |
+| [location_matrix.csv](../downloads/location_matrix.csv) | Long CSV of the same data: one row per location and control, with a Full description column plus 2027, 2028, 2029 and All years. | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/location_matrix.csv](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/location_matrix.csv) |
 
 All planner files are also listed on the [downloads](downloads.md) page.
 
 ## How to read it
 
-The workbook has **117 columns** (Location, plus 23 clauses and 93 Annex A controls) and **four location rows**: HQ (UK), Entity FR, Entity DE and Entity ES. Headers are the control ID and its short title, for example `A.5.1 Policies for information security`. The first column and the header row are frozen. Clause columns and Annex A columns can be collapsed with Excel's outline controls.
+The workbook has **117 columns** (Location, plus 23 clauses and 93 Annex A controls) and **four location rows**: HQ (UK), Entity FR, Entity DE and Entity ES. The first column and the top five rows (title, header-style selector, and the display header) are frozen. Clause columns and Annex A columns can be collapsed with Excel's outline controls.
+
+### Short or Full headers
+
+Each clause and Annex A column has two headers, and you can choose which one is shown:
+
+- **Short** (the default) — the control ID and short title, for example `A.5.1 Policies for information security`.
+- **Full** — the control ID plus an original planning summary of what the requirement covers, tagged with its theme and whether it is tested as Central, Local or Physical. These summaries are written for this template. They are **not** copied from ISO/IEC 27001 and they are not a substitute for the standard.
+
+How to switch, in a way that works in Excel, Google Sheets and LibreOffice:
+
+1. On any year sheet, go to cell **B2** (Header style) and choose **Short** or **Full** from the drop-down. The display header in row 5 updates at once. Each year sheet has its own B2.
+2. Optionally, in Excel or LibreOffice, click the outline **+ / −** at the left of row 5 to show or hide the two source header rows (rows 3 and 4). Google Sheets always honours the B2 drop-down; the outline buttons may not appear after an import, but you can still unhide rows 3 and 4, or use the **Header text** sheet, which lists every Short and Full header in a readable table.
+
+The Key tab repeats these instructions.
 
 | Cell | Meaning |
 | --- | --- |
@@ -39,7 +53,7 @@ The All years sheet lists every planned month in the 2027–2029 cycle. Use the 
 
 ## Preview
 
-The Excel file is too wide to show as-is in a browser, so the preview below is **transposed**: each row is a clause or Annex A control, and each column is a location. Use the year tabs, or download the workbook for the wide layout.
+The Excel file is too wide to show as-is in a browser, so the preview below is **transposed**: each row is a clause or Annex A control, and each column is a location. Use the year tabs, or download the workbook for the wide layout. Tick **Show full descriptions** to add a Summary column, or hover a control name to read the same text.
 
 --8<-- "docs/internal-audit-planner/includes/location-matrix-preview.md"
 

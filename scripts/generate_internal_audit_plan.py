@@ -106,6 +106,144 @@ STANDARD_LATER_MONTH = {
     "A.8.34": "Aug",
 }
 
+# Original planning summaries for the Full header. These are concise paraphrases
+# written for this template; they are not extracts from ISO/IEC 27001 and are
+# not a substitute for the standard.
+HEADER_SUMMARIES: dict[str, str] = {
+    '4.1': 'Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims.',
+    '4.2': 'Identify interested parties and the information-security needs or expectations they place on the organisation.',
+    '4.3': 'Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not.',
+    '4.4': 'Establish, run, maintain and improve an information security management system, including the processes it needs.',
+    '5.1': 'Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place.',
+    '5.2': 'Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives.',
+    '5.3': 'Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing.',
+    '6.1': 'Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them.',
+    '6.2': 'Set measurable information-security objectives and plan how they will be delivered, measured and resourced.',
+    '6.3': 'Plan changes to the ISMS so that they are introduced in a controlled way.',
+    '7.1': 'Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS.',
+    '7.2': 'Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence.',
+    '7.3': 'Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met.',
+    '7.4': 'Decide what will be communicated about the ISMS, to whom, when and how, and carry that out.',
+    '7.5': 'Control the documented information the ISMS requires, including how it is created, updated, stored and protected.',
+    '8.1': 'Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned.',
+    '8.2': 'Re-run information-security risk assessments at planned intervals and whenever significant change occurs.',
+    '8.3': 'Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply.',
+    '9.1': 'Monitor, measure, analyse and evaluate how the ISMS and its controls are performing.',
+    '9.2': 'Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice.',
+    '9.3': 'Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended.',
+    '10.1': 'Use performance results, audits and reviews to keep improving the ISMS.',
+    '10.2': 'When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again.',
+    'A.5.1': 'Write, approve and circulate information-security policies, and review them when the organisation or its risks change.',
+    'A.5.2': 'Define and allocate information-security roles and responsibilities, and keep that allocation current and understood.',
+    'A.5.3': 'Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal.',
+    'A.5.4': 'Require managers to hold their teams to the organisation’s information-security policies and procedures.',
+    'A.5.5': 'Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies.',
+    'A.5.6': 'Maintain contacts with specialist security groups or professional forums that can offer advice and early warning.',
+    'A.5.7': 'Collect and analyse information about threats, and use it to guide defences and risk decisions.',
+    'A.5.8': 'Build information-security requirements into projects from the outset, and keep them in view through delivery.',
+    'A.5.9': 'Keep an inventory of information and related assets, and assign an owner to each.',
+    'A.5.10': 'Set and communicate acceptable-use rules for information and the assets used to process it.',
+    'A.5.11': 'Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends.',
+    'A.5.12': 'Classify information according to its sensitivity and value, using the organisation’s classification scheme.',
+    'A.5.13': 'Label information so that anyone handling it can see how it has been classified.',
+    'A.5.14': 'Protect information when it is transferred inside the organisation or to an outside party.',
+    'A.5.15': 'Set and apply rules for who may access information and other assets, covering logical and physical access.',
+    'A.5.16': 'Manage identities through their life cycle, including when they are created, changed and removed.',
+    'A.5.17': 'Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed.',
+    'A.5.18': 'Provision, review, adjust and remove access rights so they stay aligned with people’s current roles.',
+    'A.5.19': 'Identify and manage information-security risks that arise from relationships with suppliers.',
+    'A.5.20': 'Include the relevant information-security requirements in agreements with suppliers.',
+    'A.5.21': 'Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters.',
+    'A.5.22': 'Monitor, review and manage changes to supplier services so that agreed security levels are maintained.',
+    'A.5.23': 'Set security requirements for the use of cloud services, and manage those services throughout the relationship.',
+    'A.5.24': 'Plan and prepare for information-security incidents, including roles, processes and communications.',
+    'A.5.25': 'Assess security-relevant events and decide which of them should be treated as incidents.',
+    'A.5.26': 'Respond to confirmed information-security incidents according to documented procedures.',
+    'A.5.27': 'Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat.',
+    'A.5.28': 'Identify, collect and preserve evidence that may be needed after an incident or for an investigation.',
+    'A.5.29': 'Keep information security at an agreed level during disruption, as part of wider continuity arrangements.',
+    'A.5.30': 'Make sure ICT can be recovered to the level the business needs, and test that this readiness works.',
+    'A.5.31': 'Identify and meet legal, regulatory and contractual obligations that apply to information security.',
+    'A.5.32': 'Protect the organisation’s intellectual property and respect the intellectual-property rights of others.',
+    'A.5.33': 'Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed.',
+    'A.5.34': 'Protect personally identifiable information in line with privacy law and the organisation’s own commitments.',
+    'A.5.35': 'Have information security independently reviewed at planned intervals, or after a significant change.',
+    'A.5.36': 'Check regularly that information-security policies, rules and standards are being followed in practice.',
+    'A.5.37': 'Document operating procedures for activities that need to be carried out in a consistent, secure way.',
+    'A.6.1': 'Screen people before they are given access, to a depth that matches the role and the associated risk.',
+    'A.6.2': 'Include information-security responsibilities in terms and conditions of employment or engagement.',
+    'A.6.3': 'Provide awareness, education and training so that people can fulfil their information-security duties.',
+    'A.6.4': 'Apply a disciplinary process to information-security breaches, and make people aware that it exists.',
+    'A.6.5': 'When someone leaves or changes role, withdraw access and make any remaining duties clear.',
+    'A.6.6': 'Use confidentiality or non-disclosure agreements where people have access to sensitive information.',
+    'A.6.7': 'Set and apply security measures for remote working, including the environments people work from.',
+    'A.6.8': 'Provide a way for people to report information-security events, and make sure they know how to use it.',
+    'A.7.1': 'Use physical perimeters to protect areas that contain information and related assets.',
+    'A.7.2': 'Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted.',
+    'A.7.3': 'Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold.',
+    'A.7.4': 'Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected.',
+    'A.7.5': 'Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather.',
+    'A.7.6': 'Set rules for working in secure areas so that people and activities there do not put information at risk.',
+    'A.7.7': 'Require a clear desk and a clear screen so that information is not left visible or unattended.',
+    'A.7.8': 'Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm.',
+    'A.7.9': 'Protect assets that are used or taken off-site, including during travel and remote work.',
+    'A.7.10': 'Manage storage media through its life cycle, including use, transport, reuse and disposal.',
+    'A.7.11': 'Protect supporting utilities such as power, cooling and telecommunications against failure or tampering.',
+    'A.7.12': 'Protect power and network cabling from interception, interference or damage.',
+    'A.7.13': 'Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements.',
+    'A.7.14': 'Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered.',
+    'A.8.1': 'Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access.',
+    'A.8.2': 'Restrict and review privileged access rights so that powerful accounts are limited and accountable.',
+    'A.8.3': 'Restrict access to information and other assets in line with the organisation’s access policy.',
+    'A.8.4': 'Control access to source code and related development tools, and record who has it.',
+    'A.8.5': 'Authenticate users and other entities securely, adding further factors where the risk justifies it.',
+    'A.8.6': 'Monitor and manage capacity so that shortages do not undermine performance or security.',
+    'A.8.7': 'Prevent, detect and recover from malware, and keep those measures up to date.',
+    'A.8.8': 'Identify, evaluate and treat technical vulnerabilities in a timely way.',
+    'A.8.9': 'Establish, record, apply and monitor security configurations for hardware, software and services.',
+    'A.8.10': 'Delete information when it is no longer required, using a method that prevents recovery where needed.',
+    'A.8.11': 'Use masking or similar techniques to limit exposure of sensitive data, especially outside production use.',
+    'A.8.12': 'Detect and prevent unauthorised disclosure or extraction of information across systems and channels.',
+    'A.8.13': 'Take backups of information, software and systems, and test that they can be restored.',
+    'A.8.14': 'Build enough redundancy into processing facilities to meet the organisation’s availability needs.',
+    'A.8.15': 'Produce, protect and review logs of activities, exceptions, faults and other relevant events.',
+    'A.8.16': 'Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found.',
+    'A.8.17': 'Keep clocks on relevant systems in sync so that logs and other records can be correlated.',
+    'A.8.18': 'Restrict and control utility programs that can override ordinary system or application controls.',
+    'A.8.19': 'Control the installation of software on operational systems, and limit who is allowed to do it.',
+    'A.8.20': 'Protect networks and network devices, and safeguard information as it travels across them.',
+    'A.8.21': 'Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier.',
+    'A.8.22': 'Segregate groups of services, users and systems on the network where doing so reduces risk.',
+    'A.8.23': 'Manage access to external websites — for example by filtering — to reduce exposure to harmful content.',
+    'A.8.24': 'Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys.',
+    'A.8.25': 'Apply a secure development life cycle, so security activities are built into each stage of development.',
+    'A.8.26': 'Specify security requirements when applications are developed or acquired, and check that those requirements are met.',
+    'A.8.27': 'Establish and apply principles for secure architecture and system engineering, and use them in design decisions.',
+    'A.8.28': 'Apply secure coding practices, and check that they are followed.',
+    'A.8.29': 'Test security during development and before acceptance, and keep a record of the results.',
+    'A.8.30': 'Direct, monitor and review information security when development work is outsourced to a supplier.',
+    'A.8.31': 'Separate development, test and production environments, and control how changes and data move between them.',
+    'A.8.32': 'Manage changes to information-processing facilities and systems in a controlled, recorded way.',
+    'A.8.33': 'Select, protect and control test information so that production data is not exposed inappropriately.',
+    'A.8.34': 'Plan and protect audit testing so that operational systems and the evidence gathered are not compromised.',
+}
+
+
+def short_header(row: dict) -> str:
+    return f"{row['Control ID']} {row['Control / clause name']}"
+
+
+def full_description(row: dict) -> str:
+    cid = row["Control ID"]
+    if cid not in HEADER_SUMMARIES:
+        raise SystemExit(f"Missing HEADER_SUMMARIES entry for {cid}")
+    return f"{HEADER_SUMMARIES[cid]} ({row['Theme']}; {row['Operation']}.)"
+
+
+def full_header(row: dict) -> str:
+    return f"{row['Control ID']} — {full_description(row)}"
+
+
 # ISO/IEC 27001:2022 clauses (4.1-10.2) and Annex A controls (A.5.1-A.8.34).
 # operation is a planning assumption for the sample, not a live Statement of Applicability.
 CATALOGUE: list[tuple[str, str, str, str]] = [
@@ -1375,6 +1513,7 @@ def matrix_long_rows(plan: list[dict]) -> list[dict]:
                 "Location": location,
                 "Control ID": row["Control ID"],
                 "Control / clause name": row["Control / clause name"],
+                "Full description": full_description(row),
                 "Theme": row["Theme"],
                 "Operation": row["Operation"],
                 "Priority": row["Priority"],
@@ -1389,8 +1528,18 @@ def matrix_long_rows(plan: list[dict]) -> list[dict]:
 
 
 MATRIX_LONG_COLS = [
-    "Location", "Control ID", "Control / clause name", "Theme", "Operation",
-    "Priority", "2027", "2028", "2029", "All years", "Data flag",
+    "Location", "Control ID", "Control / clause name", "Full description",
+    "Theme", "Operation", "Priority", "2027", "2028", "2029", "All years",
+    "Data flag",
+]
+
+HEADER_STYLE_VALUES = "Short,Full"
+HEADER_STYLE_CELL = "B2"
+SELECTOR_FILL = PatternFill("solid", fgColor="FFF3CD")
+SOURCE_HEADER_FILL = PatternFill("solid", fgColor="2E6B8A")
+HEADER_TEXT_COLS = [
+    "Control ID", "Short header", "Full description", "Theme", "Operation",
+    "Data flag",
 ]
 
 
@@ -1402,46 +1551,118 @@ def _priority_fill(priority: str) -> tuple[PatternFill, Font]:
     return STANDARD_FILL, Font(name="Calibri", size=9, color="1E6B3A", bold=True)
 
 
+def _style_matrix_header_cell(cell, fill: PatternFill, font: Font | None = None) -> None:
+    cell.font = font or HEADER_FONT
+    cell.fill = fill
+    cell.alignment = MATRIX_HEADER_ALIGN
+    cell.border = THIN
+
+
 def _write_matrix_sheet(ws, plan: list[dict], year: int | None, title: str) -> None:
+    """Write one year sheet with a selectable Short / Full header.
+
+    Layout:
+      Row 1 — title
+      Row 2 — Header style dropdown in B2, disclaimer from C2
+      Row 3 — Short source headers (grouped, hidden by default)
+      Row 4 — Full source headers (grouped, hidden by default)
+      Row 5 — Display header (formula: Short or Full, according to B2)
+      Rows 6-9 — locations
+    Freeze panes at B6 so the title, selector and display header stay visible.
+    The outline +/- on row 5 expands the two source header rows. The B2
+    dropdown is the switch that works in Excel, Google Sheets and LibreOffice.
+    """
     ws.sheet_properties.tabColor = NAVY
     last_col = 1 + len(plan)
+    last_letter = get_column_letter(last_col)
 
     title_cell = ws.cell(1, 1, title)
     title_cell.font = Font(name="Calibri", bold=True, size=14, color=NAVY)
+    title_cell.alignment = Alignment(vertical="center", wrap_text=True)
     ws.merge_cells(start_row=1, start_column=1, end_row=1, end_column=last_col)
+    ws.row_dimensions[1].height = 22
+
+    style_label = ws.cell(2, 1, "Header style")
+    style_label.font = HEADER_FONT
+    style_label.fill = HEADER_FILL
+    style_label.alignment = Alignment(vertical="center", horizontal="center", wrap_text=True)
+    style_label.border = THIN
+
+    style_cell = ws.cell(2, 2, "Short")
+    style_cell.font = Font(name="Calibri", bold=True, size=12, color="5C4800")
+    style_cell.fill = SELECTOR_FILL
+    style_cell.alignment = CENTRE
+    style_cell.border = Border(
+        left=Side(style="medium", color=NAVY),
+        right=Side(style="medium", color=NAVY),
+        top=Side(style="medium", color=NAVY),
+        bottom=Side(style="medium", color=NAVY),
+    )
+    dv = DataValidation(
+        type="list",
+        formula1=f'"{HEADER_STYLE_VALUES}"',
+        allow_blank=False,
+        showDropDown=False,
+        showErrorMessage=True,
+        showInputMessage=True,
+    )
+    dv.promptTitle = "Header style"
+    dv.prompt = "Short = ID and short title. Full = ID and a planning summary of what the requirement covers."
+    dv.errorTitle = "Invalid header style"
+    dv.error = "Choose Short or Full."
+    dv.add("B2")
+    ws.add_data_validation(dv)
 
     disclaimer = ws.cell(
-        2, 1,
+        2, 3,
         "FICTIONAL SAMPLE DATA — not live evidence. Example Org only. "
-        "Each column is one ISO/IEC 27001:2022 clause or Annex A control. "
-        "Each row is the location where the test is performed. "
-        "Cells show the planned month(s). "
+        "Choose Short or Full in B2 to switch the header row below. "
+        "Or use the outline +/- at the left of row 5 to show both source headers. "
+        "Full text is an original planning summary, not an extract from ISO/IEC 27001. "
         f'"{NA_CENTRAL}" means the control is tested once at HQ and relied on by the other entities.',
     )
     disclaimer.font = Font(name="Calibri", italic=True, size=10, color="9C2B27")
     disclaimer.alignment = WRAP
-    ws.merge_cells(start_row=2, start_column=1, end_row=2, end_column=last_col)
-    ws.row_dimensions[1].height = 22
-    ws.row_dimensions[2].height = 36
+    ws.merge_cells(start_row=2, start_column=3, end_row=2, end_column=last_col)
+    ws.row_dimensions[2].height = 40
 
-    loc_header = ws.cell(3, 1, "Location")
-    loc_header.font = HEADER_FONT
-    loc_header.fill = HEADER_FILL
-    loc_header.alignment = Alignment(vertical="center", horizontal="center", wrap_text=True)
-    loc_header.border = THIN
+    # Row 3 short source, row 4 full source, row 5 formula display.
+    for r, label, fill in (
+        (3, "Short header", SOURCE_HEADER_FILL),
+        (4, "Full header", SOURCE_HEADER_FILL),
+        (5, "Location", HEADER_FILL),
+    ):
+        cell = ws.cell(r, 1, label)
+        cell.font = HEADER_FONT
+        cell.fill = fill
+        cell.alignment = Alignment(vertical="center", horizontal="center", wrap_text=True)
+        cell.border = THIN
 
     for c, row in enumerate(plan, start=2):
-        cell = ws.cell(3, c, header_label(row["Control ID"], row["Control / clause name"]))
-        cell.font = HEADER_FONT
-        cell.fill = HEADER_FILL
-        cell.alignment = MATRIX_HEADER_ALIGN
-        cell.border = THIN
-        ws.column_dimensions[get_column_letter(c)].width = 8
+        short_cell = ws.cell(3, c, short_header(row))
+        _style_matrix_header_cell(short_cell, SOURCE_HEADER_FILL)
+        full_cell = ws.cell(4, c, full_header(row))
+        _style_matrix_header_cell(full_cell, SOURCE_HEADER_FILL)
+        col = get_column_letter(c)
+        display = ws.cell(5, c, f'=IF($B$2="Full",{col}4,{col}3)')
+        _style_matrix_header_cell(display, HEADER_FILL)
+        ws.column_dimensions[col].width = 8
+
     ws.row_dimensions[3].height = 150
+    ws.row_dimensions[4].height = 180
+    ws.row_dimensions[5].height = 160
     ws.column_dimensions["A"].width = 16
 
-    for r, location in enumerate(LOCATIONS, start=4):
-        loc_cell = ws.cell(r, r and 1, location)
+    # Group the two source header rows and collapse them. summaryBelow (default)
+    # puts the +/- control on row 5, beside the display header.
+    ws.row_dimensions.group(3, 4, hidden=True)
+    if ws.sheet_properties.outlinePr is None:
+        from openpyxl.worksheet.properties import Outline
+        ws.sheet_properties.outlinePr = Outline()
+    ws.sheet_properties.outlinePr.summaryBelow = True
+    ws.sheet_properties.outlinePr.showOutlineSymbols = True
+
+    for r, location in enumerate(LOCATIONS, start=6):
         loc_cell = ws.cell(r, 1, location)
         loc_cell.font = Font(name="Calibri", size=11, bold=True, color="3D4F61")
         loc_cell.fill = PatternFill("solid", fgColor="EEF2F5")
@@ -1463,7 +1684,6 @@ def _write_matrix_sheet(ws, plan: list[dict], year: int | None, title: str) -> N
             else:
                 cell.font = MATRIX_FONT
 
-    # Group clause columns and Annex A columns so they can be collapsed.
     clause_n = sum(1 for row in plan if not row["Control ID"].startswith("A."))
     annex_start = 2 + clause_n
     ws.column_dimensions.group("B", get_column_letter(1 + clause_n), hidden=False)
@@ -1471,16 +1691,77 @@ def _write_matrix_sheet(ws, plan: list[dict], year: int | None, title: str) -> N
         get_column_letter(annex_start), get_column_letter(last_col), hidden=False
     )
 
-    ws.freeze_panes = "B4"
-    ws.auto_filter.ref = f"A3:{get_column_letter(last_col)}7"
+    ws.freeze_panes = "B6"
+    ws.auto_filter.ref = f"A5:{last_letter}9"
     ws.oddHeader.left.text = "FICTIONAL SAMPLE DATA — not live evidence"
     ws.oddFooter.left.text = "GRC Power BI dashboard template — Internal Audit Planner — location matrix"
     ws.page_setup.orientation = "landscape"
     ws.page_setup.paperSize = ws.PAPERSIZE_A3
     ws.page_setup.fitToPage = False
-    ws.print_title_rows = "1:3"
+    ws.print_title_rows = "1:5"
     ws.print_title_cols = "A:A"
     ws.sheet_view.zoomScale = 80
+    ws.sheet_view.showGridLines = False
+
+
+def write_header_text_sheet(ws, plan: list[dict]) -> None:
+    """Readable list of Short and Full headers; original summaries, not ISO extracts."""
+    ws.sheet_properties.tabColor = NAVY
+    title = ws.cell(1, 1, "Header text — short title and full planning summary (fictional sample)")
+    title.font = Font(name="Calibri", bold=True, size=14, color=NAVY)
+    ws.merge_cells(start_row=1, start_column=1, end_row=1, end_column=len(HEADER_TEXT_COLS))
+    note = ws.cell(
+        2, 1,
+        "FICTIONAL SAMPLE DATA — not live evidence. The Full description column is an original "
+        "planning summary of what each requirement covers, plus its theme and whether it is "
+        "tested as Central, Local or Physical. It is not copied from ISO/IEC 27001 and is not "
+        "a substitute for the standard. Year sheets switch between Short and Full using the "
+        "Header style dropdown in B2.",
+    )
+    note.font = Font(name="Calibri", italic=True, size=10, color="9C2B27")
+    note.alignment = WRAP
+    ws.merge_cells(start_row=2, start_column=1, end_row=2, end_column=len(HEADER_TEXT_COLS))
+    ws.row_dimensions[1].height = 22
+    ws.row_dimensions[2].height = 48
+
+    for c, name in enumerate(HEADER_TEXT_COLS, start=1):
+        cell = ws.cell(3, c, name)
+        cell.font = HEADER_FONT
+        cell.fill = HEADER_FILL
+        cell.alignment = Alignment(vertical="center", horizontal="center", wrap_text=True)
+        cell.border = THIN
+    ws.row_dimensions[3].height = 22
+
+    for r, row in enumerate(plan, start=4):
+        values = {
+            "Control ID": row["Control ID"],
+            "Short header": short_header(row),
+            "Full description": full_description(row),
+            "Theme": row["Theme"],
+            "Operation": row["Operation"],
+            "Data flag": DATA_FLAG,
+        }
+        for c, name in enumerate(HEADER_TEXT_COLS, start=1):
+            cell = ws.cell(r, c, values[name])
+            cell.font = BODY_FONT
+            cell.border = THIN
+            cell.alignment = WRAP if name in {"Short header", "Full description"} else LEFT
+        ws.row_dimensions[r].height = 36
+
+    last = 3 + len(plan)
+    ws.freeze_panes = "A4"
+    ws.auto_filter.ref = f"A3:{get_column_letter(len(HEADER_TEXT_COLS))}{last}"
+    _widths(ws, HEADER_TEXT_COLS, {
+        "Control ID": 12, "Short header": 56, "Full description": 90,
+        "Theme": 16, "Operation": 12, "Data flag": 18,
+    })
+    ws.oddHeader.left.text = "FICTIONAL SAMPLE DATA — not live evidence"
+    ws.oddFooter.left.text = "GRC Power BI dashboard template — Internal Audit Planner — header text"
+    ws.page_setup.orientation = "landscape"
+    ws.page_setup.fitToPage = True
+    ws.page_setup.fitToWidth = 1
+    ws.page_setup.fitToHeight = 0
+    ws.sheet_view.zoomScale = 110
     ws.sheet_view.showGridLines = False
 
 
@@ -1498,10 +1779,21 @@ def write_matrix_key_sheet(ws) -> None:
             "What this workbook is",
             [
                 "A location-by-control view of the fictional Example Org internal audit plan for 2027-2029.",
-                "Each column is one ISO/IEC 27001:2022 requirement: 23 clauses (4.1-10.2) and 93 Annex A controls (A.5.1-A.8.34), 116 columns in total. The header is the control ID and its short title.",
+                "Each column is one ISO/IEC 27001:2022 requirement: 23 clauses (4.1-10.2) and 93 Annex A controls (A.5.1-A.8.34), 116 columns in total.",
                 "Each row is a location where testing is performed: HQ (UK), Entity FR, Entity DE and Entity ES.",
-                "The All years sheet lists every planned month in the cycle. The 2027, 2028 and 2029 sheets show that year only.",
+                "The All years sheet lists every planned month in the cycle. The 2027, 2028 and 2029 sheets show that year only. The Header text sheet lists every Short and Full header in a readable table.",
                 "This matrix is generated from the same sample plan as Internal_Audit_Plan_SAMPLE.xlsx. It is not live evidence and is not from a real organisation.",
+            ],
+        ),
+        (
+            "How to switch the header (Short or Full)",
+            [
+                "Each year sheet has two headers for every column, and you can choose which one is shown.",
+                "Short header (default): the control ID and short title, for example \"A.5.1 Policies for information security\".",
+                "Full header: the control ID plus an original planning summary of what the requirement covers, and a tag for its theme (Clause, Organisational, People, Physical or Technological) and how it is tested (Central, Local or Physical). These summaries are written for this template. They are not copied from ISO/IEC 27001 and they are not a substitute for the standard.",
+                "Recommended switch (Excel, Google Sheets and LibreOffice): on any year sheet, go to cell B2 — Header style — and choose Short or Full from the drop-down. The display header in row 5 updates immediately. Each year sheet has its own B2, so set it on each sheet you are using.",
+                "Optional extra in Excel and LibreOffice: the Short and Full source rows (rows 3 and 4) are grouped and hidden. Click the outline + / − control at the left of row 5 to show or hide both source headers at once. If the outline symbols are not visible, unhide rows 3 and 4, or look at the Header text sheet. Google Sheets always honours the B2 drop-down; outline buttons may not appear after an import, but you can still unhide the two source rows.",
+                "The first column and rows 1-5 stay frozen as you scroll, so the selector and the display header remain in view.",
             ],
         ),
         (
@@ -1536,7 +1828,7 @@ def write_matrix_key_sheet(ws) -> None:
             "How to replace the sample data",
             [
                 "Start from the Plan tab in Internal_Audit_Plan_SAMPLE.xlsx (or plan.csv), or edit the generator and re-run it. Do not treat these months as live bookings.",
-                "Confirm Central, Local and Physical against your Statement of Applicability, then overwrite findings, maturity and dates with your own programme.",
+                "Confirm Central, Local and Physical against your Statement of Applicability, then overwrite findings, maturity and dates with your own programme. If you rewrite the Full summaries, keep them in your own words rather than pasting text from the standard.",
                 "pip install -r scripts/requirements.txt && python3 scripts/generate_internal_audit_plan.py",
             ],
         ),
@@ -1554,7 +1846,7 @@ def write_matrix_key_sheet(ws) -> None:
             body = ws.cell(r, 2, bullet)
             body.font = BODY_FONT
             body.alignment = WRAP
-            ws.row_dimensions[r].height = 36
+            ws.row_dimensions[r].height = 48 if heading.startswith("How to switch") else 36
             r += 1
         r += 1
 
@@ -1566,13 +1858,20 @@ def write_matrix_key_sheet(ws) -> None:
         (3, "2 - Medium", MEDIUM_FILL, "8A5A00"),
         (4, "3 - Standard", STANDARD_FILL, "1E6B3A"),
         (5, NA_CENTRAL, NA_FILL, "5B6770"),
+        (6, "Header style (B2)", SELECTOR_FILL, "5C4800"),
     ):
         cell = ws.cell(swatch_row, col, label)
         cell.fill = fill
-        cell.font = Font(name="Calibri", bold=True, italic=(col == 5), color=font_color, size=9 if col == 5 else 11)
+        cell.font = Font(
+            name="Calibri",
+            bold=True,
+            italic=(col == 5),
+            color=font_color,
+            size=9 if col in {5, 6} else 11,
+        )
         cell.alignment = CENTRE
         cell.border = THIN
-        ws.column_dimensions[get_column_letter(col)].width = 28 if col == 5 else 16
+        ws.column_dimensions[get_column_letter(col)].width = 28 if col in {5, 6} else 16
 
     ws.column_dimensions["A"].width = 18
     ws.column_dimensions["B"].width = 110
@@ -1593,9 +1892,11 @@ def write_matrix_workbook(plan: list[dict]) -> None:
     wb.properties.creator = "GRC Power BI dashboard template"
     wb.properties.description = (
         "Fictional sample location-by-control internal audit matrix for Example Org. "
-        "Every cell is flagged as sample data. It is not a real organisation."
+        "Every cell is flagged as sample data. It is not a real organisation. "
+        "Full headers are original planning summaries, not extracts from ISO/IEC 27001."
     )
     wb.calculation = CalcProperties(calcMode="auto")
+    wb.calculation.fullCalcOnLoad = True
 
     sheets = [
         ("All years", None, "Location matrix — all years 2027-2029 — fictional sample (Example Org)"),
@@ -1613,6 +1914,7 @@ def write_matrix_workbook(plan: list[dict]) -> None:
             ws = wb.create_sheet(name)
         _write_matrix_sheet(ws, plan, year, title)
 
+    write_header_text_sheet(wb.create_sheet("Header text"), plan)
     write_matrix_key_sheet(wb.create_sheet("Key"))
     OUT_MATRIX_XLSX.parent.mkdir(parents=True, exist_ok=True)
     wb.save(OUT_MATRIX_XLSX)
@@ -1643,6 +1945,7 @@ def _preview_table(plan: list[dict], year: int | None) -> str:
         "<tr>",
         "<th>Control</th>",
         "<th>Name</th>",
+        '<th class="matrix-full-desc">Summary</th>',
         "<th>Priority</th>",
         "<th>Operation</th>",
     ]
@@ -1652,9 +1955,16 @@ def _preview_table(plan: list[dict], year: int | None) -> str:
     lines.append("</thead>")
     lines.append("<tbody>")
     for row in plan:
+        summary = full_description(row)
+        title = _html_escape(summary)
         lines.append("<tr>")
-        lines.append(f'<th scope="row">{_html_escape(row["Control ID"])}</th>')
-        lines.append(f'<td>{_html_escape(row["Control / clause name"])}</td>')
+        lines.append(
+            f'<th scope="row" title="{title}">{_html_escape(row["Control ID"])}</th>'
+        )
+        lines.append(
+            f'<td class="matrix-name" title="{title}">{_html_escape(row["Control / clause name"])}</td>'
+        )
+        lines.append(f'<td class="matrix-full-desc">{_html_escape(summary)}</td>')
         pri = row["Priority"]
         lines.append(f'<td class="{_priority_class(pri)}">{_html_escape(pri)}</td>')
         lines.append(f'<td>{_html_escape(row["Operation"])}</td>')
@@ -1685,6 +1995,12 @@ def write_matrix_preview(plan: list[dict]) -> None:
         "<!-- Generated by scripts/generate_internal_audit_plan.py. Do not edit by hand. -->",
         "",
         "The tables below are a transposed view of the workbook: each row is a clause or Annex A control, and each column is a location. Download the Excel file for the wide layout (one column per requirement).",
+        "",
+        '<div class="matrix-toolbar" markdown="0">',
+        '<input type="checkbox" id="matrix-show-full">',
+        '<label for="matrix-show-full">Show full descriptions</label>',
+        '<span class="matrix-toolbar-hint">Short names are shown by default. Tick the box to add a Summary column, or hover a control name to read the same text. These are original planning summaries, not extracts from ISO/IEC 27001.</span>',
+        "</div>",
         "",
     ]
     for label, year in tabs:
@@ -1725,6 +2041,10 @@ def main() -> None:
     annex_n = sum(1 for cid, *_ in CATALOGUE if cid.startswith("A."))
     if clause_n != 23 or annex_n != 93:
         raise SystemExit(f"Expected 23 clauses and 93 Annex A, got {clause_n} and {annex_n}")
+    missing = [cid for cid, *_ in CATALOGUE if cid not in HEADER_SUMMARIES]
+    extra = [cid for cid in HEADER_SUMMARIES if cid not in {c for c, *_ in CATALOGUE}]
+    if missing or extra:
+        raise SystemExit(f"HEADER_SUMMARIES mismatch. Missing: {missing}. Extra: {extra}")
 
     plan = build_rows()
     cal = calendar_rows(plan)

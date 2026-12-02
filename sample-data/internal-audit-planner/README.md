@@ -7,8 +7,8 @@ These files are **fictional sample data and templates** for the Internal Audit P
 | `Internal_Audit_Plan_SAMPLE.xlsx` | Three tabs: Plan (116 clause and Annex A rows), Calendar (control-months for 2027), and Key |
 | `plan.csv` | CSV copy of the Plan tab |
 | `calendar.csv` | CSV copy of the Calendar tab |
-| `Clause_Control_Location_Matrix_SAMPLE.xlsx` | Location-by-control matrix: one column per clause and Annex A control, one row per location; All years, 2027, 2028, 2029 and Key tabs |
-| `location_matrix.csv` | Long CSV of the location matrix (one row per location and control) |
+| `Clause_Control_Location_Matrix_SAMPLE.xlsx` | Location-by-control matrix: one column per clause and Annex A control, one row per location; All years, 2027, 2028, 2029, Header text and Key tabs; Short/Full headers switched from cell B2 |
+| `location_matrix.csv` | Long CSV of the location matrix (one row per location and control, including a Full description column) |
 | `Internal_Audit_Report_TEMPLATE.docx` | Generic control-based audit report, with placeholder fields |
 | `Internal_Audit_Process_TEMPLATE.docx` | Generic internal audit process, with placeholder fields |
 

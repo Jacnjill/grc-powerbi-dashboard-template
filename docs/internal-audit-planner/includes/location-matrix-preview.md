@@ -2,6 +2,12 @@
 
 The tables below are a transposed view of the workbook: each row is a clause or Annex A control, and each column is a location. Download the Excel file for the wide layout (one column per requirement).
 
+<div class="matrix-toolbar" markdown="0">
+<input type="checkbox" id="matrix-show-full">
+<label for="matrix-show-full">Show full descriptions</label>
+<span class="matrix-toolbar-hint">Short names are shown by default. Tick the box to add a Summary column, or hover a control name to read the same text. These are original planning summaries, not extracts from ISO/IEC 27001.</span>
+</div>
+
 === "All years"
 
     <div class="matrix-scroll">
@@ -10,6 +16,7 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <tr>
     <th>Control</th>
     <th>Name</th>
+    <th class="matrix-full-desc">Summary</th>
     <th>Priority</th>
     <th>Operation</th>
     <th>HQ (UK)</th>
@@ -20,8 +27,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     </thead>
     <tbody>
     <tr>
-    <th scope="row">4.1</th>
-    <td>Understanding the organisation and its context</td>
+    <th scope="row" title="Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims. (Clause; Central.)">4.1</th>
+    <td class="matrix-name" title="Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims. (Clause; Central.)">Understanding the organisation and its context</td>
+    <td class="matrix-full-desc">Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2027<br>Jan 2029</td>
@@ -30,8 +38,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">4.2</th>
-    <td>Understanding the needs and expectations of interested parties</td>
+    <th scope="row" title="Identify interested parties and the information-security needs or expectations they place on the organisation. (Clause; Central.)">4.2</th>
+    <td class="matrix-name" title="Identify interested parties and the information-security needs or expectations they place on the organisation. (Clause; Central.)">Understanding the needs and expectations of interested parties</td>
+    <td class="matrix-full-desc">Identify interested parties and the information-security needs or expectations they place on the organisation. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2027<br>Jan 2029</td>
@@ -40,8 +49,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">4.3</th>
-    <td>Determining the scope of the ISMS</td>
+    <th scope="row" title="Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not. (Clause; Central.)">4.3</th>
+    <td class="matrix-name" title="Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not. (Clause; Central.)">Determining the scope of the ISMS</td>
+    <td class="matrix-full-desc">Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2027<br>Jan 2029</td>
@@ -50,8 +60,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">4.4</th>
-    <td>Information security management system</td>
+    <th scope="row" title="Establish, run, maintain and improve an information security management system, including the processes it needs. (Clause; Central.)">4.4</th>
+    <td class="matrix-name" title="Establish, run, maintain and improve an information security management system, including the processes it needs. (Clause; Central.)">Information security management system</td>
+    <td class="matrix-full-desc">Establish, run, maintain and improve an information security management system, including the processes it needs. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2027<br>Jan 2029</td>
@@ -60,8 +71,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">5.1</th>
-    <td>Leadership and commitment</td>
+    <th scope="row" title="Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place. (Clause; Central.)">5.1</th>
+    <td class="matrix-name" title="Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place. (Clause; Central.)">Leadership and commitment</td>
+    <td class="matrix-full-desc">Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2027<br>Jan 2029</td>
@@ -70,8 +82,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">5.2</th>
-    <td>Policy</td>
+    <th scope="row" title="Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives. (Clause; Central.)">5.2</th>
+    <td class="matrix-name" title="Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives. (Clause; Central.)">Policy</td>
+    <td class="matrix-full-desc">Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2027<br>Jan 2029</td>
@@ -80,8 +93,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">5.3</th>
-    <td>Organisational roles, responsibilities and authorities</td>
+    <th scope="row" title="Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing. (Clause; Central.)">5.3</th>
+    <td class="matrix-name" title="Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing. (Clause; Central.)">Organisational roles, responsibilities and authorities</td>
+    <td class="matrix-full-desc">Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027<br>Jan 2028<br>Jan 2029</td>
@@ -90,8 +104,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">6.1</th>
-    <td>Actions to address risks and opportunities</td>
+    <th scope="row" title="Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them. (Clause; Central.)">6.1</th>
+    <td class="matrix-name" title="Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them. (Clause; Central.)">Actions to address risks and opportunities</td>
+    <td class="matrix-full-desc">Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
@@ -100,8 +115,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">6.2</th>
-    <td>Information security objectives and planning to achieve them</td>
+    <th scope="row" title="Set measurable information-security objectives and plan how they will be delivered, measured and resourced. (Clause; Central.)">6.2</th>
+    <td class="matrix-name" title="Set measurable information-security objectives and plan how they will be delivered, measured and resourced. (Clause; Central.)">Information security objectives and planning to achieve them</td>
+    <td class="matrix-full-desc">Set measurable information-security objectives and plan how they will be delivered, measured and resourced. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
@@ -110,8 +126,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">6.3</th>
-    <td>Planning of changes</td>
+    <th scope="row" title="Plan changes to the ISMS so that they are introduced in a controlled way. (Clause; Central.)">6.3</th>
+    <td class="matrix-name" title="Plan changes to the ISMS so that they are introduced in a controlled way. (Clause; Central.)">Planning of changes</td>
+    <td class="matrix-full-desc">Plan changes to the ISMS so that they are introduced in a controlled way. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
@@ -120,8 +137,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.1</th>
-    <td>Resources</td>
+    <th scope="row" title="Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS. (Clause; Central.)">7.1</th>
+    <td class="matrix-name" title="Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS. (Clause; Central.)">Resources</td>
+    <td class="matrix-full-desc">Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Feb 2027<br>Feb 2029</td>
@@ -130,8 +148,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.2</th>
-    <td>Competence</td>
+    <th scope="row" title="Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence. (Clause; Central.)">7.2</th>
+    <td class="matrix-name" title="Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence. (Clause; Central.)">Competence</td>
+    <td class="matrix-full-desc">Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Feb 2027<br>Feb 2029</td>
@@ -140,8 +159,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.3</th>
-    <td>Awareness</td>
+    <th scope="row" title="Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met. (Clause; Central.)">7.3</th>
+    <td class="matrix-name" title="Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met. (Clause; Central.)">Awareness</td>
+    <td class="matrix-full-desc">Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
@@ -150,8 +170,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.4</th>
-    <td>Communication</td>
+    <th scope="row" title="Decide what will be communicated about the ISMS, to whom, when and how, and carry that out. (Clause; Central.)">7.4</th>
+    <td class="matrix-name" title="Decide what will be communicated about the ISMS, to whom, when and how, and carry that out. (Clause; Central.)">Communication</td>
+    <td class="matrix-full-desc">Decide what will be communicated about the ISMS, to whom, when and how, and carry that out. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Feb 2027<br>Feb 2029</td>
@@ -160,8 +181,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.5</th>
-    <td>Documented information</td>
+    <th scope="row" title="Control the documented information the ISMS requires, including how it is created, updated, stored and protected. (Clause; Central.)">7.5</th>
+    <td class="matrix-name" title="Control the documented information the ISMS requires, including how it is created, updated, stored and protected. (Clause; Central.)">Documented information</td>
+    <td class="matrix-full-desc">Control the documented information the ISMS requires, including how it is created, updated, stored and protected. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Feb 2027<br>Feb 2029</td>
@@ -170,8 +192,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">8.1</th>
-    <td>Operational planning and control</td>
+    <th scope="row" title="Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned. (Clause; Central.)">8.1</th>
+    <td class="matrix-name" title="Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned. (Clause; Central.)">Operational planning and control</td>
+    <td class="matrix-full-desc">Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2029</td>
@@ -180,8 +203,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">8.2</th>
-    <td>Information security risk assessment</td>
+    <th scope="row" title="Re-run information-security risk assessments at planned intervals and whenever significant change occurs. (Clause; Central.)">8.2</th>
+    <td class="matrix-name" title="Re-run information-security risk assessments at planned intervals and whenever significant change occurs. (Clause; Central.)">Information security risk assessment</td>
+    <td class="matrix-full-desc">Re-run information-security risk assessments at planned intervals and whenever significant change occurs. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2028<br>Jul 2029</td>
@@ -190,8 +214,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">8.3</th>
-    <td>Information security risk treatment</td>
+    <th scope="row" title="Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply. (Clause; Central.)">8.3</th>
+    <td class="matrix-name" title="Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply. (Clause; Central.)">Information security risk treatment</td>
+    <td class="matrix-full-desc">Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2028<br>Jul 2029</td>
@@ -200,8 +225,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">9.1</th>
-    <td>Monitoring, measurement, analysis and evaluation</td>
+    <th scope="row" title="Monitor, measure, analyse and evaluate how the ISMS and its controls are performing. (Clause; Central.)">9.1</th>
+    <td class="matrix-name" title="Monitor, measure, analyse and evaluate how the ISMS and its controls are performing. (Clause; Central.)">Monitoring, measurement, analysis and evaluation</td>
+    <td class="matrix-full-desc">Monitor, measure, analyse and evaluate how the ISMS and its controls are performing. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2028<br>Aug 2029</td>
@@ -210,8 +236,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">9.2</th>
-    <td>Internal audit</td>
+    <th scope="row" title="Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice. (Clause; Central.)">9.2</th>
+    <td class="matrix-name" title="Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice. (Clause; Central.)">Internal audit</td>
+    <td class="matrix-full-desc">Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027<br>Jan 2028<br>Jan 2029</td>
@@ -220,8 +247,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">9.3</th>
-    <td>Management review</td>
+    <th scope="row" title="Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended. (Clause; Central.)">9.3</th>
+    <td class="matrix-name" title="Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended. (Clause; Central.)">Management review</td>
+    <td class="matrix-full-desc">Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2028<br>Aug 2029</td>
@@ -230,8 +258,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">10.1</th>
-    <td>Continual improvement</td>
+    <th scope="row" title="Use performance results, audits and reviews to keep improving the ISMS. (Clause; Central.)">10.1</th>
+    <td class="matrix-name" title="Use performance results, audits and reviews to keep improving the ISMS. (Clause; Central.)">Continual improvement</td>
+    <td class="matrix-full-desc">Use performance results, audits and reviews to keep improving the ISMS. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
@@ -240,8 +269,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">10.2</th>
-    <td>Nonconformity and corrective action</td>
+    <th scope="row" title="When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again. (Clause; Central.)">10.2</th>
+    <td class="matrix-name" title="When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again. (Clause; Central.)">Nonconformity and corrective action</td>
+    <td class="matrix-full-desc">When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
@@ -250,8 +280,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.1</th>
-    <td>Policies for information security</td>
+    <th scope="row" title="Write, approve and circulate information-security policies, and review them when the organisation or its risks change. (Organisational; Central.)">A.5.1</th>
+    <td class="matrix-name" title="Write, approve and circulate information-security policies, and review them when the organisation or its risks change. (Organisational; Central.)">Policies for information security</td>
+    <td class="matrix-full-desc">Write, approve and circulate information-security policies, and review them when the organisation or its risks change. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Jul 2029</td>
@@ -260,8 +291,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.2</th>
-    <td>Information security roles and responsibilities</td>
+    <th scope="row" title="Define and allocate information-security roles and responsibilities, and keep that allocation current and understood. (Organisational; Central.)">A.5.2</th>
+    <td class="matrix-name" title="Define and allocate information-security roles and responsibilities, and keep that allocation current and understood. (Organisational; Central.)">Information security roles and responsibilities</td>
+    <td class="matrix-full-desc">Define and allocate information-security roles and responsibilities, and keep that allocation current and understood. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2029</td>
@@ -270,8 +302,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.3</th>
-    <td>Segregation of duties</td>
+    <th scope="row" title="Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal. (Organisational; Central.)">A.5.3</th>
+    <td class="matrix-name" title="Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal. (Organisational; Central.)">Segregation of duties</td>
+    <td class="matrix-full-desc">Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Jul 2029</td>
@@ -280,8 +313,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.4</th>
-    <td>Management responsibilities</td>
+    <th scope="row" title="Require managers to hold their teams to the organisation’s information-security policies and procedures. (Organisational; Central.)">A.5.4</th>
+    <td class="matrix-name" title="Require managers to hold their teams to the organisation’s information-security policies and procedures. (Organisational; Central.)">Management responsibilities</td>
+    <td class="matrix-full-desc">Require managers to hold their teams to the organisation’s information-security policies and procedures. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2029</td>
@@ -290,8 +324,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.5</th>
-    <td>Contact with authorities</td>
+    <th scope="row" title="Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies. (Organisational; Central.)">A.5.5</th>
+    <td class="matrix-name" title="Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies. (Organisational; Central.)">Contact with authorities</td>
+    <td class="matrix-full-desc">Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2029</td>
@@ -300,8 +335,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.6</th>
-    <td>Contact with special interest groups</td>
+    <th scope="row" title="Maintain contacts with specialist security groups or professional forums that can offer advice and early warning. (Organisational; Central.)">A.5.6</th>
+    <td class="matrix-name" title="Maintain contacts with specialist security groups or professional forums that can offer advice and early warning. (Organisational; Central.)">Contact with special interest groups</td>
+    <td class="matrix-full-desc">Maintain contacts with specialist security groups or professional forums that can offer advice and early warning. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Jul 2028</td>
@@ -310,8 +346,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.7</th>
-    <td>Threat intelligence</td>
+    <th scope="row" title="Collect and analyse information about threats, and use it to guide defences and risk decisions. (Organisational; Central.)">A.5.7</th>
+    <td class="matrix-name" title="Collect and analyse information about threats, and use it to guide defences and risk decisions. (Organisational; Central.)">Threat intelligence</td>
+    <td class="matrix-full-desc">Collect and analyse information about threats, and use it to guide defences and risk decisions. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2029</td>
@@ -320,8 +357,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.8</th>
-    <td>Information security in project management</td>
+    <th scope="row" title="Build information-security requirements into projects from the outset, and keep them in view through delivery. (Organisational; Central.)">A.5.8</th>
+    <td class="matrix-name" title="Build information-security requirements into projects from the outset, and keep them in view through delivery. (Organisational; Central.)">Information security in project management</td>
+    <td class="matrix-full-desc">Build information-security requirements into projects from the outset, and keep them in view through delivery. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2029</td>
@@ -330,8 +368,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.9</th>
-    <td>Inventory of information and other associated assets</td>
+    <th scope="row" title="Keep an inventory of information and related assets, and assign an owner to each. (Organisational; Local.)">A.5.9</th>
+    <td class="matrix-name" title="Keep an inventory of information and related assets, and assign an owner to each. (Organisational; Local.)">Inventory of information and other associated assets</td>
+    <td class="matrix-full-desc">Keep an inventory of information and related assets, and assign an owner to each. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
@@ -340,8 +379,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.10</th>
-    <td>Acceptable use of information and other associated assets</td>
+    <th scope="row" title="Set and communicate acceptable-use rules for information and the assets used to process it. (Organisational; Local.)">A.5.10</th>
+    <td class="matrix-name" title="Set and communicate acceptable-use rules for information and the assets used to process it. (Organisational; Local.)">Acceptable use of information and other associated assets</td>
+    <td class="matrix-full-desc">Set and communicate acceptable-use rules for information and the assets used to process it. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
@@ -350,8 +390,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.11</th>
-    <td>Return of assets</td>
+    <th scope="row" title="Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends. (Organisational; Local.)">A.5.11</th>
+    <td class="matrix-name" title="Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends. (Organisational; Local.)">Return of assets</td>
+    <td class="matrix-full-desc">Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
@@ -360,8 +401,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.12</th>
-    <td>Classification of information</td>
+    <th scope="row" title="Classify information according to its sensitivity and value, using the organisation’s classification scheme. (Organisational; Local.)">A.5.12</th>
+    <td class="matrix-name" title="Classify information according to its sensitivity and value, using the organisation’s classification scheme. (Organisational; Local.)">Classification of information</td>
+    <td class="matrix-full-desc">Classify information according to its sensitivity and value, using the organisation’s classification scheme. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Jan 2027<br>Jan 2028<br>Jan 2029</td>
@@ -370,8 +412,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Jan 2027<br>Jan 2028<br>Jan 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.13</th>
-    <td>Labelling of information</td>
+    <th scope="row" title="Label information so that anyone handling it can see how it has been classified. (Organisational; Local.)">A.5.13</th>
+    <td class="matrix-name" title="Label information so that anyone handling it can see how it has been classified. (Organisational; Local.)">Labelling of information</td>
+    <td class="matrix-full-desc">Label information so that anyone handling it can see how it has been classified. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Jan 2027<br>Jan 2028<br>Jan 2029</td>
@@ -380,8 +423,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Jan 2027<br>Jan 2028<br>Jan 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.14</th>
-    <td>Information transfer</td>
+    <th scope="row" title="Protect information when it is transferred inside the organisation or to an outside party. (Organisational; Central.)">A.5.14</th>
+    <td class="matrix-name" title="Protect information when it is transferred inside the organisation or to an outside party. (Organisational; Central.)">Information transfer</td>
+    <td class="matrix-full-desc">Protect information when it is transferred inside the organisation or to an outside party. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2029</td>
@@ -390,8 +434,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.15</th>
-    <td>Access control</td>
+    <th scope="row" title="Set and apply rules for who may access information and other assets, covering logical and physical access. (Organisational; Local.)">A.5.15</th>
+    <td class="matrix-name" title="Set and apply rules for who may access information and other assets, covering logical and physical access. (Organisational; Local.)">Access control</td>
+    <td class="matrix-full-desc">Set and apply rules for who may access information and other assets, covering logical and physical access. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
@@ -400,8 +445,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.16</th>
-    <td>Identity management</td>
+    <th scope="row" title="Manage identities through their life cycle, including when they are created, changed and removed. (Organisational; Local.)">A.5.16</th>
+    <td class="matrix-name" title="Manage identities through their life cycle, including when they are created, changed and removed. (Organisational; Local.)">Identity management</td>
+    <td class="matrix-full-desc">Manage identities through their life cycle, including when they are created, changed and removed. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
@@ -410,8 +456,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.17</th>
-    <td>Authentication information</td>
+    <th scope="row" title="Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed. (Organisational; Local.)">A.5.17</th>
+    <td class="matrix-name" title="Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed. (Organisational; Local.)">Authentication information</td>
+    <td class="matrix-full-desc">Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Mar 2027<br>Mar 2029</td>
@@ -420,8 +467,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Mar 2027<br>Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.18</th>
-    <td>Access rights</td>
+    <th scope="row" title="Provision, review, adjust and remove access rights so they stay aligned with people’s current roles. (Organisational; Local.)">A.5.18</th>
+    <td class="matrix-name" title="Provision, review, adjust and remove access rights so they stay aligned with people’s current roles. (Organisational; Local.)">Access rights</td>
+    <td class="matrix-full-desc">Provision, review, adjust and remove access rights so they stay aligned with people’s current roles. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
@@ -430,8 +478,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.19</th>
-    <td>Information security in supplier relationships</td>
+    <th scope="row" title="Identify and manage information-security risks that arise from relationships with suppliers. (Organisational; Local.)">A.5.19</th>
+    <td class="matrix-name" title="Identify and manage information-security risks that arise from relationships with suppliers. (Organisational; Local.)">Information security in supplier relationships</td>
+    <td class="matrix-full-desc">Identify and manage information-security risks that arise from relationships with suppliers. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">May 2027<br>May 2028<br>May 2029</td>
@@ -440,8 +489,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027<br>May 2028<br>May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.20</th>
-    <td>Addressing information security within supplier agreements</td>
+    <th scope="row" title="Include the relevant information-security requirements in agreements with suppliers. (Organisational; Local.)">A.5.20</th>
+    <td class="matrix-name" title="Include the relevant information-security requirements in agreements with suppliers. (Organisational; Local.)">Addressing information security within supplier agreements</td>
+    <td class="matrix-full-desc">Include the relevant information-security requirements in agreements with suppliers. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">May 2027<br>May 2028<br>May 2029</td>
@@ -450,8 +500,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027<br>May 2028<br>May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.21</th>
-    <td>Managing information security in the ICT supply chain</td>
+    <th scope="row" title="Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters. (Organisational; Local.)">A.5.21</th>
+    <td class="matrix-name" title="Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters. (Organisational; Local.)">Managing information security in the ICT supply chain</td>
+    <td class="matrix-full-desc">Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">May 2027<br>May 2029</td>
@@ -460,8 +511,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027<br>May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.22</th>
-    <td>Monitoring, review and change management of supplier services</td>
+    <th scope="row" title="Monitor, review and manage changes to supplier services so that agreed security levels are maintained. (Organisational; Local.)">A.5.22</th>
+    <td class="matrix-name" title="Monitor, review and manage changes to supplier services so that agreed security levels are maintained. (Organisational; Local.)">Monitoring, review and change management of supplier services</td>
+    <td class="matrix-full-desc">Monitor, review and manage changes to supplier services so that agreed security levels are maintained. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">May 2027<br>May 2029</td>
@@ -470,8 +522,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027<br>May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.23</th>
-    <td>Information security for use of cloud services</td>
+    <th scope="row" title="Set security requirements for the use of cloud services, and manage those services throughout the relationship. (Organisational; Central.)">A.5.23</th>
+    <td class="matrix-name" title="Set security requirements for the use of cloud services, and manage those services throughout the relationship. (Organisational; Central.)">Information security for use of cloud services</td>
+    <td class="matrix-full-desc">Set security requirements for the use of cloud services, and manage those services throughout the relationship. (Organisational; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027<br>Jan 2028<br>Jan 2029</td>
@@ -480,8 +533,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.24</th>
-    <td>Information security incident management planning and preparation</td>
+    <th scope="row" title="Plan and prepare for information-security incidents, including roles, processes and communications. (Organisational; Local.)">A.5.24</th>
+    <td class="matrix-name" title="Plan and prepare for information-security incidents, including roles, processes and communications. (Organisational; Local.)">Information security incident management planning and preparation</td>
+    <td class="matrix-full-desc">Plan and prepare for information-security incidents, including roles, processes and communications. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Jun 2027<br>Jun 2029</td>
@@ -490,8 +544,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Jun 2027<br>Jun 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.25</th>
-    <td>Assessment and decision on information security events</td>
+    <th scope="row" title="Assess security-relevant events and decide which of them should be treated as incidents. (Organisational; Central.)">A.5.25</th>
+    <td class="matrix-name" title="Assess security-relevant events and decide which of them should be treated as incidents. (Organisational; Central.)">Assessment and decision on information security events</td>
+    <td class="matrix-full-desc">Assess security-relevant events and decide which of them should be treated as incidents. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2029</td>
@@ -500,8 +555,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.26</th>
-    <td>Response to information security incidents</td>
+    <th scope="row" title="Respond to confirmed information-security incidents according to documented procedures. (Organisational; Local.)">A.5.26</th>
+    <td class="matrix-name" title="Respond to confirmed information-security incidents according to documented procedures. (Organisational; Local.)">Response to information security incidents</td>
+    <td class="matrix-full-desc">Respond to confirmed information-security incidents according to documented procedures. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Jun 2027<br>Jun 2029</td>
@@ -510,8 +566,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Jun 2027<br>Jun 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.27</th>
-    <td>Learning from information security incidents</td>
+    <th scope="row" title="Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat. (Organisational; Central.)">A.5.27</th>
+    <td class="matrix-name" title="Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat. (Organisational; Central.)">Learning from information security incidents</td>
+    <td class="matrix-full-desc">Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2029</td>
@@ -520,8 +577,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.28</th>
-    <td>Collection of evidence</td>
+    <th scope="row" title="Identify, collect and preserve evidence that may be needed after an incident or for an investigation. (Organisational; Central.)">A.5.28</th>
+    <td class="matrix-name" title="Identify, collect and preserve evidence that may be needed after an incident or for an investigation. (Organisational; Central.)">Collection of evidence</td>
+    <td class="matrix-full-desc">Identify, collect and preserve evidence that may be needed after an incident or for an investigation. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2028</td>
@@ -530,8 +588,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.29</th>
-    <td>Information security during disruption</td>
+    <th scope="row" title="Keep information security at an agreed level during disruption, as part of wider continuity arrangements. (Organisational; Central.)">A.5.29</th>
+    <td class="matrix-name" title="Keep information security at an agreed level during disruption, as part of wider continuity arrangements. (Organisational; Central.)">Information security during disruption</td>
+    <td class="matrix-full-desc">Keep information security at an agreed level during disruption, as part of wider continuity arrangements. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2029</td>
@@ -540,8 +599,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.30</th>
-    <td>ICT readiness for business continuity</td>
+    <th scope="row" title="Make sure ICT can be recovered to the level the business needs, and test that this readiness works. (Organisational; Central.)">A.5.30</th>
+    <td class="matrix-name" title="Make sure ICT can be recovered to the level the business needs, and test that this readiness works. (Organisational; Central.)">ICT readiness for business continuity</td>
+    <td class="matrix-full-desc">Make sure ICT can be recovered to the level the business needs, and test that this readiness works. (Organisational; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027<br>Jan 2028<br>Jan 2029</td>
@@ -550,8 +610,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.31</th>
-    <td>Legal, statutory, regulatory and contractual requirements</td>
+    <th scope="row" title="Identify and meet legal, regulatory and contractual obligations that apply to information security. (Organisational; Local.)">A.5.31</th>
+    <td class="matrix-name" title="Identify and meet legal, regulatory and contractual obligations that apply to information security. (Organisational; Local.)">Legal, statutory, regulatory and contractual requirements</td>
+    <td class="matrix-full-desc">Identify and meet legal, regulatory and contractual obligations that apply to information security. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
@@ -560,8 +621,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.32</th>
-    <td>Intellectual property rights</td>
+    <th scope="row" title="Protect the organisation’s intellectual property and respect the intellectual-property rights of others. (Organisational; Local.)">A.5.32</th>
+    <td class="matrix-name" title="Protect the organisation’s intellectual property and respect the intellectual-property rights of others. (Organisational; Local.)">Intellectual property rights</td>
+    <td class="matrix-full-desc">Protect the organisation’s intellectual property and respect the intellectual-property rights of others. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Jun 2027<br>Jun 2029</td>
@@ -570,8 +632,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Jun 2027<br>Jun 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.33</th>
-    <td>Protection of records</td>
+    <th scope="row" title="Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed. (Organisational; Local.)">A.5.33</th>
+    <td class="matrix-name" title="Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed. (Organisational; Local.)">Protection of records</td>
+    <td class="matrix-full-desc">Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
@@ -580,8 +643,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.34</th>
-    <td>Privacy and protection of PII</td>
+    <th scope="row" title="Protect personally identifiable information in line with privacy law and the organisation’s own commitments. (Organisational; Local.)">A.5.34</th>
+    <td class="matrix-name" title="Protect personally identifiable information in line with privacy law and the organisation’s own commitments. (Organisational; Local.)">Privacy and protection of PII</td>
+    <td class="matrix-full-desc">Protect personally identifiable information in line with privacy law and the organisation’s own commitments. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
@@ -590,8 +654,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.35</th>
-    <td>Independent review of information security</td>
+    <th scope="row" title="Have information security independently reviewed at planned intervals, or after a significant change. (Organisational; Central.)">A.5.35</th>
+    <td class="matrix-name" title="Have information security independently reviewed at planned intervals, or after a significant change. (Organisational; Central.)">Independent review of information security</td>
+    <td class="matrix-full-desc">Have information security independently reviewed at planned intervals, or after a significant change. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2029</td>
@@ -600,8 +665,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.36</th>
-    <td>Compliance with policies, rules and standards for information security</td>
+    <th scope="row" title="Check regularly that information-security policies, rules and standards are being followed in practice. (Organisational; Central.)">A.5.36</th>
+    <td class="matrix-name" title="Check regularly that information-security policies, rules and standards are being followed in practice. (Organisational; Central.)">Compliance with policies, rules and standards for information security</td>
+    <td class="matrix-full-desc">Check regularly that information-security policies, rules and standards are being followed in practice. (Organisational; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027<br>Jan 2028<br>Jan 2029</td>
@@ -610,8 +676,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.37</th>
-    <td>Documented operating procedures</td>
+    <th scope="row" title="Document operating procedures for activities that need to be carried out in a consistent, secure way. (Organisational; Central.)">A.5.37</th>
+    <td class="matrix-name" title="Document operating procedures for activities that need to be carried out in a consistent, secure way. (Organisational; Central.)">Documented operating procedures</td>
+    <td class="matrix-full-desc">Document operating procedures for activities that need to be carried out in a consistent, secure way. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Apr 2027<br>Apr 2029</td>
@@ -620,8 +687,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.6.1</th>
-    <td>Screening</td>
+    <th scope="row" title="Screen people before they are given access, to a depth that matches the role and the associated risk. (People; Local.)">A.6.1</th>
+    <td class="matrix-name" title="Screen people before they are given access, to a depth that matches the role and the associated risk. (People; Local.)">Screening</td>
+    <td class="matrix-full-desc">Screen people before they are given access, to a depth that matches the role and the associated risk. (People; Local.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Local</td>
     <td class="matrix-standard">Sep 2029</td>
@@ -630,8 +698,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-standard">Sep 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.6.2</th>
-    <td>Terms and conditions of employment</td>
+    <th scope="row" title="Include information-security responsibilities in terms and conditions of employment or engagement. (People; Local.)">A.6.2</th>
+    <td class="matrix-name" title="Include information-security responsibilities in terms and conditions of employment or engagement. (People; Local.)">Terms and conditions of employment</td>
+    <td class="matrix-full-desc">Include information-security responsibilities in terms and conditions of employment or engagement. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Feb 2027<br>Feb 2028</td>
@@ -640,8 +709,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Feb 2027<br>Feb 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.6.3</th>
-    <td>Information security awareness, education and training</td>
+    <th scope="row" title="Provide awareness, education and training so that people can fulfil their information-security duties. (People; Local.)">A.6.3</th>
+    <td class="matrix-name" title="Provide awareness, education and training so that people can fulfil their information-security duties. (People; Local.)">Information security awareness, education and training</td>
+    <td class="matrix-full-desc">Provide awareness, education and training so that people can fulfil their information-security duties. (People; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
@@ -650,8 +720,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.6.4</th>
-    <td>Disciplinary process</td>
+    <th scope="row" title="Apply a disciplinary process to information-security breaches, and make people aware that it exists. (People; Local.)">A.6.4</th>
+    <td class="matrix-name" title="Apply a disciplinary process to information-security breaches, and make people aware that it exists. (People; Local.)">Disciplinary process</td>
+    <td class="matrix-full-desc">Apply a disciplinary process to information-security breaches, and make people aware that it exists. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Feb 2027<br>Feb 2028</td>
@@ -660,8 +731,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Feb 2027<br>Feb 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.6.5</th>
-    <td>Responsibilities after termination or change of employment</td>
+    <th scope="row" title="When someone leaves or changes role, withdraw access and make any remaining duties clear. (People; Local.)">A.6.5</th>
+    <td class="matrix-name" title="When someone leaves or changes role, withdraw access and make any remaining duties clear. (People; Local.)">Responsibilities after termination or change of employment</td>
+    <td class="matrix-full-desc">When someone leaves or changes role, withdraw access and make any remaining duties clear. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Feb 2027<br>Feb 2028</td>
@@ -670,8 +742,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Feb 2027<br>Feb 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.6.6</th>
-    <td>Confidentiality or non-disclosure agreements</td>
+    <th scope="row" title="Use confidentiality or non-disclosure agreements where people have access to sensitive information. (People; Local.)">A.6.6</th>
+    <td class="matrix-name" title="Use confidentiality or non-disclosure agreements where people have access to sensitive information. (People; Local.)">Confidentiality or non-disclosure agreements</td>
+    <td class="matrix-full-desc">Use confidentiality or non-disclosure agreements where people have access to sensitive information. (People; Local.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Local</td>
     <td class="matrix-standard">Sep 2028</td>
@@ -680,8 +753,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-standard">Sep 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.6.7</th>
-    <td>Remote working</td>
+    <th scope="row" title="Set and apply security measures for remote working, including the environments people work from. (People; Local.)">A.6.7</th>
+    <td class="matrix-name" title="Set and apply security measures for remote working, including the environments people work from. (People; Local.)">Remote working</td>
+    <td class="matrix-full-desc">Set and apply security measures for remote working, including the environments people work from. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Sep 2027<br>Sep 2028</td>
@@ -690,8 +764,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Sep 2027<br>Sep 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.6.8</th>
-    <td>Information security event reporting</td>
+    <th scope="row" title="Provide a way for people to report information-security events, and make sure they know how to use it. (People; Local.)">A.6.8</th>
+    <td class="matrix-name" title="Provide a way for people to report information-security events, and make sure they know how to use it. (People; Local.)">Information security event reporting</td>
+    <td class="matrix-full-desc">Provide a way for people to report information-security events, and make sure they know how to use it. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Sep 2027<br>Sep 2028</td>
@@ -700,8 +775,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Sep 2027<br>Sep 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.1</th>
-    <td>Physical security perimeters</td>
+    <th scope="row" title="Use physical perimeters to protect areas that contain information and related assets. (Physical; Physical.)">A.7.1</th>
+    <td class="matrix-name" title="Use physical perimeters to protect areas that contain information and related assets. (Physical; Physical.)">Physical security perimeters</td>
+    <td class="matrix-full-desc">Use physical perimeters to protect areas that contain information and related assets. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027<br>Sep 2028</td>
@@ -710,8 +786,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027<br>May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.2</th>
-    <td>Physical entry</td>
+    <th scope="row" title="Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted. (Physical; Physical.)">A.7.2</th>
+    <td class="matrix-name" title="Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted. (Physical; Physical.)">Physical entry</td>
+    <td class="matrix-full-desc">Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2027<br>Sep 2027<br>Mar 2028<br>Sep 2028<br>Mar 2029<br>Sep 2029</td>
@@ -720,8 +797,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027<br>May 2028<br>May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.7.3</th>
-    <td>Securing offices, rooms and facilities</td>
+    <th scope="row" title="Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold. (Physical; Physical.)">A.7.3</th>
+    <td class="matrix-name" title="Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold. (Physical; Physical.)">Securing offices, rooms and facilities</td>
+    <td class="matrix-full-desc">Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2027<br>Sep 2027<br>Mar 2028<br>Sep 2028<br>Mar 2029<br>Sep 2029</td>
@@ -730,8 +808,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027<br>May 2028<br>May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.7.4</th>
-    <td>Physical security monitoring</td>
+    <th scope="row" title="Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected. (Physical; Physical.)">A.7.4</th>
+    <td class="matrix-name" title="Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected. (Physical; Physical.)">Physical security monitoring</td>
+    <td class="matrix-full-desc">Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2027<br>Sep 2027<br>Mar 2028<br>Sep 2028<br>Mar 2029<br>Sep 2029</td>
@@ -740,8 +819,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027<br>May 2028<br>May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.7.5</th>
-    <td>Protecting against physical and environmental threats</td>
+    <th scope="row" title="Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather. (Physical; Physical.)">A.7.5</th>
+    <td class="matrix-name" title="Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather. (Physical; Physical.)">Protecting against physical and environmental threats</td>
+    <td class="matrix-full-desc">Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2027<br>Sep 2027<br>Mar 2028<br>Sep 2028<br>Mar 2029<br>Sep 2029</td>
@@ -750,8 +830,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027<br>May 2028<br>May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.7.6</th>
-    <td>Working in secure areas</td>
+    <th scope="row" title="Set rules for working in secure areas so that people and activities there do not put information at risk. (Physical; Physical.)">A.7.6</th>
+    <td class="matrix-name" title="Set rules for working in secure areas so that people and activities there do not put information at risk. (Physical; Physical.)">Working in secure areas</td>
+    <td class="matrix-full-desc">Set rules for working in secure areas so that people and activities there do not put information at risk. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027<br>Sep 2028</td>
@@ -760,8 +841,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027<br>May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.7</th>
-    <td>Clear desk and clear screen</td>
+    <th scope="row" title="Require a clear desk and a clear screen so that information is not left visible or unattended. (Physical; Physical.)">A.7.7</th>
+    <td class="matrix-name" title="Require a clear desk and a clear screen so that information is not left visible or unattended. (Physical; Physical.)">Clear desk and clear screen</td>
+    <td class="matrix-full-desc">Require a clear desk and a clear screen so that information is not left visible or unattended. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027<br>Sep 2028</td>
@@ -770,8 +852,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027<br>May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.8</th>
-    <td>Equipment siting and protection</td>
+    <th scope="row" title="Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm. (Physical; Physical.)">A.7.8</th>
+    <td class="matrix-name" title="Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm. (Physical; Physical.)">Equipment siting and protection</td>
+    <td class="matrix-full-desc">Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2027<br>Sep 2027<br>Mar 2028<br>Sep 2028<br>Mar 2029<br>Sep 2029</td>
@@ -780,8 +863,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027<br>May 2028<br>May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.7.9</th>
-    <td>Security of assets off-premises</td>
+    <th scope="row" title="Protect assets that are used or taken off-site, including during travel and remote work. (Physical; Physical.)">A.7.9</th>
+    <td class="matrix-name" title="Protect assets that are used or taken off-site, including during travel and remote work. (Physical; Physical.)">Security of assets off-premises</td>
+    <td class="matrix-full-desc">Protect assets that are used or taken off-site, including during travel and remote work. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027<br>Sep 2028</td>
@@ -790,8 +874,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027<br>May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.10</th>
-    <td>Storage media</td>
+    <th scope="row" title="Manage storage media through its life cycle, including use, transport, reuse and disposal. (Physical; Physical.)">A.7.10</th>
+    <td class="matrix-name" title="Manage storage media through its life cycle, including use, transport, reuse and disposal. (Physical; Physical.)">Storage media</td>
+    <td class="matrix-full-desc">Manage storage media through its life cycle, including use, transport, reuse and disposal. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027<br>Sep 2028</td>
@@ -800,8 +885,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027<br>May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.11</th>
-    <td>Supporting utilities</td>
+    <th scope="row" title="Protect supporting utilities such as power, cooling and telecommunications against failure or tampering. (Physical; Physical.)">A.7.11</th>
+    <td class="matrix-name" title="Protect supporting utilities such as power, cooling and telecommunications against failure or tampering. (Physical; Physical.)">Supporting utilities</td>
+    <td class="matrix-full-desc">Protect supporting utilities such as power, cooling and telecommunications against failure or tampering. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027<br>Sep 2028</td>
@@ -810,8 +896,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027<br>May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.12</th>
-    <td>Cabling security</td>
+    <th scope="row" title="Protect power and network cabling from interception, interference or damage. (Physical; Physical.)">A.7.12</th>
+    <td class="matrix-name" title="Protect power and network cabling from interception, interference or damage. (Physical; Physical.)">Cabling security</td>
+    <td class="matrix-full-desc">Protect power and network cabling from interception, interference or damage. (Physical; Physical.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Physical</td>
     <td class="matrix-standard">Sep 2028</td>
@@ -820,8 +907,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-standard">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.13</th>
-    <td>Equipment maintenance</td>
+    <th scope="row" title="Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements. (Physical; Physical.)">A.7.13</th>
+    <td class="matrix-name" title="Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements. (Physical; Physical.)">Equipment maintenance</td>
+    <td class="matrix-full-desc">Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2027<br>Sep 2027<br>Mar 2028<br>Sep 2028<br>Mar 2029<br>Sep 2029</td>
@@ -830,8 +918,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027<br>May 2028<br>May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.7.14</th>
-    <td>Secure disposal or re-use of equipment</td>
+    <th scope="row" title="Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered. (Physical; Physical.)">A.7.14</th>
+    <td class="matrix-name" title="Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered. (Physical; Physical.)">Secure disposal or re-use of equipment</td>
+    <td class="matrix-full-desc">Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027<br>Sep 2028</td>
@@ -840,8 +929,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027<br>May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.8.1</th>
-    <td>User endpoint devices</td>
+    <th scope="row" title="Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access. (Technological; Local.)">A.8.1</th>
+    <td class="matrix-name" title="Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access. (Technological; Local.)">User endpoint devices</td>
+    <td class="matrix-full-desc">Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
@@ -850,8 +940,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.8.2</th>
-    <td>Privileged access rights</td>
+    <th scope="row" title="Restrict and review privileged access rights so that powerful accounts are limited and accountable. (Technological; Central.)">A.8.2</th>
+    <td class="matrix-name" title="Restrict and review privileged access rights so that powerful accounts are limited and accountable. (Technological; Central.)">Privileged access rights</td>
+    <td class="matrix-full-desc">Restrict and review privileged access rights so that powerful accounts are limited and accountable. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027<br>Jan 2028<br>Jan 2029</td>
@@ -860,8 +951,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.3</th>
-    <td>Information access restriction</td>
+    <th scope="row" title="Restrict access to information and other assets in line with the organisation’s access policy. (Technological; Central.)">A.8.3</th>
+    <td class="matrix-name" title="Restrict access to information and other assets in line with the organisation’s access policy. (Technological; Central.)">Information access restriction</td>
+    <td class="matrix-full-desc">Restrict access to information and other assets in line with the organisation’s access policy. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2028</td>
@@ -870,8 +962,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.4</th>
-    <td>Access to source code</td>
+    <th scope="row" title="Control access to source code and related development tools, and record who has it. (Technological; Central.)">A.8.4</th>
+    <td class="matrix-name" title="Control access to source code and related development tools, and record who has it. (Technological; Central.)">Access to source code</td>
+    <td class="matrix-full-desc">Control access to source code and related development tools, and record who has it. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2028</td>
@@ -880,8 +973,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.5</th>
-    <td>Secure authentication</td>
+    <th scope="row" title="Authenticate users and other entities securely, adding further factors where the risk justifies it. (Technological; Central.)">A.8.5</th>
+    <td class="matrix-name" title="Authenticate users and other entities securely, adding further factors where the risk justifies it. (Technological; Central.)">Secure authentication</td>
+    <td class="matrix-full-desc">Authenticate users and other entities securely, adding further factors where the risk justifies it. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2028</td>
@@ -890,8 +984,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.6</th>
-    <td>Capacity management</td>
+    <th scope="row" title="Monitor and manage capacity so that shortages do not undermine performance or security. (Technological; Central.)">A.8.6</th>
+    <td class="matrix-name" title="Monitor and manage capacity so that shortages do not undermine performance or security. (Technological; Central.)">Capacity management</td>
+    <td class="matrix-full-desc">Monitor and manage capacity so that shortages do not undermine performance or security. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2028</td>
@@ -900,8 +995,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.7</th>
-    <td>Protection against malware</td>
+    <th scope="row" title="Prevent, detect and recover from malware, and keep those measures up to date. (Technological; Central.)">A.8.7</th>
+    <td class="matrix-name" title="Prevent, detect and recover from malware, and keep those measures up to date. (Technological; Central.)">Protection against malware</td>
+    <td class="matrix-full-desc">Prevent, detect and recover from malware, and keep those measures up to date. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2028</td>
@@ -910,8 +1006,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.8</th>
-    <td>Management of technical vulnerabilities</td>
+    <th scope="row" title="Identify, evaluate and treat technical vulnerabilities in a timely way. (Technological; Central.)">A.8.8</th>
+    <td class="matrix-name" title="Identify, evaluate and treat technical vulnerabilities in a timely way. (Technological; Central.)">Management of technical vulnerabilities</td>
+    <td class="matrix-full-desc">Identify, evaluate and treat technical vulnerabilities in a timely way. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027<br>Jan 2028<br>Jan 2029</td>
@@ -920,8 +1017,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.9</th>
-    <td>Configuration management</td>
+    <th scope="row" title="Establish, record, apply and monitor security configurations for hardware, software and services. (Technological; Local.)">A.8.9</th>
+    <td class="matrix-name" title="Establish, record, apply and monitor security configurations for hardware, software and services. (Technological; Local.)">Configuration management</td>
+    <td class="matrix-full-desc">Establish, record, apply and monitor security configurations for hardware, software and services. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Apr 2027<br>Apr 2028<br>Apr 2029</td>
@@ -930,8 +1028,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Apr 2027<br>Apr 2028<br>Apr 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.8.10</th>
-    <td>Information deletion</td>
+    <th scope="row" title="Delete information when it is no longer required, using a method that prevents recovery where needed. (Technological; Local.)">A.8.10</th>
+    <td class="matrix-name" title="Delete information when it is no longer required, using a method that prevents recovery where needed. (Technological; Local.)">Information deletion</td>
+    <td class="matrix-full-desc">Delete information when it is no longer required, using a method that prevents recovery where needed. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
@@ -940,8 +1039,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2027<br>Feb 2028<br>Feb 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.8.11</th>
-    <td>Data masking</td>
+    <th scope="row" title="Use masking or similar techniques to limit exposure of sensitive data, especially outside production use. (Technological; Local.)">A.8.11</th>
+    <td class="matrix-name" title="Use masking or similar techniques to limit exposure of sensitive data, especially outside production use. (Technological; Local.)">Data masking</td>
+    <td class="matrix-full-desc">Use masking or similar techniques to limit exposure of sensitive data, especially outside production use. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Apr 2027<br>Apr 2028<br>Apr 2029</td>
@@ -950,8 +1050,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Apr 2027<br>Apr 2028<br>Apr 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.8.12</th>
-    <td>Data leakage prevention</td>
+    <th scope="row" title="Detect and prevent unauthorised disclosure or extraction of information across systems and channels. (Technological; Local.)">A.8.12</th>
+    <td class="matrix-name" title="Detect and prevent unauthorised disclosure or extraction of information across systems and channels. (Technological; Local.)">Data leakage prevention</td>
+    <td class="matrix-full-desc">Detect and prevent unauthorised disclosure or extraction of information across systems and channels. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Apr 2027<br>Apr 2028<br>Apr 2029</td>
@@ -960,8 +1061,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Apr 2027<br>Apr 2028<br>Apr 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.8.13</th>
-    <td>Information backup</td>
+    <th scope="row" title="Take backups of information, software and systems, and test that they can be restored. (Technological; Central.)">A.8.13</th>
+    <td class="matrix-name" title="Take backups of information, software and systems, and test that they can be restored. (Technological; Central.)">Information backup</td>
+    <td class="matrix-full-desc">Take backups of information, software and systems, and test that they can be restored. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jun 2027<br>Jun 2028<br>Jun 2029</td>
@@ -970,8 +1072,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.14</th>
-    <td>Redundancy of information processing facilities</td>
+    <th scope="row" title="Build enough redundancy into processing facilities to meet the organisation’s availability needs. (Technological; Central.)">A.8.14</th>
+    <td class="matrix-name" title="Build enough redundancy into processing facilities to meet the organisation’s availability needs. (Technological; Central.)">Redundancy of information processing facilities</td>
+    <td class="matrix-full-desc">Build enough redundancy into processing facilities to meet the organisation’s availability needs. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2028</td>
@@ -980,8 +1083,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.15</th>
-    <td>Logging</td>
+    <th scope="row" title="Produce, protect and review logs of activities, exceptions, faults and other relevant events. (Technological; Central.)">A.8.15</th>
+    <td class="matrix-name" title="Produce, protect and review logs of activities, exceptions, faults and other relevant events. (Technological; Central.)">Logging</td>
+    <td class="matrix-full-desc">Produce, protect and review logs of activities, exceptions, faults and other relevant events. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
@@ -990,8 +1094,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.16</th>
-    <td>Monitoring activities</td>
+    <th scope="row" title="Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found. (Technological; Central.)">A.8.16</th>
+    <td class="matrix-name" title="Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found. (Technological; Central.)">Monitoring activities</td>
+    <td class="matrix-full-desc">Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2028</td>
@@ -1000,8 +1105,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.17</th>
-    <td>Clock synchronisation</td>
+    <th scope="row" title="Keep clocks on relevant systems in sync so that logs and other records can be correlated. (Technological; Central.)">A.8.17</th>
+    <td class="matrix-name" title="Keep clocks on relevant systems in sync so that logs and other records can be correlated. (Technological; Central.)">Clock synchronisation</td>
+    <td class="matrix-full-desc">Keep clocks on relevant systems in sync so that logs and other records can be correlated. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2029</td>
@@ -1010,8 +1116,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.18</th>
-    <td>Use of privileged utility programs</td>
+    <th scope="row" title="Restrict and control utility programs that can override ordinary system or application controls. (Technological; Central.)">A.8.18</th>
+    <td class="matrix-name" title="Restrict and control utility programs that can override ordinary system or application controls. (Technological; Central.)">Use of privileged utility programs</td>
+    <td class="matrix-full-desc">Restrict and control utility programs that can override ordinary system or application controls. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Jul 2028</td>
@@ -1020,8 +1127,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.19</th>
-    <td>Installation of software on operational systems</td>
+    <th scope="row" title="Control the installation of software on operational systems, and limit who is allowed to do it. (Technological; Central.)">A.8.19</th>
+    <td class="matrix-name" title="Control the installation of software on operational systems, and limit who is allowed to do it. (Technological; Central.)">Installation of software on operational systems</td>
+    <td class="matrix-full-desc">Control the installation of software on operational systems, and limit who is allowed to do it. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2028</td>
@@ -1030,8 +1138,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.20</th>
-    <td>Networks security</td>
+    <th scope="row" title="Protect networks and network devices, and safeguard information as it travels across them. (Technological; Local.)">A.8.20</th>
+    <td class="matrix-name" title="Protect networks and network devices, and safeguard information as it travels across them. (Technological; Local.)">Networks security</td>
+    <td class="matrix-full-desc">Protect networks and network devices, and safeguard information as it travels across them. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
@@ -1040,8 +1149,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027<br>Mar 2028<br>Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.8.21</th>
-    <td>Security of network services</td>
+    <th scope="row" title="Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier. (Technological; Central.)">A.8.21</th>
+    <td class="matrix-name" title="Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier. (Technological; Central.)">Security of network services</td>
+    <td class="matrix-full-desc">Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2028</td>
@@ -1050,8 +1160,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.22</th>
-    <td>Segregation of networks</td>
+    <th scope="row" title="Segregate groups of services, users and systems on the network where doing so reduces risk. (Technological; Central.)">A.8.22</th>
+    <td class="matrix-name" title="Segregate groups of services, users and systems on the network where doing so reduces risk. (Technological; Central.)">Segregation of networks</td>
+    <td class="matrix-full-desc">Segregate groups of services, users and systems on the network where doing so reduces risk. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027<br>Jul 2028</td>
@@ -1060,8 +1171,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.23</th>
-    <td>Web filtering</td>
+    <th scope="row" title="Manage access to external websites — for example by filtering — to reduce exposure to harmful content. (Technological; Central.)">A.8.23</th>
+    <td class="matrix-name" title="Manage access to external websites — for example by filtering — to reduce exposure to harmful content. (Technological; Central.)">Web filtering</td>
+    <td class="matrix-full-desc">Manage access to external websites — for example by filtering — to reduce exposure to harmful content. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2029</td>
@@ -1070,8 +1182,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.24</th>
-    <td>Use of cryptography</td>
+    <th scope="row" title="Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys. (Technological; Central.)">A.8.24</th>
+    <td class="matrix-name" title="Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys. (Technological; Central.)">Use of cryptography</td>
+    <td class="matrix-full-desc">Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027<br>Jan 2028<br>Jan 2029</td>
@@ -1080,8 +1193,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.25</th>
-    <td>Secure development life cycle</td>
+    <th scope="row" title="Apply a secure development life cycle, so security activities are built into each stage of development. (Technological; Central.)">A.8.25</th>
+    <td class="matrix-name" title="Apply a secure development life cycle, so security activities are built into each stage of development. (Technological; Central.)">Secure development life cycle</td>
+    <td class="matrix-full-desc">Apply a secure development life cycle, so security activities are built into each stage of development. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2028</td>
@@ -1090,8 +1204,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.26</th>
-    <td>Application security requirements</td>
+    <th scope="row" title="Specify security requirements when applications are developed or acquired, and check that those requirements are met. (Technological; Central.)">A.8.26</th>
+    <td class="matrix-name" title="Specify security requirements when applications are developed or acquired, and check that those requirements are met. (Technological; Central.)">Application security requirements</td>
+    <td class="matrix-full-desc">Specify security requirements when applications are developed or acquired, and check that those requirements are met. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2028</td>
@@ -1100,8 +1215,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.27</th>
-    <td>Secure system architecture and engineering principles</td>
+    <th scope="row" title="Establish and apply principles for secure architecture and system engineering, and use them in design decisions. (Technological; Central.)">A.8.27</th>
+    <td class="matrix-name" title="Establish and apply principles for secure architecture and system engineering, and use them in design decisions. (Technological; Central.)">Secure system architecture and engineering principles</td>
+    <td class="matrix-full-desc">Establish and apply principles for secure architecture and system engineering, and use them in design decisions. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Jul 2029</td>
@@ -1110,8 +1226,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.28</th>
-    <td>Secure coding</td>
+    <th scope="row" title="Apply secure coding practices, and check that they are followed. (Technological; Central.)">A.8.28</th>
+    <td class="matrix-name" title="Apply secure coding practices, and check that they are followed. (Technological; Central.)">Secure coding</td>
+    <td class="matrix-full-desc">Apply secure coding practices, and check that they are followed. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2028</td>
@@ -1120,8 +1237,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.29</th>
-    <td>Security testing in development and acceptance</td>
+    <th scope="row" title="Test security during development and before acceptance, and keep a record of the results. (Technological; Central.)">A.8.29</th>
+    <td class="matrix-name" title="Test security during development and before acceptance, and keep a record of the results. (Technological; Central.)">Security testing in development and acceptance</td>
+    <td class="matrix-full-desc">Test security during development and before acceptance, and keep a record of the results. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2028</td>
@@ -1130,8 +1248,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.30</th>
-    <td>Outsourced development</td>
+    <th scope="row" title="Direct, monitor and review information security when development work is outsourced to a supplier. (Technological; Central.)">A.8.30</th>
+    <td class="matrix-name" title="Direct, monitor and review information security when development work is outsourced to a supplier. (Technological; Central.)">Outsourced development</td>
+    <td class="matrix-full-desc">Direct, monitor and review information security when development work is outsourced to a supplier. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2028</td>
@@ -1140,8 +1259,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.31</th>
-    <td>Separation of development, test and production environments</td>
+    <th scope="row" title="Separate development, test and production environments, and control how changes and data move between them. (Technological; Central.)">A.8.31</th>
+    <td class="matrix-name" title="Separate development, test and production environments, and control how changes and data move between them. (Technological; Central.)">Separation of development, test and production environments</td>
+    <td class="matrix-full-desc">Separate development, test and production environments, and control how changes and data move between them. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2029</td>
@@ -1150,8 +1270,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.32</th>
-    <td>Change management</td>
+    <th scope="row" title="Manage changes to information-processing facilities and systems in a controlled, recorded way. (Technological; Central.)">A.8.32</th>
+    <td class="matrix-name" title="Manage changes to information-processing facilities and systems in a controlled, recorded way. (Technological; Central.)">Change management</td>
+    <td class="matrix-full-desc">Manage changes to information-processing facilities and systems in a controlled, recorded way. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027<br>Aug 2028</td>
@@ -1160,8 +1281,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.33</th>
-    <td>Test information</td>
+    <th scope="row" title="Select, protect and control test information so that production data is not exposed inappropriately. (Technological; Central.)">A.8.33</th>
+    <td class="matrix-name" title="Select, protect and control test information so that production data is not exposed inappropriately. (Technological; Central.)">Test information</td>
+    <td class="matrix-full-desc">Select, protect and control test information so that production data is not exposed inappropriately. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Jul 2029</td>
@@ -1170,8 +1292,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.34</th>
-    <td>Protection of information systems during audit testing</td>
+    <th scope="row" title="Plan and protect audit testing so that operational systems and the evidence gathered are not compromised. (Technological; Central.)">A.8.34</th>
+    <td class="matrix-name" title="Plan and protect audit testing so that operational systems and the evidence gathered are not compromised. (Technological; Central.)">Protection of information systems during audit testing</td>
+    <td class="matrix-full-desc">Plan and protect audit testing so that operational systems and the evidence gathered are not compromised. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2028</td>
@@ -1191,6 +1314,7 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <tr>
     <th>Control</th>
     <th>Name</th>
+    <th class="matrix-full-desc">Summary</th>
     <th>Priority</th>
     <th>Operation</th>
     <th>HQ (UK)</th>
@@ -1201,8 +1325,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     </thead>
     <tbody>
     <tr>
-    <th scope="row">4.1</th>
-    <td>Understanding the organisation and its context</td>
+    <th scope="row" title="Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims. (Clause; Central.)">4.1</th>
+    <td class="matrix-name" title="Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims. (Clause; Central.)">Understanding the organisation and its context</td>
+    <td class="matrix-full-desc">Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2027</td>
@@ -1211,8 +1336,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">4.2</th>
-    <td>Understanding the needs and expectations of interested parties</td>
+    <th scope="row" title="Identify interested parties and the information-security needs or expectations they place on the organisation. (Clause; Central.)">4.2</th>
+    <td class="matrix-name" title="Identify interested parties and the information-security needs or expectations they place on the organisation. (Clause; Central.)">Understanding the needs and expectations of interested parties</td>
+    <td class="matrix-full-desc">Identify interested parties and the information-security needs or expectations they place on the organisation. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2027</td>
@@ -1221,8 +1347,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">4.3</th>
-    <td>Determining the scope of the ISMS</td>
+    <th scope="row" title="Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not. (Clause; Central.)">4.3</th>
+    <td class="matrix-name" title="Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not. (Clause; Central.)">Determining the scope of the ISMS</td>
+    <td class="matrix-full-desc">Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2027</td>
@@ -1231,8 +1358,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">4.4</th>
-    <td>Information security management system</td>
+    <th scope="row" title="Establish, run, maintain and improve an information security management system, including the processes it needs. (Clause; Central.)">4.4</th>
+    <td class="matrix-name" title="Establish, run, maintain and improve an information security management system, including the processes it needs. (Clause; Central.)">Information security management system</td>
+    <td class="matrix-full-desc">Establish, run, maintain and improve an information security management system, including the processes it needs. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2027</td>
@@ -1241,8 +1369,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">5.1</th>
-    <td>Leadership and commitment</td>
+    <th scope="row" title="Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place. (Clause; Central.)">5.1</th>
+    <td class="matrix-name" title="Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place. (Clause; Central.)">Leadership and commitment</td>
+    <td class="matrix-full-desc">Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2027</td>
@@ -1251,8 +1380,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">5.2</th>
-    <td>Policy</td>
+    <th scope="row" title="Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives. (Clause; Central.)">5.2</th>
+    <td class="matrix-name" title="Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives. (Clause; Central.)">Policy</td>
+    <td class="matrix-full-desc">Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2027</td>
@@ -1261,8 +1391,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">5.3</th>
-    <td>Organisational roles, responsibilities and authorities</td>
+    <th scope="row" title="Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing. (Clause; Central.)">5.3</th>
+    <td class="matrix-name" title="Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing. (Clause; Central.)">Organisational roles, responsibilities and authorities</td>
+    <td class="matrix-full-desc">Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027</td>
@@ -1271,8 +1402,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">6.1</th>
-    <td>Actions to address risks and opportunities</td>
+    <th scope="row" title="Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them. (Clause; Central.)">6.1</th>
+    <td class="matrix-name" title="Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them. (Clause; Central.)">Actions to address risks and opportunities</td>
+    <td class="matrix-full-desc">Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2027</td>
@@ -1281,8 +1413,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">6.2</th>
-    <td>Information security objectives and planning to achieve them</td>
+    <th scope="row" title="Set measurable information-security objectives and plan how they will be delivered, measured and resourced. (Clause; Central.)">6.2</th>
+    <td class="matrix-name" title="Set measurable information-security objectives and plan how they will be delivered, measured and resourced. (Clause; Central.)">Information security objectives and planning to achieve them</td>
+    <td class="matrix-full-desc">Set measurable information-security objectives and plan how they will be delivered, measured and resourced. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2027</td>
@@ -1291,8 +1424,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">6.3</th>
-    <td>Planning of changes</td>
+    <th scope="row" title="Plan changes to the ISMS so that they are introduced in a controlled way. (Clause; Central.)">6.3</th>
+    <td class="matrix-name" title="Plan changes to the ISMS so that they are introduced in a controlled way. (Clause; Central.)">Planning of changes</td>
+    <td class="matrix-full-desc">Plan changes to the ISMS so that they are introduced in a controlled way. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2027</td>
@@ -1301,8 +1435,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.1</th>
-    <td>Resources</td>
+    <th scope="row" title="Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS. (Clause; Central.)">7.1</th>
+    <td class="matrix-name" title="Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS. (Clause; Central.)">Resources</td>
+    <td class="matrix-full-desc">Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Feb 2027</td>
@@ -1311,8 +1446,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.2</th>
-    <td>Competence</td>
+    <th scope="row" title="Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence. (Clause; Central.)">7.2</th>
+    <td class="matrix-name" title="Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence. (Clause; Central.)">Competence</td>
+    <td class="matrix-full-desc">Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Feb 2027</td>
@@ -1321,8 +1457,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.3</th>
-    <td>Awareness</td>
+    <th scope="row" title="Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met. (Clause; Central.)">7.3</th>
+    <td class="matrix-name" title="Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met. (Clause; Central.)">Awareness</td>
+    <td class="matrix-full-desc">Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2027</td>
@@ -1331,8 +1468,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.4</th>
-    <td>Communication</td>
+    <th scope="row" title="Decide what will be communicated about the ISMS, to whom, when and how, and carry that out. (Clause; Central.)">7.4</th>
+    <td class="matrix-name" title="Decide what will be communicated about the ISMS, to whom, when and how, and carry that out. (Clause; Central.)">Communication</td>
+    <td class="matrix-full-desc">Decide what will be communicated about the ISMS, to whom, when and how, and carry that out. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Feb 2027</td>
@@ -1341,8 +1479,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.5</th>
-    <td>Documented information</td>
+    <th scope="row" title="Control the documented information the ISMS requires, including how it is created, updated, stored and protected. (Clause; Central.)">7.5</th>
+    <td class="matrix-name" title="Control the documented information the ISMS requires, including how it is created, updated, stored and protected. (Clause; Central.)">Documented information</td>
+    <td class="matrix-full-desc">Control the documented information the ISMS requires, including how it is created, updated, stored and protected. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Feb 2027</td>
@@ -1351,8 +1490,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">8.1</th>
-    <td>Operational planning and control</td>
+    <th scope="row" title="Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned. (Clause; Central.)">8.1</th>
+    <td class="matrix-name" title="Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned. (Clause; Central.)">Operational planning and control</td>
+    <td class="matrix-full-desc">Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -1361,8 +1501,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">8.2</th>
-    <td>Information security risk assessment</td>
+    <th scope="row" title="Re-run information-security risk assessments at planned intervals and whenever significant change occurs. (Clause; Central.)">8.2</th>
+    <td class="matrix-name" title="Re-run information-security risk assessments at planned intervals and whenever significant change occurs. (Clause; Central.)">Information security risk assessment</td>
+    <td class="matrix-full-desc">Re-run information-security risk assessments at planned intervals and whenever significant change occurs. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -1371,8 +1512,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">8.3</th>
-    <td>Information security risk treatment</td>
+    <th scope="row" title="Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply. (Clause; Central.)">8.3</th>
+    <td class="matrix-name" title="Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply. (Clause; Central.)">Information security risk treatment</td>
+    <td class="matrix-full-desc">Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -1381,8 +1523,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">9.1</th>
-    <td>Monitoring, measurement, analysis and evaluation</td>
+    <th scope="row" title="Monitor, measure, analyse and evaluate how the ISMS and its controls are performing. (Clause; Central.)">9.1</th>
+    <td class="matrix-name" title="Monitor, measure, analyse and evaluate how the ISMS and its controls are performing. (Clause; Central.)">Monitoring, measurement, analysis and evaluation</td>
+    <td class="matrix-full-desc">Monitor, measure, analyse and evaluate how the ISMS and its controls are performing. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -1391,8 +1534,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">9.2</th>
-    <td>Internal audit</td>
+    <th scope="row" title="Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice. (Clause; Central.)">9.2</th>
+    <td class="matrix-name" title="Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice. (Clause; Central.)">Internal audit</td>
+    <td class="matrix-full-desc">Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027</td>
@@ -1401,8 +1545,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">9.3</th>
-    <td>Management review</td>
+    <th scope="row" title="Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended. (Clause; Central.)">9.3</th>
+    <td class="matrix-name" title="Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended. (Clause; Central.)">Management review</td>
+    <td class="matrix-full-desc">Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -1411,8 +1556,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">10.1</th>
-    <td>Continual improvement</td>
+    <th scope="row" title="Use performance results, audits and reviews to keep improving the ISMS. (Clause; Central.)">10.1</th>
+    <td class="matrix-name" title="Use performance results, audits and reviews to keep improving the ISMS. (Clause; Central.)">Continual improvement</td>
+    <td class="matrix-full-desc">Use performance results, audits and reviews to keep improving the ISMS. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Mar 2027</td>
@@ -1421,8 +1567,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">10.2</th>
-    <td>Nonconformity and corrective action</td>
+    <th scope="row" title="When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again. (Clause; Central.)">10.2</th>
+    <td class="matrix-name" title="When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again. (Clause; Central.)">Nonconformity and corrective action</td>
+    <td class="matrix-full-desc">When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Mar 2027</td>
@@ -1431,8 +1578,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.1</th>
-    <td>Policies for information security</td>
+    <th scope="row" title="Write, approve and circulate information-security policies, and review them when the organisation or its risks change. (Organisational; Central.)">A.5.1</th>
+    <td class="matrix-name" title="Write, approve and circulate information-security policies, and review them when the organisation or its risks change. (Organisational; Central.)">Policies for information security</td>
+    <td class="matrix-full-desc">Write, approve and circulate information-security policies, and review them when the organisation or its risks change. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -1441,8 +1589,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.2</th>
-    <td>Information security roles and responsibilities</td>
+    <th scope="row" title="Define and allocate information-security roles and responsibilities, and keep that allocation current and understood. (Organisational; Central.)">A.5.2</th>
+    <td class="matrix-name" title="Define and allocate information-security roles and responsibilities, and keep that allocation current and understood. (Organisational; Central.)">Information security roles and responsibilities</td>
+    <td class="matrix-full-desc">Define and allocate information-security roles and responsibilities, and keep that allocation current and understood. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -1451,8 +1600,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.3</th>
-    <td>Segregation of duties</td>
+    <th scope="row" title="Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal. (Organisational; Central.)">A.5.3</th>
+    <td class="matrix-name" title="Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal. (Organisational; Central.)">Segregation of duties</td>
+    <td class="matrix-full-desc">Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -1461,8 +1611,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.4</th>
-    <td>Management responsibilities</td>
+    <th scope="row" title="Require managers to hold their teams to the organisation’s information-security policies and procedures. (Organisational; Central.)">A.5.4</th>
+    <td class="matrix-name" title="Require managers to hold their teams to the organisation’s information-security policies and procedures. (Organisational; Central.)">Management responsibilities</td>
+    <td class="matrix-full-desc">Require managers to hold their teams to the organisation’s information-security policies and procedures. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -1471,8 +1622,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.5</th>
-    <td>Contact with authorities</td>
+    <th scope="row" title="Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies. (Organisational; Central.)">A.5.5</th>
+    <td class="matrix-name" title="Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies. (Organisational; Central.)">Contact with authorities</td>
+    <td class="matrix-full-desc">Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -1481,8 +1633,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.6</th>
-    <td>Contact with special interest groups</td>
+    <th scope="row" title="Maintain contacts with specialist security groups or professional forums that can offer advice and early warning. (Organisational; Central.)">A.5.6</th>
+    <td class="matrix-name" title="Maintain contacts with specialist security groups or professional forums that can offer advice and early warning. (Organisational; Central.)">Contact with special interest groups</td>
+    <td class="matrix-full-desc">Maintain contacts with specialist security groups or professional forums that can offer advice and early warning. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -1491,8 +1644,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.7</th>
-    <td>Threat intelligence</td>
+    <th scope="row" title="Collect and analyse information about threats, and use it to guide defences and risk decisions. (Organisational; Central.)">A.5.7</th>
+    <td class="matrix-name" title="Collect and analyse information about threats, and use it to guide defences and risk decisions. (Organisational; Central.)">Threat intelligence</td>
+    <td class="matrix-full-desc">Collect and analyse information about threats, and use it to guide defences and risk decisions. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -1501,8 +1655,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.8</th>
-    <td>Information security in project management</td>
+    <th scope="row" title="Build information-security requirements into projects from the outset, and keep them in view through delivery. (Organisational; Central.)">A.5.8</th>
+    <td class="matrix-name" title="Build information-security requirements into projects from the outset, and keep them in view through delivery. (Organisational; Central.)">Information security in project management</td>
+    <td class="matrix-full-desc">Build information-security requirements into projects from the outset, and keep them in view through delivery. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -1511,8 +1666,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.9</th>
-    <td>Inventory of information and other associated assets</td>
+    <th scope="row" title="Keep an inventory of information and related assets, and assign an owner to each. (Organisational; Local.)">A.5.9</th>
+    <td class="matrix-name" title="Keep an inventory of information and related assets, and assign an owner to each. (Organisational; Local.)">Inventory of information and other associated assets</td>
+    <td class="matrix-full-desc">Keep an inventory of information and related assets, and assign an owner to each. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2027</td>
@@ -1521,8 +1677,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.10</th>
-    <td>Acceptable use of information and other associated assets</td>
+    <th scope="row" title="Set and communicate acceptable-use rules for information and the assets used to process it. (Organisational; Local.)">A.5.10</th>
+    <td class="matrix-name" title="Set and communicate acceptable-use rules for information and the assets used to process it. (Organisational; Local.)">Acceptable use of information and other associated assets</td>
+    <td class="matrix-full-desc">Set and communicate acceptable-use rules for information and the assets used to process it. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2027</td>
@@ -1531,8 +1688,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.11</th>
-    <td>Return of assets</td>
+    <th scope="row" title="Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends. (Organisational; Local.)">A.5.11</th>
+    <td class="matrix-name" title="Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends. (Organisational; Local.)">Return of assets</td>
+    <td class="matrix-full-desc">Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2027</td>
@@ -1541,8 +1699,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.12</th>
-    <td>Classification of information</td>
+    <th scope="row" title="Classify information according to its sensitivity and value, using the organisation’s classification scheme. (Organisational; Local.)">A.5.12</th>
+    <td class="matrix-name" title="Classify information according to its sensitivity and value, using the organisation’s classification scheme. (Organisational; Local.)">Classification of information</td>
+    <td class="matrix-full-desc">Classify information according to its sensitivity and value, using the organisation’s classification scheme. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Jan 2027</td>
@@ -1551,8 +1710,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Jan 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.13</th>
-    <td>Labelling of information</td>
+    <th scope="row" title="Label information so that anyone handling it can see how it has been classified. (Organisational; Local.)">A.5.13</th>
+    <td class="matrix-name" title="Label information so that anyone handling it can see how it has been classified. (Organisational; Local.)">Labelling of information</td>
+    <td class="matrix-full-desc">Label information so that anyone handling it can see how it has been classified. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Jan 2027</td>
@@ -1561,8 +1721,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Jan 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.14</th>
-    <td>Information transfer</td>
+    <th scope="row" title="Protect information when it is transferred inside the organisation or to an outside party. (Organisational; Central.)">A.5.14</th>
+    <td class="matrix-name" title="Protect information when it is transferred inside the organisation or to an outside party. (Organisational; Central.)">Information transfer</td>
+    <td class="matrix-full-desc">Protect information when it is transferred inside the organisation or to an outside party. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -1571,8 +1732,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.15</th>
-    <td>Access control</td>
+    <th scope="row" title="Set and apply rules for who may access information and other assets, covering logical and physical access. (Organisational; Local.)">A.5.15</th>
+    <td class="matrix-name" title="Set and apply rules for who may access information and other assets, covering logical and physical access. (Organisational; Local.)">Access control</td>
+    <td class="matrix-full-desc">Set and apply rules for who may access information and other assets, covering logical and physical access. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027</td>
@@ -1581,8 +1743,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.16</th>
-    <td>Identity management</td>
+    <th scope="row" title="Manage identities through their life cycle, including when they are created, changed and removed. (Organisational; Local.)">A.5.16</th>
+    <td class="matrix-name" title="Manage identities through their life cycle, including when they are created, changed and removed. (Organisational; Local.)">Identity management</td>
+    <td class="matrix-full-desc">Manage identities through their life cycle, including when they are created, changed and removed. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027</td>
@@ -1591,8 +1754,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.17</th>
-    <td>Authentication information</td>
+    <th scope="row" title="Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed. (Organisational; Local.)">A.5.17</th>
+    <td class="matrix-name" title="Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed. (Organisational; Local.)">Authentication information</td>
+    <td class="matrix-full-desc">Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Mar 2027</td>
@@ -1601,8 +1765,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Mar 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.18</th>
-    <td>Access rights</td>
+    <th scope="row" title="Provision, review, adjust and remove access rights so they stay aligned with people’s current roles. (Organisational; Local.)">A.5.18</th>
+    <td class="matrix-name" title="Provision, review, adjust and remove access rights so they stay aligned with people’s current roles. (Organisational; Local.)">Access rights</td>
+    <td class="matrix-full-desc">Provision, review, adjust and remove access rights so they stay aligned with people’s current roles. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027</td>
@@ -1611,8 +1776,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.19</th>
-    <td>Information security in supplier relationships</td>
+    <th scope="row" title="Identify and manage information-security risks that arise from relationships with suppliers. (Organisational; Local.)">A.5.19</th>
+    <td class="matrix-name" title="Identify and manage information-security risks that arise from relationships with suppliers. (Organisational; Local.)">Information security in supplier relationships</td>
+    <td class="matrix-full-desc">Identify and manage information-security risks that arise from relationships with suppliers. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">May 2027</td>
@@ -1621,8 +1787,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.20</th>
-    <td>Addressing information security within supplier agreements</td>
+    <th scope="row" title="Include the relevant information-security requirements in agreements with suppliers. (Organisational; Local.)">A.5.20</th>
+    <td class="matrix-name" title="Include the relevant information-security requirements in agreements with suppliers. (Organisational; Local.)">Addressing information security within supplier agreements</td>
+    <td class="matrix-full-desc">Include the relevant information-security requirements in agreements with suppliers. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">May 2027</td>
@@ -1631,8 +1798,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.21</th>
-    <td>Managing information security in the ICT supply chain</td>
+    <th scope="row" title="Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters. (Organisational; Local.)">A.5.21</th>
+    <td class="matrix-name" title="Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters. (Organisational; Local.)">Managing information security in the ICT supply chain</td>
+    <td class="matrix-full-desc">Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">May 2027</td>
@@ -1641,8 +1809,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.22</th>
-    <td>Monitoring, review and change management of supplier services</td>
+    <th scope="row" title="Monitor, review and manage changes to supplier services so that agreed security levels are maintained. (Organisational; Local.)">A.5.22</th>
+    <td class="matrix-name" title="Monitor, review and manage changes to supplier services so that agreed security levels are maintained. (Organisational; Local.)">Monitoring, review and change management of supplier services</td>
+    <td class="matrix-full-desc">Monitor, review and manage changes to supplier services so that agreed security levels are maintained. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">May 2027</td>
@@ -1651,8 +1820,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.23</th>
-    <td>Information security for use of cloud services</td>
+    <th scope="row" title="Set security requirements for the use of cloud services, and manage those services throughout the relationship. (Organisational; Central.)">A.5.23</th>
+    <td class="matrix-name" title="Set security requirements for the use of cloud services, and manage those services throughout the relationship. (Organisational; Central.)">Information security for use of cloud services</td>
+    <td class="matrix-full-desc">Set security requirements for the use of cloud services, and manage those services throughout the relationship. (Organisational; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027</td>
@@ -1661,8 +1831,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.24</th>
-    <td>Information security incident management planning and preparation</td>
+    <th scope="row" title="Plan and prepare for information-security incidents, including roles, processes and communications. (Organisational; Local.)">A.5.24</th>
+    <td class="matrix-name" title="Plan and prepare for information-security incidents, including roles, processes and communications. (Organisational; Local.)">Information security incident management planning and preparation</td>
+    <td class="matrix-full-desc">Plan and prepare for information-security incidents, including roles, processes and communications. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Jun 2027</td>
@@ -1671,8 +1842,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Jun 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.25</th>
-    <td>Assessment and decision on information security events</td>
+    <th scope="row" title="Assess security-relevant events and decide which of them should be treated as incidents. (Organisational; Central.)">A.5.25</th>
+    <td class="matrix-name" title="Assess security-relevant events and decide which of them should be treated as incidents. (Organisational; Central.)">Assessment and decision on information security events</td>
+    <td class="matrix-full-desc">Assess security-relevant events and decide which of them should be treated as incidents. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -1681,8 +1853,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.26</th>
-    <td>Response to information security incidents</td>
+    <th scope="row" title="Respond to confirmed information-security incidents according to documented procedures. (Organisational; Local.)">A.5.26</th>
+    <td class="matrix-name" title="Respond to confirmed information-security incidents according to documented procedures. (Organisational; Local.)">Response to information security incidents</td>
+    <td class="matrix-full-desc">Respond to confirmed information-security incidents according to documented procedures. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Jun 2027</td>
@@ -1691,8 +1864,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Jun 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.27</th>
-    <td>Learning from information security incidents</td>
+    <th scope="row" title="Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat. (Organisational; Central.)">A.5.27</th>
+    <td class="matrix-name" title="Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat. (Organisational; Central.)">Learning from information security incidents</td>
+    <td class="matrix-full-desc">Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -1701,8 +1875,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.28</th>
-    <td>Collection of evidence</td>
+    <th scope="row" title="Identify, collect and preserve evidence that may be needed after an incident or for an investigation. (Organisational; Central.)">A.5.28</th>
+    <td class="matrix-name" title="Identify, collect and preserve evidence that may be needed after an incident or for an investigation. (Organisational; Central.)">Collection of evidence</td>
+    <td class="matrix-full-desc">Identify, collect and preserve evidence that may be needed after an incident or for an investigation. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -1711,8 +1886,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.29</th>
-    <td>Information security during disruption</td>
+    <th scope="row" title="Keep information security at an agreed level during disruption, as part of wider continuity arrangements. (Organisational; Central.)">A.5.29</th>
+    <td class="matrix-name" title="Keep information security at an agreed level during disruption, as part of wider continuity arrangements. (Organisational; Central.)">Information security during disruption</td>
+    <td class="matrix-full-desc">Keep information security at an agreed level during disruption, as part of wider continuity arrangements. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -1721,8 +1897,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.30</th>
-    <td>ICT readiness for business continuity</td>
+    <th scope="row" title="Make sure ICT can be recovered to the level the business needs, and test that this readiness works. (Organisational; Central.)">A.5.30</th>
+    <td class="matrix-name" title="Make sure ICT can be recovered to the level the business needs, and test that this readiness works. (Organisational; Central.)">ICT readiness for business continuity</td>
+    <td class="matrix-full-desc">Make sure ICT can be recovered to the level the business needs, and test that this readiness works. (Organisational; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027</td>
@@ -1731,8 +1908,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.31</th>
-    <td>Legal, statutory, regulatory and contractual requirements</td>
+    <th scope="row" title="Identify and meet legal, regulatory and contractual obligations that apply to information security. (Organisational; Local.)">A.5.31</th>
+    <td class="matrix-name" title="Identify and meet legal, regulatory and contractual obligations that apply to information security. (Organisational; Local.)">Legal, statutory, regulatory and contractual requirements</td>
+    <td class="matrix-full-desc">Identify and meet legal, regulatory and contractual obligations that apply to information security. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027</td>
@@ -1741,8 +1919,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.32</th>
-    <td>Intellectual property rights</td>
+    <th scope="row" title="Protect the organisation’s intellectual property and respect the intellectual-property rights of others. (Organisational; Local.)">A.5.32</th>
+    <td class="matrix-name" title="Protect the organisation’s intellectual property and respect the intellectual-property rights of others. (Organisational; Local.)">Intellectual property rights</td>
+    <td class="matrix-full-desc">Protect the organisation’s intellectual property and respect the intellectual-property rights of others. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Jun 2027</td>
@@ -1751,8 +1930,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Jun 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.33</th>
-    <td>Protection of records</td>
+    <th scope="row" title="Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed. (Organisational; Local.)">A.5.33</th>
+    <td class="matrix-name" title="Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed. (Organisational; Local.)">Protection of records</td>
+    <td class="matrix-full-desc">Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027</td>
@@ -1761,8 +1941,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.34</th>
-    <td>Privacy and protection of PII</td>
+    <th scope="row" title="Protect personally identifiable information in line with privacy law and the organisation’s own commitments. (Organisational; Local.)">A.5.34</th>
+    <td class="matrix-name" title="Protect personally identifiable information in line with privacy law and the organisation’s own commitments. (Organisational; Local.)">Privacy and protection of PII</td>
+    <td class="matrix-full-desc">Protect personally identifiable information in line with privacy law and the organisation’s own commitments. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027</td>
@@ -1771,8 +1952,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.5.35</th>
-    <td>Independent review of information security</td>
+    <th scope="row" title="Have information security independently reviewed at planned intervals, or after a significant change. (Organisational; Central.)">A.5.35</th>
+    <td class="matrix-name" title="Have information security independently reviewed at planned intervals, or after a significant change. (Organisational; Central.)">Independent review of information security</td>
+    <td class="matrix-full-desc">Have information security independently reviewed at planned intervals, or after a significant change. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -1781,8 +1963,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.36</th>
-    <td>Compliance with policies, rules and standards for information security</td>
+    <th scope="row" title="Check regularly that information-security policies, rules and standards are being followed in practice. (Organisational; Central.)">A.5.36</th>
+    <td class="matrix-name" title="Check regularly that information-security policies, rules and standards are being followed in practice. (Organisational; Central.)">Compliance with policies, rules and standards for information security</td>
+    <td class="matrix-full-desc">Check regularly that information-security policies, rules and standards are being followed in practice. (Organisational; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027</td>
@@ -1791,8 +1974,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.37</th>
-    <td>Documented operating procedures</td>
+    <th scope="row" title="Document operating procedures for activities that need to be carried out in a consistent, secure way. (Organisational; Central.)">A.5.37</th>
+    <td class="matrix-name" title="Document operating procedures for activities that need to be carried out in a consistent, secure way. (Organisational; Central.)">Documented operating procedures</td>
+    <td class="matrix-full-desc">Document operating procedures for activities that need to be carried out in a consistent, secure way. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Apr 2027</td>
@@ -1801,8 +1985,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.6.1</th>
-    <td>Screening</td>
+    <th scope="row" title="Screen people before they are given access, to a depth that matches the role and the associated risk. (People; Local.)">A.6.1</th>
+    <td class="matrix-name" title="Screen people before they are given access, to a depth that matches the role and the associated risk. (People; Local.)">Screening</td>
+    <td class="matrix-full-desc">Screen people before they are given access, to a depth that matches the role and the associated risk. (People; Local.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Local</td>
     <td></td>
@@ -1811,8 +1996,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.6.2</th>
-    <td>Terms and conditions of employment</td>
+    <th scope="row" title="Include information-security responsibilities in terms and conditions of employment or engagement. (People; Local.)">A.6.2</th>
+    <td class="matrix-name" title="Include information-security responsibilities in terms and conditions of employment or engagement. (People; Local.)">Terms and conditions of employment</td>
+    <td class="matrix-full-desc">Include information-security responsibilities in terms and conditions of employment or engagement. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Feb 2027</td>
@@ -1821,8 +2007,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Feb 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.6.3</th>
-    <td>Information security awareness, education and training</td>
+    <th scope="row" title="Provide awareness, education and training so that people can fulfil their information-security duties. (People; Local.)">A.6.3</th>
+    <td class="matrix-name" title="Provide awareness, education and training so that people can fulfil their information-security duties. (People; Local.)">Information security awareness, education and training</td>
+    <td class="matrix-full-desc">Provide awareness, education and training so that people can fulfil their information-security duties. (People; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2027</td>
@@ -1831,8 +2018,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.6.4</th>
-    <td>Disciplinary process</td>
+    <th scope="row" title="Apply a disciplinary process to information-security breaches, and make people aware that it exists. (People; Local.)">A.6.4</th>
+    <td class="matrix-name" title="Apply a disciplinary process to information-security breaches, and make people aware that it exists. (People; Local.)">Disciplinary process</td>
+    <td class="matrix-full-desc">Apply a disciplinary process to information-security breaches, and make people aware that it exists. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Feb 2027</td>
@@ -1841,8 +2029,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Feb 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.6.5</th>
-    <td>Responsibilities after termination or change of employment</td>
+    <th scope="row" title="When someone leaves or changes role, withdraw access and make any remaining duties clear. (People; Local.)">A.6.5</th>
+    <td class="matrix-name" title="When someone leaves or changes role, withdraw access and make any remaining duties clear. (People; Local.)">Responsibilities after termination or change of employment</td>
+    <td class="matrix-full-desc">When someone leaves or changes role, withdraw access and make any remaining duties clear. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Feb 2027</td>
@@ -1851,8 +2040,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Feb 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.6.6</th>
-    <td>Confidentiality or non-disclosure agreements</td>
+    <th scope="row" title="Use confidentiality or non-disclosure agreements where people have access to sensitive information. (People; Local.)">A.6.6</th>
+    <td class="matrix-name" title="Use confidentiality or non-disclosure agreements where people have access to sensitive information. (People; Local.)">Confidentiality or non-disclosure agreements</td>
+    <td class="matrix-full-desc">Use confidentiality or non-disclosure agreements where people have access to sensitive information. (People; Local.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Local</td>
     <td></td>
@@ -1861,8 +2051,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.6.7</th>
-    <td>Remote working</td>
+    <th scope="row" title="Set and apply security measures for remote working, including the environments people work from. (People; Local.)">A.6.7</th>
+    <td class="matrix-name" title="Set and apply security measures for remote working, including the environments people work from. (People; Local.)">Remote working</td>
+    <td class="matrix-full-desc">Set and apply security measures for remote working, including the environments people work from. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Sep 2027</td>
@@ -1871,8 +2062,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Sep 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.6.8</th>
-    <td>Information security event reporting</td>
+    <th scope="row" title="Provide a way for people to report information-security events, and make sure they know how to use it. (People; Local.)">A.6.8</th>
+    <td class="matrix-name" title="Provide a way for people to report information-security events, and make sure they know how to use it. (People; Local.)">Information security event reporting</td>
+    <td class="matrix-full-desc">Provide a way for people to report information-security events, and make sure they know how to use it. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Sep 2027</td>
@@ -1881,8 +2073,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Sep 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.1</th>
-    <td>Physical security perimeters</td>
+    <th scope="row" title="Use physical perimeters to protect areas that contain information and related assets. (Physical; Physical.)">A.7.1</th>
+    <td class="matrix-name" title="Use physical perimeters to protect areas that contain information and related assets. (Physical; Physical.)">Physical security perimeters</td>
+    <td class="matrix-full-desc">Use physical perimeters to protect areas that contain information and related assets. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027</td>
@@ -1891,8 +2084,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.2</th>
-    <td>Physical entry</td>
+    <th scope="row" title="Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted. (Physical; Physical.)">A.7.2</th>
+    <td class="matrix-name" title="Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted. (Physical; Physical.)">Physical entry</td>
+    <td class="matrix-full-desc">Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2027<br>Sep 2027</td>
@@ -1901,8 +2095,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.3</th>
-    <td>Securing offices, rooms and facilities</td>
+    <th scope="row" title="Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold. (Physical; Physical.)">A.7.3</th>
+    <td class="matrix-name" title="Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold. (Physical; Physical.)">Securing offices, rooms and facilities</td>
+    <td class="matrix-full-desc">Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2027<br>Sep 2027</td>
@@ -1911,8 +2106,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.4</th>
-    <td>Physical security monitoring</td>
+    <th scope="row" title="Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected. (Physical; Physical.)">A.7.4</th>
+    <td class="matrix-name" title="Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected. (Physical; Physical.)">Physical security monitoring</td>
+    <td class="matrix-full-desc">Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2027<br>Sep 2027</td>
@@ -1921,8 +2117,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.5</th>
-    <td>Protecting against physical and environmental threats</td>
+    <th scope="row" title="Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather. (Physical; Physical.)">A.7.5</th>
+    <td class="matrix-name" title="Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather. (Physical; Physical.)">Protecting against physical and environmental threats</td>
+    <td class="matrix-full-desc">Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2027<br>Sep 2027</td>
@@ -1931,8 +2128,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.6</th>
-    <td>Working in secure areas</td>
+    <th scope="row" title="Set rules for working in secure areas so that people and activities there do not put information at risk. (Physical; Physical.)">A.7.6</th>
+    <td class="matrix-name" title="Set rules for working in secure areas so that people and activities there do not put information at risk. (Physical; Physical.)">Working in secure areas</td>
+    <td class="matrix-full-desc">Set rules for working in secure areas so that people and activities there do not put information at risk. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027</td>
@@ -1941,8 +2139,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.7</th>
-    <td>Clear desk and clear screen</td>
+    <th scope="row" title="Require a clear desk and a clear screen so that information is not left visible or unattended. (Physical; Physical.)">A.7.7</th>
+    <td class="matrix-name" title="Require a clear desk and a clear screen so that information is not left visible or unattended. (Physical; Physical.)">Clear desk and clear screen</td>
+    <td class="matrix-full-desc">Require a clear desk and a clear screen so that information is not left visible or unattended. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027</td>
@@ -1951,8 +2150,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.8</th>
-    <td>Equipment siting and protection</td>
+    <th scope="row" title="Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm. (Physical; Physical.)">A.7.8</th>
+    <td class="matrix-name" title="Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm. (Physical; Physical.)">Equipment siting and protection</td>
+    <td class="matrix-full-desc">Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2027<br>Sep 2027</td>
@@ -1961,8 +2161,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.9</th>
-    <td>Security of assets off-premises</td>
+    <th scope="row" title="Protect assets that are used or taken off-site, including during travel and remote work. (Physical; Physical.)">A.7.9</th>
+    <td class="matrix-name" title="Protect assets that are used or taken off-site, including during travel and remote work. (Physical; Physical.)">Security of assets off-premises</td>
+    <td class="matrix-full-desc">Protect assets that are used or taken off-site, including during travel and remote work. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027</td>
@@ -1971,8 +2172,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.10</th>
-    <td>Storage media</td>
+    <th scope="row" title="Manage storage media through its life cycle, including use, transport, reuse and disposal. (Physical; Physical.)">A.7.10</th>
+    <td class="matrix-name" title="Manage storage media through its life cycle, including use, transport, reuse and disposal. (Physical; Physical.)">Storage media</td>
+    <td class="matrix-full-desc">Manage storage media through its life cycle, including use, transport, reuse and disposal. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027</td>
@@ -1981,8 +2183,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.11</th>
-    <td>Supporting utilities</td>
+    <th scope="row" title="Protect supporting utilities such as power, cooling and telecommunications against failure or tampering. (Physical; Physical.)">A.7.11</th>
+    <td class="matrix-name" title="Protect supporting utilities such as power, cooling and telecommunications against failure or tampering. (Physical; Physical.)">Supporting utilities</td>
+    <td class="matrix-full-desc">Protect supporting utilities such as power, cooling and telecommunications against failure or tampering. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027</td>
@@ -1991,8 +2194,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.12</th>
-    <td>Cabling security</td>
+    <th scope="row" title="Protect power and network cabling from interception, interference or damage. (Physical; Physical.)">A.7.12</th>
+    <td class="matrix-name" title="Protect power and network cabling from interception, interference or damage. (Physical; Physical.)">Cabling security</td>
+    <td class="matrix-full-desc">Protect power and network cabling from interception, interference or damage. (Physical; Physical.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Physical</td>
     <td></td>
@@ -2001,8 +2205,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.7.13</th>
-    <td>Equipment maintenance</td>
+    <th scope="row" title="Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements. (Physical; Physical.)">A.7.13</th>
+    <td class="matrix-name" title="Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements. (Physical; Physical.)">Equipment maintenance</td>
+    <td class="matrix-full-desc">Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2027<br>Sep 2027</td>
@@ -2011,8 +2216,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.7.14</th>
-    <td>Secure disposal or re-use of equipment</td>
+    <th scope="row" title="Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered. (Physical; Physical.)">A.7.14</th>
+    <td class="matrix-name" title="Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered. (Physical; Physical.)">Secure disposal or re-use of equipment</td>
+    <td class="matrix-full-desc">Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2027</td>
@@ -2021,8 +2227,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.8.1</th>
-    <td>User endpoint devices</td>
+    <th scope="row" title="Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access. (Technological; Local.)">A.8.1</th>
+    <td class="matrix-name" title="Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access. (Technological; Local.)">User endpoint devices</td>
+    <td class="matrix-full-desc">Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2027</td>
@@ -2031,8 +2238,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.8.2</th>
-    <td>Privileged access rights</td>
+    <th scope="row" title="Restrict and review privileged access rights so that powerful accounts are limited and accountable. (Technological; Central.)">A.8.2</th>
+    <td class="matrix-name" title="Restrict and review privileged access rights so that powerful accounts are limited and accountable. (Technological; Central.)">Privileged access rights</td>
+    <td class="matrix-full-desc">Restrict and review privileged access rights so that powerful accounts are limited and accountable. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027</td>
@@ -2041,8 +2249,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.3</th>
-    <td>Information access restriction</td>
+    <th scope="row" title="Restrict access to information and other assets in line with the organisation’s access policy. (Technological; Central.)">A.8.3</th>
+    <td class="matrix-name" title="Restrict access to information and other assets in line with the organisation’s access policy. (Technological; Central.)">Information access restriction</td>
+    <td class="matrix-full-desc">Restrict access to information and other assets in line with the organisation’s access policy. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -2051,8 +2260,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.4</th>
-    <td>Access to source code</td>
+    <th scope="row" title="Control access to source code and related development tools, and record who has it. (Technological; Central.)">A.8.4</th>
+    <td class="matrix-name" title="Control access to source code and related development tools, and record who has it. (Technological; Central.)">Access to source code</td>
+    <td class="matrix-full-desc">Control access to source code and related development tools, and record who has it. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -2061,8 +2271,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.5</th>
-    <td>Secure authentication</td>
+    <th scope="row" title="Authenticate users and other entities securely, adding further factors where the risk justifies it. (Technological; Central.)">A.8.5</th>
+    <td class="matrix-name" title="Authenticate users and other entities securely, adding further factors where the risk justifies it. (Technological; Central.)">Secure authentication</td>
+    <td class="matrix-full-desc">Authenticate users and other entities securely, adding further factors where the risk justifies it. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -2071,8 +2282,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.6</th>
-    <td>Capacity management</td>
+    <th scope="row" title="Monitor and manage capacity so that shortages do not undermine performance or security. (Technological; Central.)">A.8.6</th>
+    <td class="matrix-name" title="Monitor and manage capacity so that shortages do not undermine performance or security. (Technological; Central.)">Capacity management</td>
+    <td class="matrix-full-desc">Monitor and manage capacity so that shortages do not undermine performance or security. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -2081,8 +2293,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.7</th>
-    <td>Protection against malware</td>
+    <th scope="row" title="Prevent, detect and recover from malware, and keep those measures up to date. (Technological; Central.)">A.8.7</th>
+    <td class="matrix-name" title="Prevent, detect and recover from malware, and keep those measures up to date. (Technological; Central.)">Protection against malware</td>
+    <td class="matrix-full-desc">Prevent, detect and recover from malware, and keep those measures up to date. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -2091,8 +2304,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.8</th>
-    <td>Management of technical vulnerabilities</td>
+    <th scope="row" title="Identify, evaluate and treat technical vulnerabilities in a timely way. (Technological; Central.)">A.8.8</th>
+    <td class="matrix-name" title="Identify, evaluate and treat technical vulnerabilities in a timely way. (Technological; Central.)">Management of technical vulnerabilities</td>
+    <td class="matrix-full-desc">Identify, evaluate and treat technical vulnerabilities in a timely way. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027</td>
@@ -2101,8 +2315,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.9</th>
-    <td>Configuration management</td>
+    <th scope="row" title="Establish, record, apply and monitor security configurations for hardware, software and services. (Technological; Local.)">A.8.9</th>
+    <td class="matrix-name" title="Establish, record, apply and monitor security configurations for hardware, software and services. (Technological; Local.)">Configuration management</td>
+    <td class="matrix-full-desc">Establish, record, apply and monitor security configurations for hardware, software and services. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Apr 2027</td>
@@ -2111,8 +2326,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Apr 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.8.10</th>
-    <td>Information deletion</td>
+    <th scope="row" title="Delete information when it is no longer required, using a method that prevents recovery where needed. (Technological; Local.)">A.8.10</th>
+    <td class="matrix-name" title="Delete information when it is no longer required, using a method that prevents recovery where needed. (Technological; Local.)">Information deletion</td>
+    <td class="matrix-full-desc">Delete information when it is no longer required, using a method that prevents recovery where needed. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2027</td>
@@ -2121,8 +2337,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.8.11</th>
-    <td>Data masking</td>
+    <th scope="row" title="Use masking or similar techniques to limit exposure of sensitive data, especially outside production use. (Technological; Local.)">A.8.11</th>
+    <td class="matrix-name" title="Use masking or similar techniques to limit exposure of sensitive data, especially outside production use. (Technological; Local.)">Data masking</td>
+    <td class="matrix-full-desc">Use masking or similar techniques to limit exposure of sensitive data, especially outside production use. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Apr 2027</td>
@@ -2131,8 +2348,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Apr 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.8.12</th>
-    <td>Data leakage prevention</td>
+    <th scope="row" title="Detect and prevent unauthorised disclosure or extraction of information across systems and channels. (Technological; Local.)">A.8.12</th>
+    <td class="matrix-name" title="Detect and prevent unauthorised disclosure or extraction of information across systems and channels. (Technological; Local.)">Data leakage prevention</td>
+    <td class="matrix-full-desc">Detect and prevent unauthorised disclosure or extraction of information across systems and channels. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Apr 2027</td>
@@ -2141,8 +2359,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Apr 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.8.13</th>
-    <td>Information backup</td>
+    <th scope="row" title="Take backups of information, software and systems, and test that they can be restored. (Technological; Central.)">A.8.13</th>
+    <td class="matrix-name" title="Take backups of information, software and systems, and test that they can be restored. (Technological; Central.)">Information backup</td>
+    <td class="matrix-full-desc">Take backups of information, software and systems, and test that they can be restored. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jun 2027</td>
@@ -2151,8 +2370,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.14</th>
-    <td>Redundancy of information processing facilities</td>
+    <th scope="row" title="Build enough redundancy into processing facilities to meet the organisation’s availability needs. (Technological; Central.)">A.8.14</th>
+    <td class="matrix-name" title="Build enough redundancy into processing facilities to meet the organisation’s availability needs. (Technological; Central.)">Redundancy of information processing facilities</td>
+    <td class="matrix-full-desc">Build enough redundancy into processing facilities to meet the organisation’s availability needs. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -2161,8 +2381,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.15</th>
-    <td>Logging</td>
+    <th scope="row" title="Produce, protect and review logs of activities, exceptions, faults and other relevant events. (Technological; Central.)">A.8.15</th>
+    <td class="matrix-name" title="Produce, protect and review logs of activities, exceptions, faults and other relevant events. (Technological; Central.)">Logging</td>
+    <td class="matrix-full-desc">Produce, protect and review logs of activities, exceptions, faults and other relevant events. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Mar 2027</td>
@@ -2171,8 +2392,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.16</th>
-    <td>Monitoring activities</td>
+    <th scope="row" title="Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found. (Technological; Central.)">A.8.16</th>
+    <td class="matrix-name" title="Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found. (Technological; Central.)">Monitoring activities</td>
+    <td class="matrix-full-desc">Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -2181,8 +2403,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.17</th>
-    <td>Clock synchronisation</td>
+    <th scope="row" title="Keep clocks on relevant systems in sync so that logs and other records can be correlated. (Technological; Central.)">A.8.17</th>
+    <td class="matrix-name" title="Keep clocks on relevant systems in sync so that logs and other records can be correlated. (Technological; Central.)">Clock synchronisation</td>
+    <td class="matrix-full-desc">Keep clocks on relevant systems in sync so that logs and other records can be correlated. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -2191,8 +2414,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.18</th>
-    <td>Use of privileged utility programs</td>
+    <th scope="row" title="Restrict and control utility programs that can override ordinary system or application controls. (Technological; Central.)">A.8.18</th>
+    <td class="matrix-name" title="Restrict and control utility programs that can override ordinary system or application controls. (Technological; Central.)">Use of privileged utility programs</td>
+    <td class="matrix-full-desc">Restrict and control utility programs that can override ordinary system or application controls. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -2201,8 +2425,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.19</th>
-    <td>Installation of software on operational systems</td>
+    <th scope="row" title="Control the installation of software on operational systems, and limit who is allowed to do it. (Technological; Central.)">A.8.19</th>
+    <td class="matrix-name" title="Control the installation of software on operational systems, and limit who is allowed to do it. (Technological; Central.)">Installation of software on operational systems</td>
+    <td class="matrix-full-desc">Control the installation of software on operational systems, and limit who is allowed to do it. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -2211,8 +2436,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.20</th>
-    <td>Networks security</td>
+    <th scope="row" title="Protect networks and network devices, and safeguard information as it travels across them. (Technological; Local.)">A.8.20</th>
+    <td class="matrix-name" title="Protect networks and network devices, and safeguard information as it travels across them. (Technological; Local.)">Networks security</td>
+    <td class="matrix-full-desc">Protect networks and network devices, and safeguard information as it travels across them. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2027</td>
@@ -2221,8 +2447,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2027</td>
     </tr>
     <tr>
-    <th scope="row">A.8.21</th>
-    <td>Security of network services</td>
+    <th scope="row" title="Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier. (Technological; Central.)">A.8.21</th>
+    <td class="matrix-name" title="Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier. (Technological; Central.)">Security of network services</td>
+    <td class="matrix-full-desc">Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -2231,8 +2458,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.22</th>
-    <td>Segregation of networks</td>
+    <th scope="row" title="Segregate groups of services, users and systems on the network where doing so reduces risk. (Technological; Central.)">A.8.22</th>
+    <td class="matrix-name" title="Segregate groups of services, users and systems on the network where doing so reduces risk. (Technological; Central.)">Segregation of networks</td>
+    <td class="matrix-full-desc">Segregate groups of services, users and systems on the network where doing so reduces risk. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2027</td>
@@ -2241,8 +2469,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.23</th>
-    <td>Web filtering</td>
+    <th scope="row" title="Manage access to external websites — for example by filtering — to reduce exposure to harmful content. (Technological; Central.)">A.8.23</th>
+    <td class="matrix-name" title="Manage access to external websites — for example by filtering — to reduce exposure to harmful content. (Technological; Central.)">Web filtering</td>
+    <td class="matrix-full-desc">Manage access to external websites — for example by filtering — to reduce exposure to harmful content. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -2251,8 +2480,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.24</th>
-    <td>Use of cryptography</td>
+    <th scope="row" title="Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys. (Technological; Central.)">A.8.24</th>
+    <td class="matrix-name" title="Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys. (Technological; Central.)">Use of cryptography</td>
+    <td class="matrix-full-desc">Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2027</td>
@@ -2261,8 +2491,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.25</th>
-    <td>Secure development life cycle</td>
+    <th scope="row" title="Apply a secure development life cycle, so security activities are built into each stage of development. (Technological; Central.)">A.8.25</th>
+    <td class="matrix-name" title="Apply a secure development life cycle, so security activities are built into each stage of development. (Technological; Central.)">Secure development life cycle</td>
+    <td class="matrix-full-desc">Apply a secure development life cycle, so security activities are built into each stage of development. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -2271,8 +2502,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.26</th>
-    <td>Application security requirements</td>
+    <th scope="row" title="Specify security requirements when applications are developed or acquired, and check that those requirements are met. (Technological; Central.)">A.8.26</th>
+    <td class="matrix-name" title="Specify security requirements when applications are developed or acquired, and check that those requirements are met. (Technological; Central.)">Application security requirements</td>
+    <td class="matrix-full-desc">Specify security requirements when applications are developed or acquired, and check that those requirements are met. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -2281,8 +2513,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.27</th>
-    <td>Secure system architecture and engineering principles</td>
+    <th scope="row" title="Establish and apply principles for secure architecture and system engineering, and use them in design decisions. (Technological; Central.)">A.8.27</th>
+    <td class="matrix-name" title="Establish and apply principles for secure architecture and system engineering, and use them in design decisions. (Technological; Central.)">Secure system architecture and engineering principles</td>
+    <td class="matrix-full-desc">Establish and apply principles for secure architecture and system engineering, and use them in design decisions. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -2291,8 +2524,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.28</th>
-    <td>Secure coding</td>
+    <th scope="row" title="Apply secure coding practices, and check that they are followed. (Technological; Central.)">A.8.28</th>
+    <td class="matrix-name" title="Apply secure coding practices, and check that they are followed. (Technological; Central.)">Secure coding</td>
+    <td class="matrix-full-desc">Apply secure coding practices, and check that they are followed. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -2301,8 +2535,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.29</th>
-    <td>Security testing in development and acceptance</td>
+    <th scope="row" title="Test security during development and before acceptance, and keep a record of the results. (Technological; Central.)">A.8.29</th>
+    <td class="matrix-name" title="Test security during development and before acceptance, and keep a record of the results. (Technological; Central.)">Security testing in development and acceptance</td>
+    <td class="matrix-full-desc">Test security during development and before acceptance, and keep a record of the results. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -2311,8 +2546,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.30</th>
-    <td>Outsourced development</td>
+    <th scope="row" title="Direct, monitor and review information security when development work is outsourced to a supplier. (Technological; Central.)">A.8.30</th>
+    <td class="matrix-name" title="Direct, monitor and review information security when development work is outsourced to a supplier. (Technological; Central.)">Outsourced development</td>
+    <td class="matrix-full-desc">Direct, monitor and review information security when development work is outsourced to a supplier. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -2321,8 +2557,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.31</th>
-    <td>Separation of development, test and production environments</td>
+    <th scope="row" title="Separate development, test and production environments, and control how changes and data move between them. (Technological; Central.)">A.8.31</th>
+    <td class="matrix-name" title="Separate development, test and production environments, and control how changes and data move between them. (Technological; Central.)">Separation of development, test and production environments</td>
+    <td class="matrix-full-desc">Separate development, test and production environments, and control how changes and data move between them. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -2331,8 +2568,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.32</th>
-    <td>Change management</td>
+    <th scope="row" title="Manage changes to information-processing facilities and systems in a controlled, recorded way. (Technological; Central.)">A.8.32</th>
+    <td class="matrix-name" title="Manage changes to information-processing facilities and systems in a controlled, recorded way. (Technological; Central.)">Change management</td>
+    <td class="matrix-full-desc">Manage changes to information-processing facilities and systems in a controlled, recorded way. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2027</td>
@@ -2341,8 +2579,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.33</th>
-    <td>Test information</td>
+    <th scope="row" title="Select, protect and control test information so that production data is not exposed inappropriately. (Technological; Central.)">A.8.33</th>
+    <td class="matrix-name" title="Select, protect and control test information so that production data is not exposed inappropriately. (Technological; Central.)">Test information</td>
+    <td class="matrix-full-desc">Select, protect and control test information so that production data is not exposed inappropriately. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -2351,8 +2590,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.34</th>
-    <td>Protection of information systems during audit testing</td>
+    <th scope="row" title="Plan and protect audit testing so that operational systems and the evidence gathered are not compromised. (Technological; Central.)">A.8.34</th>
+    <td class="matrix-name" title="Plan and protect audit testing so that operational systems and the evidence gathered are not compromised. (Technological; Central.)">Protection of information systems during audit testing</td>
+    <td class="matrix-full-desc">Plan and protect audit testing so that operational systems and the evidence gathered are not compromised. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -2372,6 +2612,7 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <tr>
     <th>Control</th>
     <th>Name</th>
+    <th class="matrix-full-desc">Summary</th>
     <th>Priority</th>
     <th>Operation</th>
     <th>HQ (UK)</th>
@@ -2382,8 +2623,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     </thead>
     <tbody>
     <tr>
-    <th scope="row">4.1</th>
-    <td>Understanding the organisation and its context</td>
+    <th scope="row" title="Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims. (Clause; Central.)">4.1</th>
+    <td class="matrix-name" title="Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims. (Clause; Central.)">Understanding the organisation and its context</td>
+    <td class="matrix-full-desc">Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2392,8 +2634,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">4.2</th>
-    <td>Understanding the needs and expectations of interested parties</td>
+    <th scope="row" title="Identify interested parties and the information-security needs or expectations they place on the organisation. (Clause; Central.)">4.2</th>
+    <td class="matrix-name" title="Identify interested parties and the information-security needs or expectations they place on the organisation. (Clause; Central.)">Understanding the needs and expectations of interested parties</td>
+    <td class="matrix-full-desc">Identify interested parties and the information-security needs or expectations they place on the organisation. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2402,8 +2645,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">4.3</th>
-    <td>Determining the scope of the ISMS</td>
+    <th scope="row" title="Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not. (Clause; Central.)">4.3</th>
+    <td class="matrix-name" title="Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not. (Clause; Central.)">Determining the scope of the ISMS</td>
+    <td class="matrix-full-desc">Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2412,8 +2656,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">4.4</th>
-    <td>Information security management system</td>
+    <th scope="row" title="Establish, run, maintain and improve an information security management system, including the processes it needs. (Clause; Central.)">4.4</th>
+    <td class="matrix-name" title="Establish, run, maintain and improve an information security management system, including the processes it needs. (Clause; Central.)">Information security management system</td>
+    <td class="matrix-full-desc">Establish, run, maintain and improve an information security management system, including the processes it needs. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2422,8 +2667,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">5.1</th>
-    <td>Leadership and commitment</td>
+    <th scope="row" title="Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place. (Clause; Central.)">5.1</th>
+    <td class="matrix-name" title="Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place. (Clause; Central.)">Leadership and commitment</td>
+    <td class="matrix-full-desc">Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2432,8 +2678,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">5.2</th>
-    <td>Policy</td>
+    <th scope="row" title="Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives. (Clause; Central.)">5.2</th>
+    <td class="matrix-name" title="Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives. (Clause; Central.)">Policy</td>
+    <td class="matrix-full-desc">Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2442,8 +2689,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">5.3</th>
-    <td>Organisational roles, responsibilities and authorities</td>
+    <th scope="row" title="Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing. (Clause; Central.)">5.3</th>
+    <td class="matrix-name" title="Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing. (Clause; Central.)">Organisational roles, responsibilities and authorities</td>
+    <td class="matrix-full-desc">Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2028</td>
@@ -2452,8 +2700,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">6.1</th>
-    <td>Actions to address risks and opportunities</td>
+    <th scope="row" title="Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them. (Clause; Central.)">6.1</th>
+    <td class="matrix-name" title="Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them. (Clause; Central.)">Actions to address risks and opportunities</td>
+    <td class="matrix-full-desc">Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2028</td>
@@ -2462,8 +2711,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">6.2</th>
-    <td>Information security objectives and planning to achieve them</td>
+    <th scope="row" title="Set measurable information-security objectives and plan how they will be delivered, measured and resourced. (Clause; Central.)">6.2</th>
+    <td class="matrix-name" title="Set measurable information-security objectives and plan how they will be delivered, measured and resourced. (Clause; Central.)">Information security objectives and planning to achieve them</td>
+    <td class="matrix-full-desc">Set measurable information-security objectives and plan how they will be delivered, measured and resourced. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2028</td>
@@ -2472,8 +2722,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">6.3</th>
-    <td>Planning of changes</td>
+    <th scope="row" title="Plan changes to the ISMS so that they are introduced in a controlled way. (Clause; Central.)">6.3</th>
+    <td class="matrix-name" title="Plan changes to the ISMS so that they are introduced in a controlled way. (Clause; Central.)">Planning of changes</td>
+    <td class="matrix-full-desc">Plan changes to the ISMS so that they are introduced in a controlled way. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2028</td>
@@ -2482,8 +2733,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.1</th>
-    <td>Resources</td>
+    <th scope="row" title="Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS. (Clause; Central.)">7.1</th>
+    <td class="matrix-name" title="Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS. (Clause; Central.)">Resources</td>
+    <td class="matrix-full-desc">Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2492,8 +2744,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.2</th>
-    <td>Competence</td>
+    <th scope="row" title="Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence. (Clause; Central.)">7.2</th>
+    <td class="matrix-name" title="Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence. (Clause; Central.)">Competence</td>
+    <td class="matrix-full-desc">Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2502,8 +2755,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.3</th>
-    <td>Awareness</td>
+    <th scope="row" title="Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met. (Clause; Central.)">7.3</th>
+    <td class="matrix-name" title="Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met. (Clause; Central.)">Awareness</td>
+    <td class="matrix-full-desc">Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2028</td>
@@ -2512,8 +2766,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.4</th>
-    <td>Communication</td>
+    <th scope="row" title="Decide what will be communicated about the ISMS, to whom, when and how, and carry that out. (Clause; Central.)">7.4</th>
+    <td class="matrix-name" title="Decide what will be communicated about the ISMS, to whom, when and how, and carry that out. (Clause; Central.)">Communication</td>
+    <td class="matrix-full-desc">Decide what will be communicated about the ISMS, to whom, when and how, and carry that out. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2522,8 +2777,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.5</th>
-    <td>Documented information</td>
+    <th scope="row" title="Control the documented information the ISMS requires, including how it is created, updated, stored and protected. (Clause; Central.)">7.5</th>
+    <td class="matrix-name" title="Control the documented information the ISMS requires, including how it is created, updated, stored and protected. (Clause; Central.)">Documented information</td>
+    <td class="matrix-full-desc">Control the documented information the ISMS requires, including how it is created, updated, stored and protected. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2532,8 +2788,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">8.1</th>
-    <td>Operational planning and control</td>
+    <th scope="row" title="Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned. (Clause; Central.)">8.1</th>
+    <td class="matrix-name" title="Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned. (Clause; Central.)">Operational planning and control</td>
+    <td class="matrix-full-desc">Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2542,8 +2799,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">8.2</th>
-    <td>Information security risk assessment</td>
+    <th scope="row" title="Re-run information-security risk assessments at planned intervals and whenever significant change occurs. (Clause; Central.)">8.2</th>
+    <td class="matrix-name" title="Re-run information-security risk assessments at planned intervals and whenever significant change occurs. (Clause; Central.)">Information security risk assessment</td>
+    <td class="matrix-full-desc">Re-run information-security risk assessments at planned intervals and whenever significant change occurs. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2028</td>
@@ -2552,8 +2810,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">8.3</th>
-    <td>Information security risk treatment</td>
+    <th scope="row" title="Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply. (Clause; Central.)">8.3</th>
+    <td class="matrix-name" title="Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply. (Clause; Central.)">Information security risk treatment</td>
+    <td class="matrix-full-desc">Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2028</td>
@@ -2562,8 +2821,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">9.1</th>
-    <td>Monitoring, measurement, analysis and evaluation</td>
+    <th scope="row" title="Monitor, measure, analyse and evaluate how the ISMS and its controls are performing. (Clause; Central.)">9.1</th>
+    <td class="matrix-name" title="Monitor, measure, analyse and evaluate how the ISMS and its controls are performing. (Clause; Central.)">Monitoring, measurement, analysis and evaluation</td>
+    <td class="matrix-full-desc">Monitor, measure, analyse and evaluate how the ISMS and its controls are performing. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2028</td>
@@ -2572,8 +2832,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">9.2</th>
-    <td>Internal audit</td>
+    <th scope="row" title="Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice. (Clause; Central.)">9.2</th>
+    <td class="matrix-name" title="Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice. (Clause; Central.)">Internal audit</td>
+    <td class="matrix-full-desc">Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2028</td>
@@ -2582,8 +2843,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">9.3</th>
-    <td>Management review</td>
+    <th scope="row" title="Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended. (Clause; Central.)">9.3</th>
+    <td class="matrix-name" title="Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended. (Clause; Central.)">Management review</td>
+    <td class="matrix-full-desc">Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2028</td>
@@ -2592,8 +2854,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">10.1</th>
-    <td>Continual improvement</td>
+    <th scope="row" title="Use performance results, audits and reviews to keep improving the ISMS. (Clause; Central.)">10.1</th>
+    <td class="matrix-name" title="Use performance results, audits and reviews to keep improving the ISMS. (Clause; Central.)">Continual improvement</td>
+    <td class="matrix-full-desc">Use performance results, audits and reviews to keep improving the ISMS. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Mar 2028</td>
@@ -2602,8 +2865,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">10.2</th>
-    <td>Nonconformity and corrective action</td>
+    <th scope="row" title="When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again. (Clause; Central.)">10.2</th>
+    <td class="matrix-name" title="When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again. (Clause; Central.)">Nonconformity and corrective action</td>
+    <td class="matrix-full-desc">When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Mar 2028</td>
@@ -2612,8 +2876,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.1</th>
-    <td>Policies for information security</td>
+    <th scope="row" title="Write, approve and circulate information-security policies, and review them when the organisation or its risks change. (Organisational; Central.)">A.5.1</th>
+    <td class="matrix-name" title="Write, approve and circulate information-security policies, and review them when the organisation or its risks change. (Organisational; Central.)">Policies for information security</td>
+    <td class="matrix-full-desc">Write, approve and circulate information-security policies, and review them when the organisation or its risks change. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -2622,8 +2887,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.2</th>
-    <td>Information security roles and responsibilities</td>
+    <th scope="row" title="Define and allocate information-security roles and responsibilities, and keep that allocation current and understood. (Organisational; Central.)">A.5.2</th>
+    <td class="matrix-name" title="Define and allocate information-security roles and responsibilities, and keep that allocation current and understood. (Organisational; Central.)">Information security roles and responsibilities</td>
+    <td class="matrix-full-desc">Define and allocate information-security roles and responsibilities, and keep that allocation current and understood. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2632,8 +2898,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.3</th>
-    <td>Segregation of duties</td>
+    <th scope="row" title="Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal. (Organisational; Central.)">A.5.3</th>
+    <td class="matrix-name" title="Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal. (Organisational; Central.)">Segregation of duties</td>
+    <td class="matrix-full-desc">Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -2642,8 +2909,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.4</th>
-    <td>Management responsibilities</td>
+    <th scope="row" title="Require managers to hold their teams to the organisation’s information-security policies and procedures. (Organisational; Central.)">A.5.4</th>
+    <td class="matrix-name" title="Require managers to hold their teams to the organisation’s information-security policies and procedures. (Organisational; Central.)">Management responsibilities</td>
+    <td class="matrix-full-desc">Require managers to hold their teams to the organisation’s information-security policies and procedures. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2652,8 +2920,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.5</th>
-    <td>Contact with authorities</td>
+    <th scope="row" title="Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies. (Organisational; Central.)">A.5.5</th>
+    <td class="matrix-name" title="Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies. (Organisational; Central.)">Contact with authorities</td>
+    <td class="matrix-full-desc">Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -2662,8 +2931,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.6</th>
-    <td>Contact with special interest groups</td>
+    <th scope="row" title="Maintain contacts with specialist security groups or professional forums that can offer advice and early warning. (Organisational; Central.)">A.5.6</th>
+    <td class="matrix-name" title="Maintain contacts with specialist security groups or professional forums that can offer advice and early warning. (Organisational; Central.)">Contact with special interest groups</td>
+    <td class="matrix-full-desc">Maintain contacts with specialist security groups or professional forums that can offer advice and early warning. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Jul 2028</td>
@@ -2672,8 +2942,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.7</th>
-    <td>Threat intelligence</td>
+    <th scope="row" title="Collect and analyse information about threats, and use it to guide defences and risk decisions. (Organisational; Central.)">A.5.7</th>
+    <td class="matrix-name" title="Collect and analyse information about threats, and use it to guide defences and risk decisions. (Organisational; Central.)">Threat intelligence</td>
+    <td class="matrix-full-desc">Collect and analyse information about threats, and use it to guide defences and risk decisions. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2682,8 +2953,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.8</th>
-    <td>Information security in project management</td>
+    <th scope="row" title="Build information-security requirements into projects from the outset, and keep them in view through delivery. (Organisational; Central.)">A.5.8</th>
+    <td class="matrix-name" title="Build information-security requirements into projects from the outset, and keep them in view through delivery. (Organisational; Central.)">Information security in project management</td>
+    <td class="matrix-full-desc">Build information-security requirements into projects from the outset, and keep them in view through delivery. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2692,8 +2964,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.9</th>
-    <td>Inventory of information and other associated assets</td>
+    <th scope="row" title="Keep an inventory of information and related assets, and assign an owner to each. (Organisational; Local.)">A.5.9</th>
+    <td class="matrix-name" title="Keep an inventory of information and related assets, and assign an owner to each. (Organisational; Local.)">Inventory of information and other associated assets</td>
+    <td class="matrix-full-desc">Keep an inventory of information and related assets, and assign an owner to each. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2028</td>
@@ -2702,8 +2975,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.5.10</th>
-    <td>Acceptable use of information and other associated assets</td>
+    <th scope="row" title="Set and communicate acceptable-use rules for information and the assets used to process it. (Organisational; Local.)">A.5.10</th>
+    <td class="matrix-name" title="Set and communicate acceptable-use rules for information and the assets used to process it. (Organisational; Local.)">Acceptable use of information and other associated assets</td>
+    <td class="matrix-full-desc">Set and communicate acceptable-use rules for information and the assets used to process it. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2028</td>
@@ -2712,8 +2986,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.5.11</th>
-    <td>Return of assets</td>
+    <th scope="row" title="Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends. (Organisational; Local.)">A.5.11</th>
+    <td class="matrix-name" title="Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends. (Organisational; Local.)">Return of assets</td>
+    <td class="matrix-full-desc">Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2028</td>
@@ -2722,8 +2997,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.5.12</th>
-    <td>Classification of information</td>
+    <th scope="row" title="Classify information according to its sensitivity and value, using the organisation’s classification scheme. (Organisational; Local.)">A.5.12</th>
+    <td class="matrix-name" title="Classify information according to its sensitivity and value, using the organisation’s classification scheme. (Organisational; Local.)">Classification of information</td>
+    <td class="matrix-full-desc">Classify information according to its sensitivity and value, using the organisation’s classification scheme. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Jan 2028</td>
@@ -2732,8 +3008,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Jan 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.5.13</th>
-    <td>Labelling of information</td>
+    <th scope="row" title="Label information so that anyone handling it can see how it has been classified. (Organisational; Local.)">A.5.13</th>
+    <td class="matrix-name" title="Label information so that anyone handling it can see how it has been classified. (Organisational; Local.)">Labelling of information</td>
+    <td class="matrix-full-desc">Label information so that anyone handling it can see how it has been classified. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Jan 2028</td>
@@ -2742,8 +3019,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Jan 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.5.14</th>
-    <td>Information transfer</td>
+    <th scope="row" title="Protect information when it is transferred inside the organisation or to an outside party. (Organisational; Central.)">A.5.14</th>
+    <td class="matrix-name" title="Protect information when it is transferred inside the organisation or to an outside party. (Organisational; Central.)">Information transfer</td>
+    <td class="matrix-full-desc">Protect information when it is transferred inside the organisation or to an outside party. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2752,8 +3030,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.15</th>
-    <td>Access control</td>
+    <th scope="row" title="Set and apply rules for who may access information and other assets, covering logical and physical access. (Organisational; Local.)">A.5.15</th>
+    <td class="matrix-name" title="Set and apply rules for who may access information and other assets, covering logical and physical access. (Organisational; Local.)">Access control</td>
+    <td class="matrix-full-desc">Set and apply rules for who may access information and other assets, covering logical and physical access. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2028</td>
@@ -2762,8 +3041,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.5.16</th>
-    <td>Identity management</td>
+    <th scope="row" title="Manage identities through their life cycle, including when they are created, changed and removed. (Organisational; Local.)">A.5.16</th>
+    <td class="matrix-name" title="Manage identities through their life cycle, including when they are created, changed and removed. (Organisational; Local.)">Identity management</td>
+    <td class="matrix-full-desc">Manage identities through their life cycle, including when they are created, changed and removed. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2028</td>
@@ -2772,8 +3052,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.5.17</th>
-    <td>Authentication information</td>
+    <th scope="row" title="Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed. (Organisational; Local.)">A.5.17</th>
+    <td class="matrix-name" title="Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed. (Organisational; Local.)">Authentication information</td>
+    <td class="matrix-full-desc">Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td></td>
@@ -2782,8 +3063,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.5.18</th>
-    <td>Access rights</td>
+    <th scope="row" title="Provision, review, adjust and remove access rights so they stay aligned with people’s current roles. (Organisational; Local.)">A.5.18</th>
+    <td class="matrix-name" title="Provision, review, adjust and remove access rights so they stay aligned with people’s current roles. (Organisational; Local.)">Access rights</td>
+    <td class="matrix-full-desc">Provision, review, adjust and remove access rights so they stay aligned with people’s current roles. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2028</td>
@@ -2792,8 +3074,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.5.19</th>
-    <td>Information security in supplier relationships</td>
+    <th scope="row" title="Identify and manage information-security risks that arise from relationships with suppliers. (Organisational; Local.)">A.5.19</th>
+    <td class="matrix-name" title="Identify and manage information-security risks that arise from relationships with suppliers. (Organisational; Local.)">Information security in supplier relationships</td>
+    <td class="matrix-full-desc">Identify and manage information-security risks that arise from relationships with suppliers. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">May 2028</td>
@@ -2802,8 +3085,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.5.20</th>
-    <td>Addressing information security within supplier agreements</td>
+    <th scope="row" title="Include the relevant information-security requirements in agreements with suppliers. (Organisational; Local.)">A.5.20</th>
+    <td class="matrix-name" title="Include the relevant information-security requirements in agreements with suppliers. (Organisational; Local.)">Addressing information security within supplier agreements</td>
+    <td class="matrix-full-desc">Include the relevant information-security requirements in agreements with suppliers. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">May 2028</td>
@@ -2812,8 +3096,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.5.21</th>
-    <td>Managing information security in the ICT supply chain</td>
+    <th scope="row" title="Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters. (Organisational; Local.)">A.5.21</th>
+    <td class="matrix-name" title="Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters. (Organisational; Local.)">Managing information security in the ICT supply chain</td>
+    <td class="matrix-full-desc">Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td></td>
@@ -2822,8 +3107,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.5.22</th>
-    <td>Monitoring, review and change management of supplier services</td>
+    <th scope="row" title="Monitor, review and manage changes to supplier services so that agreed security levels are maintained. (Organisational; Local.)">A.5.22</th>
+    <td class="matrix-name" title="Monitor, review and manage changes to supplier services so that agreed security levels are maintained. (Organisational; Local.)">Monitoring, review and change management of supplier services</td>
+    <td class="matrix-full-desc">Monitor, review and manage changes to supplier services so that agreed security levels are maintained. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td></td>
@@ -2832,8 +3118,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.5.23</th>
-    <td>Information security for use of cloud services</td>
+    <th scope="row" title="Set security requirements for the use of cloud services, and manage those services throughout the relationship. (Organisational; Central.)">A.5.23</th>
+    <td class="matrix-name" title="Set security requirements for the use of cloud services, and manage those services throughout the relationship. (Organisational; Central.)">Information security for use of cloud services</td>
+    <td class="matrix-full-desc">Set security requirements for the use of cloud services, and manage those services throughout the relationship. (Organisational; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2028</td>
@@ -2842,8 +3129,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.24</th>
-    <td>Information security incident management planning and preparation</td>
+    <th scope="row" title="Plan and prepare for information-security incidents, including roles, processes and communications. (Organisational; Local.)">A.5.24</th>
+    <td class="matrix-name" title="Plan and prepare for information-security incidents, including roles, processes and communications. (Organisational; Local.)">Information security incident management planning and preparation</td>
+    <td class="matrix-full-desc">Plan and prepare for information-security incidents, including roles, processes and communications. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td></td>
@@ -2852,8 +3140,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.5.25</th>
-    <td>Assessment and decision on information security events</td>
+    <th scope="row" title="Assess security-relevant events and decide which of them should be treated as incidents. (Organisational; Central.)">A.5.25</th>
+    <td class="matrix-name" title="Assess security-relevant events and decide which of them should be treated as incidents. (Organisational; Central.)">Assessment and decision on information security events</td>
+    <td class="matrix-full-desc">Assess security-relevant events and decide which of them should be treated as incidents. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2862,8 +3151,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.26</th>
-    <td>Response to information security incidents</td>
+    <th scope="row" title="Respond to confirmed information-security incidents according to documented procedures. (Organisational; Local.)">A.5.26</th>
+    <td class="matrix-name" title="Respond to confirmed information-security incidents according to documented procedures. (Organisational; Local.)">Response to information security incidents</td>
+    <td class="matrix-full-desc">Respond to confirmed information-security incidents according to documented procedures. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td></td>
@@ -2872,8 +3162,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.5.27</th>
-    <td>Learning from information security incidents</td>
+    <th scope="row" title="Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat. (Organisational; Central.)">A.5.27</th>
+    <td class="matrix-name" title="Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat. (Organisational; Central.)">Learning from information security incidents</td>
+    <td class="matrix-full-desc">Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2882,8 +3173,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.28</th>
-    <td>Collection of evidence</td>
+    <th scope="row" title="Identify, collect and preserve evidence that may be needed after an incident or for an investigation. (Organisational; Central.)">A.5.28</th>
+    <td class="matrix-name" title="Identify, collect and preserve evidence that may be needed after an incident or for an investigation. (Organisational; Central.)">Collection of evidence</td>
+    <td class="matrix-full-desc">Identify, collect and preserve evidence that may be needed after an incident or for an investigation. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2028</td>
@@ -2892,8 +3184,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.29</th>
-    <td>Information security during disruption</td>
+    <th scope="row" title="Keep information security at an agreed level during disruption, as part of wider continuity arrangements. (Organisational; Central.)">A.5.29</th>
+    <td class="matrix-name" title="Keep information security at an agreed level during disruption, as part of wider continuity arrangements. (Organisational; Central.)">Information security during disruption</td>
+    <td class="matrix-full-desc">Keep information security at an agreed level during disruption, as part of wider continuity arrangements. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2902,68 +3195,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.30</th>
-    <td>ICT readiness for business continuity</td>
-    <td class="matrix-high">1 - High</td>
-    <td>Central</td>
-    <td class="matrix-high">Jan 2028</td>
-    <td class="matrix-na">N/A – central (HQ)</td>
-    <td class="matrix-na">N/A – central (HQ)</td>
-    <td class="matrix-na">N/A – central (HQ)</td>
-    </tr>
-    <tr>
-    <th scope="row">A.5.31</th>
-    <td>Legal, statutory, regulatory and contractual requirements</td>
-    <td class="matrix-high">1 - High</td>
-    <td>Local</td>
-    <td class="matrix-high">Mar 2028</td>
-    <td class="matrix-high">Mar 2028</td>
-    <td class="matrix-high">Mar 2028</td>
-    <td class="matrix-high">Mar 2028</td>
-    </tr>
-    <tr>
-    <th scope="row">A.5.32</th>
-    <td>Intellectual property rights</td>
-    <td class="matrix-medium">2 - Medium</td>
-    <td>Local</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    </tr>
-    <tr>
-    <th scope="row">A.5.33</th>
-    <td>Protection of records</td>
-    <td class="matrix-high">1 - High</td>
-    <td>Local</td>
-    <td class="matrix-high">Mar 2028</td>
-    <td class="matrix-high">Mar 2028</td>
-    <td class="matrix-high">Mar 2028</td>
-    <td class="matrix-high">Mar 2028</td>
-    </tr>
-    <tr>
-    <th scope="row">A.5.34</th>
-    <td>Privacy and protection of PII</td>
-    <td class="matrix-high">1 - High</td>
-    <td>Local</td>
-    <td class="matrix-high">Mar 2028</td>
-    <td class="matrix-high">Mar 2028</td>
-    <td class="matrix-high">Mar 2028</td>
-    <td class="matrix-high">Mar 2028</td>
-    </tr>
-    <tr>
-    <th scope="row">A.5.35</th>
-    <td>Independent review of information security</td>
-    <td class="matrix-medium">2 - Medium</td>
-    <td>Central</td>
-    <td></td>
-    <td class="matrix-na">N/A – central (HQ)</td>
-    <td class="matrix-na">N/A – central (HQ)</td>
-    <td class="matrix-na">N/A – central (HQ)</td>
-    </tr>
-    <tr>
-    <th scope="row">A.5.36</th>
-    <td>Compliance with policies, rules and standards for information security</td>
+    <th scope="row" title="Make sure ICT can be recovered to the level the business needs, and test that this readiness works. (Organisational; Central.)">A.5.30</th>
+    <td class="matrix-name" title="Make sure ICT can be recovered to the level the business needs, and test that this readiness works. (Organisational; Central.)">ICT readiness for business continuity</td>
+    <td class="matrix-full-desc">Make sure ICT can be recovered to the level the business needs, and test that this readiness works. (Organisational; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2028</td>
@@ -2972,8 +3206,53 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.37</th>
-    <td>Documented operating procedures</td>
+    <th scope="row" title="Identify and meet legal, regulatory and contractual obligations that apply to information security. (Organisational; Local.)">A.5.31</th>
+    <td class="matrix-name" title="Identify and meet legal, regulatory and contractual obligations that apply to information security. (Organisational; Local.)">Legal, statutory, regulatory and contractual requirements</td>
+    <td class="matrix-full-desc">Identify and meet legal, regulatory and contractual obligations that apply to information security. (Organisational; Local.)</td>
+    <td class="matrix-high">1 - High</td>
+    <td>Local</td>
+    <td class="matrix-high">Mar 2028</td>
+    <td class="matrix-high">Mar 2028</td>
+    <td class="matrix-high">Mar 2028</td>
+    <td class="matrix-high">Mar 2028</td>
+    </tr>
+    <tr>
+    <th scope="row" title="Protect the organisation’s intellectual property and respect the intellectual-property rights of others. (Organisational; Local.)">A.5.32</th>
+    <td class="matrix-name" title="Protect the organisation’s intellectual property and respect the intellectual-property rights of others. (Organisational; Local.)">Intellectual property rights</td>
+    <td class="matrix-full-desc">Protect the organisation’s intellectual property and respect the intellectual-property rights of others. (Organisational; Local.)</td>
+    <td class="matrix-medium">2 - Medium</td>
+    <td>Local</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    </tr>
+    <tr>
+    <th scope="row" title="Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed. (Organisational; Local.)">A.5.33</th>
+    <td class="matrix-name" title="Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed. (Organisational; Local.)">Protection of records</td>
+    <td class="matrix-full-desc">Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed. (Organisational; Local.)</td>
+    <td class="matrix-high">1 - High</td>
+    <td>Local</td>
+    <td class="matrix-high">Mar 2028</td>
+    <td class="matrix-high">Mar 2028</td>
+    <td class="matrix-high">Mar 2028</td>
+    <td class="matrix-high">Mar 2028</td>
+    </tr>
+    <tr>
+    <th scope="row" title="Protect personally identifiable information in line with privacy law and the organisation’s own commitments. (Organisational; Local.)">A.5.34</th>
+    <td class="matrix-name" title="Protect personally identifiable information in line with privacy law and the organisation’s own commitments. (Organisational; Local.)">Privacy and protection of PII</td>
+    <td class="matrix-full-desc">Protect personally identifiable information in line with privacy law and the organisation’s own commitments. (Organisational; Local.)</td>
+    <td class="matrix-high">1 - High</td>
+    <td>Local</td>
+    <td class="matrix-high">Mar 2028</td>
+    <td class="matrix-high">Mar 2028</td>
+    <td class="matrix-high">Mar 2028</td>
+    <td class="matrix-high">Mar 2028</td>
+    </tr>
+    <tr>
+    <th scope="row" title="Have information security independently reviewed at planned intervals, or after a significant change. (Organisational; Central.)">A.5.35</th>
+    <td class="matrix-name" title="Have information security independently reviewed at planned intervals, or after a significant change. (Organisational; Central.)">Independent review of information security</td>
+    <td class="matrix-full-desc">Have information security independently reviewed at planned intervals, or after a significant change. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -2982,8 +3261,31 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.6.1</th>
-    <td>Screening</td>
+    <th scope="row" title="Check regularly that information-security policies, rules and standards are being followed in practice. (Organisational; Central.)">A.5.36</th>
+    <td class="matrix-name" title="Check regularly that information-security policies, rules and standards are being followed in practice. (Organisational; Central.)">Compliance with policies, rules and standards for information security</td>
+    <td class="matrix-full-desc">Check regularly that information-security policies, rules and standards are being followed in practice. (Organisational; Central.)</td>
+    <td class="matrix-high">1 - High</td>
+    <td>Central</td>
+    <td class="matrix-high">Jan 2028</td>
+    <td class="matrix-na">N/A – central (HQ)</td>
+    <td class="matrix-na">N/A – central (HQ)</td>
+    <td class="matrix-na">N/A – central (HQ)</td>
+    </tr>
+    <tr>
+    <th scope="row" title="Document operating procedures for activities that need to be carried out in a consistent, secure way. (Organisational; Central.)">A.5.37</th>
+    <td class="matrix-name" title="Document operating procedures for activities that need to be carried out in a consistent, secure way. (Organisational; Central.)">Documented operating procedures</td>
+    <td class="matrix-full-desc">Document operating procedures for activities that need to be carried out in a consistent, secure way. (Organisational; Central.)</td>
+    <td class="matrix-medium">2 - Medium</td>
+    <td>Central</td>
+    <td></td>
+    <td class="matrix-na">N/A – central (HQ)</td>
+    <td class="matrix-na">N/A – central (HQ)</td>
+    <td class="matrix-na">N/A – central (HQ)</td>
+    </tr>
+    <tr>
+    <th scope="row" title="Screen people before they are given access, to a depth that matches the role and the associated risk. (People; Local.)">A.6.1</th>
+    <td class="matrix-name" title="Screen people before they are given access, to a depth that matches the role and the associated risk. (People; Local.)">Screening</td>
+    <td class="matrix-full-desc">Screen people before they are given access, to a depth that matches the role and the associated risk. (People; Local.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Local</td>
     <td></td>
@@ -2992,8 +3294,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.6.2</th>
-    <td>Terms and conditions of employment</td>
+    <th scope="row" title="Include information-security responsibilities in terms and conditions of employment or engagement. (People; Local.)">A.6.2</th>
+    <td class="matrix-name" title="Include information-security responsibilities in terms and conditions of employment or engagement. (People; Local.)">Terms and conditions of employment</td>
+    <td class="matrix-full-desc">Include information-security responsibilities in terms and conditions of employment or engagement. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Feb 2028</td>
@@ -3002,8 +3305,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Feb 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.6.3</th>
-    <td>Information security awareness, education and training</td>
+    <th scope="row" title="Provide awareness, education and training so that people can fulfil their information-security duties. (People; Local.)">A.6.3</th>
+    <td class="matrix-name" title="Provide awareness, education and training so that people can fulfil their information-security duties. (People; Local.)">Information security awareness, education and training</td>
+    <td class="matrix-full-desc">Provide awareness, education and training so that people can fulfil their information-security duties. (People; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2028</td>
@@ -3012,8 +3316,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.6.4</th>
-    <td>Disciplinary process</td>
+    <th scope="row" title="Apply a disciplinary process to information-security breaches, and make people aware that it exists. (People; Local.)">A.6.4</th>
+    <td class="matrix-name" title="Apply a disciplinary process to information-security breaches, and make people aware that it exists. (People; Local.)">Disciplinary process</td>
+    <td class="matrix-full-desc">Apply a disciplinary process to information-security breaches, and make people aware that it exists. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Feb 2028</td>
@@ -3022,8 +3327,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Feb 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.6.5</th>
-    <td>Responsibilities after termination or change of employment</td>
+    <th scope="row" title="When someone leaves or changes role, withdraw access and make any remaining duties clear. (People; Local.)">A.6.5</th>
+    <td class="matrix-name" title="When someone leaves or changes role, withdraw access and make any remaining duties clear. (People; Local.)">Responsibilities after termination or change of employment</td>
+    <td class="matrix-full-desc">When someone leaves or changes role, withdraw access and make any remaining duties clear. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Feb 2028</td>
@@ -3032,8 +3338,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Feb 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.6.6</th>
-    <td>Confidentiality or non-disclosure agreements</td>
+    <th scope="row" title="Use confidentiality or non-disclosure agreements where people have access to sensitive information. (People; Local.)">A.6.6</th>
+    <td class="matrix-name" title="Use confidentiality or non-disclosure agreements where people have access to sensitive information. (People; Local.)">Confidentiality or non-disclosure agreements</td>
+    <td class="matrix-full-desc">Use confidentiality or non-disclosure agreements where people have access to sensitive information. (People; Local.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Local</td>
     <td class="matrix-standard">Sep 2028</td>
@@ -3042,8 +3349,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-standard">Sep 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.6.7</th>
-    <td>Remote working</td>
+    <th scope="row" title="Set and apply security measures for remote working, including the environments people work from. (People; Local.)">A.6.7</th>
+    <td class="matrix-name" title="Set and apply security measures for remote working, including the environments people work from. (People; Local.)">Remote working</td>
+    <td class="matrix-full-desc">Set and apply security measures for remote working, including the environments people work from. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Sep 2028</td>
@@ -3052,8 +3360,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Sep 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.6.8</th>
-    <td>Information security event reporting</td>
+    <th scope="row" title="Provide a way for people to report information-security events, and make sure they know how to use it. (People; Local.)">A.6.8</th>
+    <td class="matrix-name" title="Provide a way for people to report information-security events, and make sure they know how to use it. (People; Local.)">Information security event reporting</td>
+    <td class="matrix-full-desc">Provide a way for people to report information-security events, and make sure they know how to use it. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Sep 2028</td>
@@ -3062,8 +3371,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Sep 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.1</th>
-    <td>Physical security perimeters</td>
+    <th scope="row" title="Use physical perimeters to protect areas that contain information and related assets. (Physical; Physical.)">A.7.1</th>
+    <td class="matrix-name" title="Use physical perimeters to protect areas that contain information and related assets. (Physical; Physical.)">Physical security perimeters</td>
+    <td class="matrix-full-desc">Use physical perimeters to protect areas that contain information and related assets. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2028</td>
@@ -3072,8 +3382,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.2</th>
-    <td>Physical entry</td>
+    <th scope="row" title="Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted. (Physical; Physical.)">A.7.2</th>
+    <td class="matrix-name" title="Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted. (Physical; Physical.)">Physical entry</td>
+    <td class="matrix-full-desc">Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2028<br>Sep 2028</td>
@@ -3082,8 +3393,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.3</th>
-    <td>Securing offices, rooms and facilities</td>
+    <th scope="row" title="Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold. (Physical; Physical.)">A.7.3</th>
+    <td class="matrix-name" title="Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold. (Physical; Physical.)">Securing offices, rooms and facilities</td>
+    <td class="matrix-full-desc">Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2028<br>Sep 2028</td>
@@ -3092,8 +3404,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.4</th>
-    <td>Physical security monitoring</td>
+    <th scope="row" title="Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected. (Physical; Physical.)">A.7.4</th>
+    <td class="matrix-name" title="Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected. (Physical; Physical.)">Physical security monitoring</td>
+    <td class="matrix-full-desc">Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2028<br>Sep 2028</td>
@@ -3102,8 +3415,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.5</th>
-    <td>Protecting against physical and environmental threats</td>
+    <th scope="row" title="Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather. (Physical; Physical.)">A.7.5</th>
+    <td class="matrix-name" title="Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather. (Physical; Physical.)">Protecting against physical and environmental threats</td>
+    <td class="matrix-full-desc">Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2028<br>Sep 2028</td>
@@ -3112,8 +3426,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.6</th>
-    <td>Working in secure areas</td>
+    <th scope="row" title="Set rules for working in secure areas so that people and activities there do not put information at risk. (Physical; Physical.)">A.7.6</th>
+    <td class="matrix-name" title="Set rules for working in secure areas so that people and activities there do not put information at risk. (Physical; Physical.)">Working in secure areas</td>
+    <td class="matrix-full-desc">Set rules for working in secure areas so that people and activities there do not put information at risk. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2028</td>
@@ -3122,8 +3437,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.7</th>
-    <td>Clear desk and clear screen</td>
+    <th scope="row" title="Require a clear desk and a clear screen so that information is not left visible or unattended. (Physical; Physical.)">A.7.7</th>
+    <td class="matrix-name" title="Require a clear desk and a clear screen so that information is not left visible or unattended. (Physical; Physical.)">Clear desk and clear screen</td>
+    <td class="matrix-full-desc">Require a clear desk and a clear screen so that information is not left visible or unattended. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2028</td>
@@ -3132,8 +3448,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.8</th>
-    <td>Equipment siting and protection</td>
+    <th scope="row" title="Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm. (Physical; Physical.)">A.7.8</th>
+    <td class="matrix-name" title="Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm. (Physical; Physical.)">Equipment siting and protection</td>
+    <td class="matrix-full-desc">Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2028<br>Sep 2028</td>
@@ -3142,8 +3459,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.9</th>
-    <td>Security of assets off-premises</td>
+    <th scope="row" title="Protect assets that are used or taken off-site, including during travel and remote work. (Physical; Physical.)">A.7.9</th>
+    <td class="matrix-name" title="Protect assets that are used or taken off-site, including during travel and remote work. (Physical; Physical.)">Security of assets off-premises</td>
+    <td class="matrix-full-desc">Protect assets that are used or taken off-site, including during travel and remote work. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2028</td>
@@ -3152,8 +3470,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.10</th>
-    <td>Storage media</td>
+    <th scope="row" title="Manage storage media through its life cycle, including use, transport, reuse and disposal. (Physical; Physical.)">A.7.10</th>
+    <td class="matrix-name" title="Manage storage media through its life cycle, including use, transport, reuse and disposal. (Physical; Physical.)">Storage media</td>
+    <td class="matrix-full-desc">Manage storage media through its life cycle, including use, transport, reuse and disposal. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2028</td>
@@ -3162,8 +3481,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.11</th>
-    <td>Supporting utilities</td>
+    <th scope="row" title="Protect supporting utilities such as power, cooling and telecommunications against failure or tampering. (Physical; Physical.)">A.7.11</th>
+    <td class="matrix-name" title="Protect supporting utilities such as power, cooling and telecommunications against failure or tampering. (Physical; Physical.)">Supporting utilities</td>
+    <td class="matrix-full-desc">Protect supporting utilities such as power, cooling and telecommunications against failure or tampering. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2028</td>
@@ -3172,8 +3492,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.12</th>
-    <td>Cabling security</td>
+    <th scope="row" title="Protect power and network cabling from interception, interference or damage. (Physical; Physical.)">A.7.12</th>
+    <td class="matrix-name" title="Protect power and network cabling from interception, interference or damage. (Physical; Physical.)">Cabling security</td>
+    <td class="matrix-full-desc">Protect power and network cabling from interception, interference or damage. (Physical; Physical.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Physical</td>
     <td class="matrix-standard">Sep 2028</td>
@@ -3182,8 +3503,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-standard">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.13</th>
-    <td>Equipment maintenance</td>
+    <th scope="row" title="Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements. (Physical; Physical.)">A.7.13</th>
+    <td class="matrix-name" title="Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements. (Physical; Physical.)">Equipment maintenance</td>
+    <td class="matrix-full-desc">Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2028<br>Sep 2028</td>
@@ -3192,8 +3514,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.7.14</th>
-    <td>Secure disposal or re-use of equipment</td>
+    <th scope="row" title="Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered. (Physical; Physical.)">A.7.14</th>
+    <td class="matrix-name" title="Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered. (Physical; Physical.)">Secure disposal or re-use of equipment</td>
+    <td class="matrix-full-desc">Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td class="matrix-medium">Sep 2028</td>
@@ -3202,8 +3525,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.8.1</th>
-    <td>User endpoint devices</td>
+    <th scope="row" title="Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access. (Technological; Local.)">A.8.1</th>
+    <td class="matrix-name" title="Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access. (Technological; Local.)">User endpoint devices</td>
+    <td class="matrix-full-desc">Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2028</td>
@@ -3212,8 +3536,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.8.2</th>
-    <td>Privileged access rights</td>
+    <th scope="row" title="Restrict and review privileged access rights so that powerful accounts are limited and accountable. (Technological; Central.)">A.8.2</th>
+    <td class="matrix-name" title="Restrict and review privileged access rights so that powerful accounts are limited and accountable. (Technological; Central.)">Privileged access rights</td>
+    <td class="matrix-full-desc">Restrict and review privileged access rights so that powerful accounts are limited and accountable. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2028</td>
@@ -3222,8 +3547,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.3</th>
-    <td>Information access restriction</td>
+    <th scope="row" title="Restrict access to information and other assets in line with the organisation’s access policy. (Technological; Central.)">A.8.3</th>
+    <td class="matrix-name" title="Restrict access to information and other assets in line with the organisation’s access policy. (Technological; Central.)">Information access restriction</td>
+    <td class="matrix-full-desc">Restrict access to information and other assets in line with the organisation’s access policy. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2028</td>
@@ -3232,8 +3558,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.4</th>
-    <td>Access to source code</td>
+    <th scope="row" title="Control access to source code and related development tools, and record who has it. (Technological; Central.)">A.8.4</th>
+    <td class="matrix-name" title="Control access to source code and related development tools, and record who has it. (Technological; Central.)">Access to source code</td>
+    <td class="matrix-full-desc">Control access to source code and related development tools, and record who has it. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2028</td>
@@ -3242,8 +3569,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.5</th>
-    <td>Secure authentication</td>
+    <th scope="row" title="Authenticate users and other entities securely, adding further factors where the risk justifies it. (Technological; Central.)">A.8.5</th>
+    <td class="matrix-name" title="Authenticate users and other entities securely, adding further factors where the risk justifies it. (Technological; Central.)">Secure authentication</td>
+    <td class="matrix-full-desc">Authenticate users and other entities securely, adding further factors where the risk justifies it. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2028</td>
@@ -3252,8 +3580,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.6</th>
-    <td>Capacity management</td>
+    <th scope="row" title="Monitor and manage capacity so that shortages do not undermine performance or security. (Technological; Central.)">A.8.6</th>
+    <td class="matrix-name" title="Monitor and manage capacity so that shortages do not undermine performance or security. (Technological; Central.)">Capacity management</td>
+    <td class="matrix-full-desc">Monitor and manage capacity so that shortages do not undermine performance or security. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2028</td>
@@ -3262,8 +3591,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.7</th>
-    <td>Protection against malware</td>
+    <th scope="row" title="Prevent, detect and recover from malware, and keep those measures up to date. (Technological; Central.)">A.8.7</th>
+    <td class="matrix-name" title="Prevent, detect and recover from malware, and keep those measures up to date. (Technological; Central.)">Protection against malware</td>
+    <td class="matrix-full-desc">Prevent, detect and recover from malware, and keep those measures up to date. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2028</td>
@@ -3272,8 +3602,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.8</th>
-    <td>Management of technical vulnerabilities</td>
+    <th scope="row" title="Identify, evaluate and treat technical vulnerabilities in a timely way. (Technological; Central.)">A.8.8</th>
+    <td class="matrix-name" title="Identify, evaluate and treat technical vulnerabilities in a timely way. (Technological; Central.)">Management of technical vulnerabilities</td>
+    <td class="matrix-full-desc">Identify, evaluate and treat technical vulnerabilities in a timely way. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2028</td>
@@ -3282,8 +3613,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.9</th>
-    <td>Configuration management</td>
+    <th scope="row" title="Establish, record, apply and monitor security configurations for hardware, software and services. (Technological; Local.)">A.8.9</th>
+    <td class="matrix-name" title="Establish, record, apply and monitor security configurations for hardware, software and services. (Technological; Local.)">Configuration management</td>
+    <td class="matrix-full-desc">Establish, record, apply and monitor security configurations for hardware, software and services. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Apr 2028</td>
@@ -3292,8 +3624,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Apr 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.8.10</th>
-    <td>Information deletion</td>
+    <th scope="row" title="Delete information when it is no longer required, using a method that prevents recovery where needed. (Technological; Local.)">A.8.10</th>
+    <td class="matrix-name" title="Delete information when it is no longer required, using a method that prevents recovery where needed. (Technological; Local.)">Information deletion</td>
+    <td class="matrix-full-desc">Delete information when it is no longer required, using a method that prevents recovery where needed. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2028</td>
@@ -3302,8 +3635,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.8.11</th>
-    <td>Data masking</td>
+    <th scope="row" title="Use masking or similar techniques to limit exposure of sensitive data, especially outside production use. (Technological; Local.)">A.8.11</th>
+    <td class="matrix-name" title="Use masking or similar techniques to limit exposure of sensitive data, especially outside production use. (Technological; Local.)">Data masking</td>
+    <td class="matrix-full-desc">Use masking or similar techniques to limit exposure of sensitive data, especially outside production use. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Apr 2028</td>
@@ -3312,8 +3646,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Apr 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.8.12</th>
-    <td>Data leakage prevention</td>
+    <th scope="row" title="Detect and prevent unauthorised disclosure or extraction of information across systems and channels. (Technological; Local.)">A.8.12</th>
+    <td class="matrix-name" title="Detect and prevent unauthorised disclosure or extraction of information across systems and channels. (Technological; Local.)">Data leakage prevention</td>
+    <td class="matrix-full-desc">Detect and prevent unauthorised disclosure or extraction of information across systems and channels. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Apr 2028</td>
@@ -3322,8 +3657,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Apr 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.8.13</th>
-    <td>Information backup</td>
+    <th scope="row" title="Take backups of information, software and systems, and test that they can be restored. (Technological; Central.)">A.8.13</th>
+    <td class="matrix-name" title="Take backups of information, software and systems, and test that they can be restored. (Technological; Central.)">Information backup</td>
+    <td class="matrix-full-desc">Take backups of information, software and systems, and test that they can be restored. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jun 2028</td>
@@ -3332,8 +3668,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.14</th>
-    <td>Redundancy of information processing facilities</td>
+    <th scope="row" title="Build enough redundancy into processing facilities to meet the organisation’s availability needs. (Technological; Central.)">A.8.14</th>
+    <td class="matrix-name" title="Build enough redundancy into processing facilities to meet the organisation’s availability needs. (Technological; Central.)">Redundancy of information processing facilities</td>
+    <td class="matrix-full-desc">Build enough redundancy into processing facilities to meet the organisation’s availability needs. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2028</td>
@@ -3342,8 +3679,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.15</th>
-    <td>Logging</td>
+    <th scope="row" title="Produce, protect and review logs of activities, exceptions, faults and other relevant events. (Technological; Central.)">A.8.15</th>
+    <td class="matrix-name" title="Produce, protect and review logs of activities, exceptions, faults and other relevant events. (Technological; Central.)">Logging</td>
+    <td class="matrix-full-desc">Produce, protect and review logs of activities, exceptions, faults and other relevant events. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Mar 2028</td>
@@ -3352,8 +3690,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.16</th>
-    <td>Monitoring activities</td>
+    <th scope="row" title="Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found. (Technological; Central.)">A.8.16</th>
+    <td class="matrix-name" title="Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found. (Technological; Central.)">Monitoring activities</td>
+    <td class="matrix-full-desc">Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2028</td>
@@ -3362,8 +3701,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.17</th>
-    <td>Clock synchronisation</td>
+    <th scope="row" title="Keep clocks on relevant systems in sync so that logs and other records can be correlated. (Technological; Central.)">A.8.17</th>
+    <td class="matrix-name" title="Keep clocks on relevant systems in sync so that logs and other records can be correlated. (Technological; Central.)">Clock synchronisation</td>
+    <td class="matrix-full-desc">Keep clocks on relevant systems in sync so that logs and other records can be correlated. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -3372,8 +3712,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.18</th>
-    <td>Use of privileged utility programs</td>
+    <th scope="row" title="Restrict and control utility programs that can override ordinary system or application controls. (Technological; Central.)">A.8.18</th>
+    <td class="matrix-name" title="Restrict and control utility programs that can override ordinary system or application controls. (Technological; Central.)">Use of privileged utility programs</td>
+    <td class="matrix-full-desc">Restrict and control utility programs that can override ordinary system or application controls. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Jul 2028</td>
@@ -3382,8 +3723,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.19</th>
-    <td>Installation of software on operational systems</td>
+    <th scope="row" title="Control the installation of software on operational systems, and limit who is allowed to do it. (Technological; Central.)">A.8.19</th>
+    <td class="matrix-name" title="Control the installation of software on operational systems, and limit who is allowed to do it. (Technological; Central.)">Installation of software on operational systems</td>
+    <td class="matrix-full-desc">Control the installation of software on operational systems, and limit who is allowed to do it. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2028</td>
@@ -3392,8 +3734,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.20</th>
-    <td>Networks security</td>
+    <th scope="row" title="Protect networks and network devices, and safeguard information as it travels across them. (Technological; Local.)">A.8.20</th>
+    <td class="matrix-name" title="Protect networks and network devices, and safeguard information as it travels across them. (Technological; Local.)">Networks security</td>
+    <td class="matrix-full-desc">Protect networks and network devices, and safeguard information as it travels across them. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2028</td>
@@ -3402,8 +3745,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2028</td>
     </tr>
     <tr>
-    <th scope="row">A.8.21</th>
-    <td>Security of network services</td>
+    <th scope="row" title="Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier. (Technological; Central.)">A.8.21</th>
+    <td class="matrix-name" title="Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier. (Technological; Central.)">Security of network services</td>
+    <td class="matrix-full-desc">Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2028</td>
@@ -3412,8 +3756,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.22</th>
-    <td>Segregation of networks</td>
+    <th scope="row" title="Segregate groups of services, users and systems on the network where doing so reduces risk. (Technological; Central.)">A.8.22</th>
+    <td class="matrix-name" title="Segregate groups of services, users and systems on the network where doing so reduces risk. (Technological; Central.)">Segregation of networks</td>
+    <td class="matrix-full-desc">Segregate groups of services, users and systems on the network where doing so reduces risk. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2028</td>
@@ -3422,8 +3767,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.23</th>
-    <td>Web filtering</td>
+    <th scope="row" title="Manage access to external websites — for example by filtering — to reduce exposure to harmful content. (Technological; Central.)">A.8.23</th>
+    <td class="matrix-name" title="Manage access to external websites — for example by filtering — to reduce exposure to harmful content. (Technological; Central.)">Web filtering</td>
+    <td class="matrix-full-desc">Manage access to external websites — for example by filtering — to reduce exposure to harmful content. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -3432,8 +3778,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.24</th>
-    <td>Use of cryptography</td>
+    <th scope="row" title="Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys. (Technological; Central.)">A.8.24</th>
+    <td class="matrix-name" title="Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys. (Technological; Central.)">Use of cryptography</td>
+    <td class="matrix-full-desc">Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2028</td>
@@ -3442,8 +3789,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.25</th>
-    <td>Secure development life cycle</td>
+    <th scope="row" title="Apply a secure development life cycle, so security activities are built into each stage of development. (Technological; Central.)">A.8.25</th>
+    <td class="matrix-name" title="Apply a secure development life cycle, so security activities are built into each stage of development. (Technological; Central.)">Secure development life cycle</td>
+    <td class="matrix-full-desc">Apply a secure development life cycle, so security activities are built into each stage of development. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2028</td>
@@ -3452,8 +3800,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.26</th>
-    <td>Application security requirements</td>
+    <th scope="row" title="Specify security requirements when applications are developed or acquired, and check that those requirements are met. (Technological; Central.)">A.8.26</th>
+    <td class="matrix-name" title="Specify security requirements when applications are developed or acquired, and check that those requirements are met. (Technological; Central.)">Application security requirements</td>
+    <td class="matrix-full-desc">Specify security requirements when applications are developed or acquired, and check that those requirements are met. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2028</td>
@@ -3462,8 +3811,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.27</th>
-    <td>Secure system architecture and engineering principles</td>
+    <th scope="row" title="Establish and apply principles for secure architecture and system engineering, and use them in design decisions. (Technological; Central.)">A.8.27</th>
+    <td class="matrix-name" title="Establish and apply principles for secure architecture and system engineering, and use them in design decisions. (Technological; Central.)">Secure system architecture and engineering principles</td>
+    <td class="matrix-full-desc">Establish and apply principles for secure architecture and system engineering, and use them in design decisions. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -3472,8 +3822,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.28</th>
-    <td>Secure coding</td>
+    <th scope="row" title="Apply secure coding practices, and check that they are followed. (Technological; Central.)">A.8.28</th>
+    <td class="matrix-name" title="Apply secure coding practices, and check that they are followed. (Technological; Central.)">Secure coding</td>
+    <td class="matrix-full-desc">Apply secure coding practices, and check that they are followed. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2028</td>
@@ -3482,8 +3833,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.29</th>
-    <td>Security testing in development and acceptance</td>
+    <th scope="row" title="Test security during development and before acceptance, and keep a record of the results. (Technological; Central.)">A.8.29</th>
+    <td class="matrix-name" title="Test security during development and before acceptance, and keep a record of the results. (Technological; Central.)">Security testing in development and acceptance</td>
+    <td class="matrix-full-desc">Test security during development and before acceptance, and keep a record of the results. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2028</td>
@@ -3492,8 +3844,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.30</th>
-    <td>Outsourced development</td>
+    <th scope="row" title="Direct, monitor and review information security when development work is outsourced to a supplier. (Technological; Central.)">A.8.30</th>
+    <td class="matrix-name" title="Direct, monitor and review information security when development work is outsourced to a supplier. (Technological; Central.)">Outsourced development</td>
+    <td class="matrix-full-desc">Direct, monitor and review information security when development work is outsourced to a supplier. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2028</td>
@@ -3502,8 +3855,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.31</th>
-    <td>Separation of development, test and production environments</td>
+    <th scope="row" title="Separate development, test and production environments, and control how changes and data move between them. (Technological; Central.)">A.8.31</th>
+    <td class="matrix-name" title="Separate development, test and production environments, and control how changes and data move between them. (Technological; Central.)">Separation of development, test and production environments</td>
+    <td class="matrix-full-desc">Separate development, test and production environments, and control how changes and data move between them. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -3512,8 +3866,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.32</th>
-    <td>Change management</td>
+    <th scope="row" title="Manage changes to information-processing facilities and systems in a controlled, recorded way. (Technological; Central.)">A.8.32</th>
+    <td class="matrix-name" title="Manage changes to information-processing facilities and systems in a controlled, recorded way. (Technological; Central.)">Change management</td>
+    <td class="matrix-full-desc">Manage changes to information-processing facilities and systems in a controlled, recorded way. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2028</td>
@@ -3522,8 +3877,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.33</th>
-    <td>Test information</td>
+    <th scope="row" title="Select, protect and control test information so that production data is not exposed inappropriately. (Technological; Central.)">A.8.33</th>
+    <td class="matrix-name" title="Select, protect and control test information so that production data is not exposed inappropriately. (Technological; Central.)">Test information</td>
+    <td class="matrix-full-desc">Select, protect and control test information so that production data is not exposed inappropriately. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -3532,8 +3888,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.34</th>
-    <td>Protection of information systems during audit testing</td>
+    <th scope="row" title="Plan and protect audit testing so that operational systems and the evidence gathered are not compromised. (Technological; Central.)">A.8.34</th>
+    <td class="matrix-name" title="Plan and protect audit testing so that operational systems and the evidence gathered are not compromised. (Technological; Central.)">Protection of information systems during audit testing</td>
+    <td class="matrix-full-desc">Plan and protect audit testing so that operational systems and the evidence gathered are not compromised. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2028</td>
@@ -3553,6 +3910,7 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <tr>
     <th>Control</th>
     <th>Name</th>
+    <th class="matrix-full-desc">Summary</th>
     <th>Priority</th>
     <th>Operation</th>
     <th>HQ (UK)</th>
@@ -3563,8 +3921,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     </thead>
     <tbody>
     <tr>
-    <th scope="row">4.1</th>
-    <td>Understanding the organisation and its context</td>
+    <th scope="row" title="Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims. (Clause; Central.)">4.1</th>
+    <td class="matrix-name" title="Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims. (Clause; Central.)">Understanding the organisation and its context</td>
+    <td class="matrix-full-desc">Identify the internal and external issues that shape the ISMS and can affect whether it achieves its aims. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2029</td>
@@ -3573,8 +3932,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">4.2</th>
-    <td>Understanding the needs and expectations of interested parties</td>
+    <th scope="row" title="Identify interested parties and the information-security needs or expectations they place on the organisation. (Clause; Central.)">4.2</th>
+    <td class="matrix-name" title="Identify interested parties and the information-security needs or expectations they place on the organisation. (Clause; Central.)">Understanding the needs and expectations of interested parties</td>
+    <td class="matrix-full-desc">Identify interested parties and the information-security needs or expectations they place on the organisation. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2029</td>
@@ -3583,8 +3943,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">4.3</th>
-    <td>Determining the scope of the ISMS</td>
+    <th scope="row" title="Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not. (Clause; Central.)">4.3</th>
+    <td class="matrix-name" title="Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not. (Clause; Central.)">Determining the scope of the ISMS</td>
+    <td class="matrix-full-desc">Set and document the boundaries of the ISMS, so it is clear what is in scope and what is not. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2029</td>
@@ -3593,8 +3954,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">4.4</th>
-    <td>Information security management system</td>
+    <th scope="row" title="Establish, run, maintain and improve an information security management system, including the processes it needs. (Clause; Central.)">4.4</th>
+    <td class="matrix-name" title="Establish, run, maintain and improve an information security management system, including the processes it needs. (Clause; Central.)">Information security management system</td>
+    <td class="matrix-full-desc">Establish, run, maintain and improve an information security management system, including the processes it needs. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2029</td>
@@ -3603,8 +3965,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">5.1</th>
-    <td>Leadership and commitment</td>
+    <th scope="row" title="Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place. (Clause; Central.)">5.1</th>
+    <td class="matrix-name" title="Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place. (Clause; Central.)">Leadership and commitment</td>
+    <td class="matrix-full-desc">Top management must lead the ISMS, stand behind its direction, and make sure duties and resources are in place. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2029</td>
@@ -3613,8 +3976,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">5.2</th>
-    <td>Policy</td>
+    <th scope="row" title="Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives. (Clause; Central.)">5.2</th>
+    <td class="matrix-name" title="Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives. (Clause; Central.)">Policy</td>
+    <td class="matrix-full-desc">Issue an information-security policy that fits the organisation’s purpose and sets direction for its objectives. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jan 2029</td>
@@ -3623,8 +3987,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">5.3</th>
-    <td>Organisational roles, responsibilities and authorities</td>
+    <th scope="row" title="Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing. (Clause; Central.)">5.3</th>
+    <td class="matrix-name" title="Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing. (Clause; Central.)">Organisational roles, responsibilities and authorities</td>
+    <td class="matrix-full-desc">Assign and communicate ISMS roles, responsibilities and authorities, including who reports on how the system is performing. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2029</td>
@@ -3633,8 +3998,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">6.1</th>
-    <td>Actions to address risks and opportunities</td>
+    <th scope="row" title="Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them. (Clause; Central.)">6.1</th>
+    <td class="matrix-name" title="Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them. (Clause; Central.)">Actions to address risks and opportunities</td>
+    <td class="matrix-full-desc">Assess information-security risks and opportunities, and plan the treatments and other actions needed to address them. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2029</td>
@@ -3643,8 +4009,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">6.2</th>
-    <td>Information security objectives and planning to achieve them</td>
+    <th scope="row" title="Set measurable information-security objectives and plan how they will be delivered, measured and resourced. (Clause; Central.)">6.2</th>
+    <td class="matrix-name" title="Set measurable information-security objectives and plan how they will be delivered, measured and resourced. (Clause; Central.)">Information security objectives and planning to achieve them</td>
+    <td class="matrix-full-desc">Set measurable information-security objectives and plan how they will be delivered, measured and resourced. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2029</td>
@@ -3653,8 +4020,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">6.3</th>
-    <td>Planning of changes</td>
+    <th scope="row" title="Plan changes to the ISMS so that they are introduced in a controlled way. (Clause; Central.)">6.3</th>
+    <td class="matrix-name" title="Plan changes to the ISMS so that they are introduced in a controlled way. (Clause; Central.)">Planning of changes</td>
+    <td class="matrix-full-desc">Plan changes to the ISMS so that they are introduced in a controlled way. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2029</td>
@@ -3663,8 +4031,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.1</th>
-    <td>Resources</td>
+    <th scope="row" title="Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS. (Clause; Central.)">7.1</th>
+    <td class="matrix-name" title="Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS. (Clause; Central.)">Resources</td>
+    <td class="matrix-full-desc">Provide the people, tools and other resources needed to establish, run, maintain and improve the ISMS. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Feb 2029</td>
@@ -3673,8 +4042,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.2</th>
-    <td>Competence</td>
+    <th scope="row" title="Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence. (Clause; Central.)">7.2</th>
+    <td class="matrix-name" title="Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence. (Clause; Central.)">Competence</td>
+    <td class="matrix-full-desc">Make sure anyone doing ISMS work is competent for the role, and keep evidence of that competence. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Feb 2029</td>
@@ -3683,8 +4053,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.3</th>
-    <td>Awareness</td>
+    <th scope="row" title="Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met. (Clause; Central.)">7.3</th>
+    <td class="matrix-name" title="Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met. (Clause; Central.)">Awareness</td>
+    <td class="matrix-full-desc">Make people aware of the policy, their part in the ISMS, and what happens if requirements are not met. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Feb 2029</td>
@@ -3693,8 +4064,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.4</th>
-    <td>Communication</td>
+    <th scope="row" title="Decide what will be communicated about the ISMS, to whom, when and how, and carry that out. (Clause; Central.)">7.4</th>
+    <td class="matrix-name" title="Decide what will be communicated about the ISMS, to whom, when and how, and carry that out. (Clause; Central.)">Communication</td>
+    <td class="matrix-full-desc">Decide what will be communicated about the ISMS, to whom, when and how, and carry that out. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Feb 2029</td>
@@ -3703,8 +4075,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">7.5</th>
-    <td>Documented information</td>
+    <th scope="row" title="Control the documented information the ISMS requires, including how it is created, updated, stored and protected. (Clause; Central.)">7.5</th>
+    <td class="matrix-name" title="Control the documented information the ISMS requires, including how it is created, updated, stored and protected. (Clause; Central.)">Documented information</td>
+    <td class="matrix-full-desc">Control the documented information the ISMS requires, including how it is created, updated, stored and protected. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Feb 2029</td>
@@ -3713,8 +4086,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">8.1</th>
-    <td>Operational planning and control</td>
+    <th scope="row" title="Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned. (Clause; Central.)">8.1</th>
+    <td class="matrix-name" title="Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned. (Clause; Central.)">Operational planning and control</td>
+    <td class="matrix-full-desc">Plan, implement and control the operational processes needed to meet ISMS requirements and the actions already planned. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2029</td>
@@ -3723,8 +4097,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">8.2</th>
-    <td>Information security risk assessment</td>
+    <th scope="row" title="Re-run information-security risk assessments at planned intervals and whenever significant change occurs. (Clause; Central.)">8.2</th>
+    <td class="matrix-name" title="Re-run information-security risk assessments at planned intervals and whenever significant change occurs. (Clause; Central.)">Information security risk assessment</td>
+    <td class="matrix-full-desc">Re-run information-security risk assessments at planned intervals and whenever significant change occurs. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2029</td>
@@ -3733,8 +4108,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">8.3</th>
-    <td>Information security risk treatment</td>
+    <th scope="row" title="Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply. (Clause; Central.)">8.3</th>
+    <td class="matrix-name" title="Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply. (Clause; Central.)">Information security risk treatment</td>
+    <td class="matrix-full-desc">Put the risk-treatment plan into practice and keep a current statement of which Annex A controls apply. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2029</td>
@@ -3743,8 +4119,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">9.1</th>
-    <td>Monitoring, measurement, analysis and evaluation</td>
+    <th scope="row" title="Monitor, measure, analyse and evaluate how the ISMS and its controls are performing. (Clause; Central.)">9.1</th>
+    <td class="matrix-name" title="Monitor, measure, analyse and evaluate how the ISMS and its controls are performing. (Clause; Central.)">Monitoring, measurement, analysis and evaluation</td>
+    <td class="matrix-full-desc">Monitor, measure, analyse and evaluate how the ISMS and its controls are performing. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2029</td>
@@ -3753,8 +4130,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">9.2</th>
-    <td>Internal audit</td>
+    <th scope="row" title="Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice. (Clause; Central.)">9.2</th>
+    <td class="matrix-name" title="Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice. (Clause; Central.)">Internal audit</td>
+    <td class="matrix-full-desc">Plan and carry out internal audits to check that the ISMS meets both the standard and the organisation’s own rules, and that it is working in practice. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2029</td>
@@ -3763,8 +4141,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">9.3</th>
-    <td>Management review</td>
+    <th scope="row" title="Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended. (Clause; Central.)">9.3</th>
+    <td class="matrix-name" title="Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended. (Clause; Central.)">Management review</td>
+    <td class="matrix-full-desc">Top management periodically reviews the ISMS to confirm it still fits the organisation and is working as intended. (Clause; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2029</td>
@@ -3773,8 +4152,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">10.1</th>
-    <td>Continual improvement</td>
+    <th scope="row" title="Use performance results, audits and reviews to keep improving the ISMS. (Clause; Central.)">10.1</th>
+    <td class="matrix-name" title="Use performance results, audits and reviews to keep improving the ISMS. (Clause; Central.)">Continual improvement</td>
+    <td class="matrix-full-desc">Use performance results, audits and reviews to keep improving the ISMS. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Mar 2029</td>
@@ -3783,8 +4163,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">10.2</th>
-    <td>Nonconformity and corrective action</td>
+    <th scope="row" title="When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again. (Clause; Central.)">10.2</th>
+    <td class="matrix-name" title="When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again. (Clause; Central.)">Nonconformity and corrective action</td>
+    <td class="matrix-full-desc">When something does not conform, contain it, correct it, deal with the effects, and act to reduce the chance it happens again. (Clause; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Mar 2029</td>
@@ -3793,8 +4174,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.1</th>
-    <td>Policies for information security</td>
+    <th scope="row" title="Write, approve and circulate information-security policies, and review them when the organisation or its risks change. (Organisational; Central.)">A.5.1</th>
+    <td class="matrix-name" title="Write, approve and circulate information-security policies, and review them when the organisation or its risks change. (Organisational; Central.)">Policies for information security</td>
+    <td class="matrix-full-desc">Write, approve and circulate information-security policies, and review them when the organisation or its risks change. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Jul 2029</td>
@@ -3803,8 +4185,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.2</th>
-    <td>Information security roles and responsibilities</td>
+    <th scope="row" title="Define and allocate information-security roles and responsibilities, and keep that allocation current and understood. (Organisational; Central.)">A.5.2</th>
+    <td class="matrix-name" title="Define and allocate information-security roles and responsibilities, and keep that allocation current and understood. (Organisational; Central.)">Information security roles and responsibilities</td>
+    <td class="matrix-full-desc">Define and allocate information-security roles and responsibilities, and keep that allocation current and understood. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2029</td>
@@ -3813,8 +4196,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.3</th>
-    <td>Segregation of duties</td>
+    <th scope="row" title="Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal. (Organisational; Central.)">A.5.3</th>
+    <td class="matrix-name" title="Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal. (Organisational; Central.)">Segregation of duties</td>
+    <td class="matrix-full-desc">Separate conflicting duties and areas of responsibility so that fraud or error is harder to conceal. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Jul 2029</td>
@@ -3823,8 +4207,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.4</th>
-    <td>Management responsibilities</td>
+    <th scope="row" title="Require managers to hold their teams to the organisation’s information-security policies and procedures. (Organisational; Central.)">A.5.4</th>
+    <td class="matrix-name" title="Require managers to hold their teams to the organisation’s information-security policies and procedures. (Organisational; Central.)">Management responsibilities</td>
+    <td class="matrix-full-desc">Require managers to hold their teams to the organisation’s information-security policies and procedures. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Jul 2029</td>
@@ -3833,8 +4218,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.5</th>
-    <td>Contact with authorities</td>
+    <th scope="row" title="Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies. (Organisational; Central.)">A.5.5</th>
+    <td class="matrix-name" title="Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies. (Organisational; Central.)">Contact with authorities</td>
+    <td class="matrix-full-desc">Maintain suitable contacts with relevant authorities, such as regulators or law-enforcement bodies. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2029</td>
@@ -3843,8 +4229,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.6</th>
-    <td>Contact with special interest groups</td>
+    <th scope="row" title="Maintain contacts with specialist security groups or professional forums that can offer advice and early warning. (Organisational; Central.)">A.5.6</th>
+    <td class="matrix-name" title="Maintain contacts with specialist security groups or professional forums that can offer advice and early warning. (Organisational; Central.)">Contact with special interest groups</td>
+    <td class="matrix-full-desc">Maintain contacts with specialist security groups or professional forums that can offer advice and early warning. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -3853,8 +4240,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.7</th>
-    <td>Threat intelligence</td>
+    <th scope="row" title="Collect and analyse information about threats, and use it to guide defences and risk decisions. (Organisational; Central.)">A.5.7</th>
+    <td class="matrix-name" title="Collect and analyse information about threats, and use it to guide defences and risk decisions. (Organisational; Central.)">Threat intelligence</td>
+    <td class="matrix-full-desc">Collect and analyse information about threats, and use it to guide defences and risk decisions. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2029</td>
@@ -3863,8 +4251,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.8</th>
-    <td>Information security in project management</td>
+    <th scope="row" title="Build information-security requirements into projects from the outset, and keep them in view through delivery. (Organisational; Central.)">A.5.8</th>
+    <td class="matrix-name" title="Build information-security requirements into projects from the outset, and keep them in view through delivery. (Organisational; Central.)">Information security in project management</td>
+    <td class="matrix-full-desc">Build information-security requirements into projects from the outset, and keep them in view through delivery. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2029</td>
@@ -3873,8 +4262,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.9</th>
-    <td>Inventory of information and other associated assets</td>
+    <th scope="row" title="Keep an inventory of information and related assets, and assign an owner to each. (Organisational; Local.)">A.5.9</th>
+    <td class="matrix-name" title="Keep an inventory of information and related assets, and assign an owner to each. (Organisational; Local.)">Inventory of information and other associated assets</td>
+    <td class="matrix-full-desc">Keep an inventory of information and related assets, and assign an owner to each. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2029</td>
@@ -3883,8 +4273,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.10</th>
-    <td>Acceptable use of information and other associated assets</td>
+    <th scope="row" title="Set and communicate acceptable-use rules for information and the assets used to process it. (Organisational; Local.)">A.5.10</th>
+    <td class="matrix-name" title="Set and communicate acceptable-use rules for information and the assets used to process it. (Organisational; Local.)">Acceptable use of information and other associated assets</td>
+    <td class="matrix-full-desc">Set and communicate acceptable-use rules for information and the assets used to process it. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2029</td>
@@ -3893,8 +4284,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.11</th>
-    <td>Return of assets</td>
+    <th scope="row" title="Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends. (Organisational; Local.)">A.5.11</th>
+    <td class="matrix-name" title="Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends. (Organisational; Local.)">Return of assets</td>
+    <td class="matrix-full-desc">Make sure personnel and other parties return or transfer assets when a role, contract or agreement ends. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2029</td>
@@ -3903,8 +4295,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.12</th>
-    <td>Classification of information</td>
+    <th scope="row" title="Classify information according to its sensitivity and value, using the organisation’s classification scheme. (Organisational; Local.)">A.5.12</th>
+    <td class="matrix-name" title="Classify information according to its sensitivity and value, using the organisation’s classification scheme. (Organisational; Local.)">Classification of information</td>
+    <td class="matrix-full-desc">Classify information according to its sensitivity and value, using the organisation’s classification scheme. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Jan 2029</td>
@@ -3913,8 +4306,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Jan 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.13</th>
-    <td>Labelling of information</td>
+    <th scope="row" title="Label information so that anyone handling it can see how it has been classified. (Organisational; Local.)">A.5.13</th>
+    <td class="matrix-name" title="Label information so that anyone handling it can see how it has been classified. (Organisational; Local.)">Labelling of information</td>
+    <td class="matrix-full-desc">Label information so that anyone handling it can see how it has been classified. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Jan 2029</td>
@@ -3923,8 +4317,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Jan 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.14</th>
-    <td>Information transfer</td>
+    <th scope="row" title="Protect information when it is transferred inside the organisation or to an outside party. (Organisational; Central.)">A.5.14</th>
+    <td class="matrix-name" title="Protect information when it is transferred inside the organisation or to an outside party. (Organisational; Central.)">Information transfer</td>
+    <td class="matrix-full-desc">Protect information when it is transferred inside the organisation or to an outside party. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2029</td>
@@ -3933,8 +4328,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.15</th>
-    <td>Access control</td>
+    <th scope="row" title="Set and apply rules for who may access information and other assets, covering logical and physical access. (Organisational; Local.)">A.5.15</th>
+    <td class="matrix-name" title="Set and apply rules for who may access information and other assets, covering logical and physical access. (Organisational; Local.)">Access control</td>
+    <td class="matrix-full-desc">Set and apply rules for who may access information and other assets, covering logical and physical access. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2029</td>
@@ -3943,8 +4339,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.16</th>
-    <td>Identity management</td>
+    <th scope="row" title="Manage identities through their life cycle, including when they are created, changed and removed. (Organisational; Local.)">A.5.16</th>
+    <td class="matrix-name" title="Manage identities through their life cycle, including when they are created, changed and removed. (Organisational; Local.)">Identity management</td>
+    <td class="matrix-full-desc">Manage identities through their life cycle, including when they are created, changed and removed. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2029</td>
@@ -3953,8 +4350,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.17</th>
-    <td>Authentication information</td>
+    <th scope="row" title="Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed. (Organisational; Local.)">A.5.17</th>
+    <td class="matrix-name" title="Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed. (Organisational; Local.)">Authentication information</td>
+    <td class="matrix-full-desc">Control how authentication secrets — such as passwords, tokens or keys — are issued, stored and changed. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Mar 2029</td>
@@ -3963,8 +4361,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.18</th>
-    <td>Access rights</td>
+    <th scope="row" title="Provision, review, adjust and remove access rights so they stay aligned with people’s current roles. (Organisational; Local.)">A.5.18</th>
+    <td class="matrix-name" title="Provision, review, adjust and remove access rights so they stay aligned with people’s current roles. (Organisational; Local.)">Access rights</td>
+    <td class="matrix-full-desc">Provision, review, adjust and remove access rights so they stay aligned with people’s current roles. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2029</td>
@@ -3973,8 +4372,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.19</th>
-    <td>Information security in supplier relationships</td>
+    <th scope="row" title="Identify and manage information-security risks that arise from relationships with suppliers. (Organisational; Local.)">A.5.19</th>
+    <td class="matrix-name" title="Identify and manage information-security risks that arise from relationships with suppliers. (Organisational; Local.)">Information security in supplier relationships</td>
+    <td class="matrix-full-desc">Identify and manage information-security risks that arise from relationships with suppliers. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">May 2029</td>
@@ -3983,8 +4383,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.20</th>
-    <td>Addressing information security within supplier agreements</td>
+    <th scope="row" title="Include the relevant information-security requirements in agreements with suppliers. (Organisational; Local.)">A.5.20</th>
+    <td class="matrix-name" title="Include the relevant information-security requirements in agreements with suppliers. (Organisational; Local.)">Addressing information security within supplier agreements</td>
+    <td class="matrix-full-desc">Include the relevant information-security requirements in agreements with suppliers. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">May 2029</td>
@@ -3993,8 +4394,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.21</th>
-    <td>Managing information security in the ICT supply chain</td>
+    <th scope="row" title="Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters. (Organisational; Local.)">A.5.21</th>
+    <td class="matrix-name" title="Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters. (Organisational; Local.)">Managing information security in the ICT supply chain</td>
+    <td class="matrix-full-desc">Manage information-security risk in the ICT supply chain, including suppliers of those suppliers where this matters. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">May 2029</td>
@@ -4003,8 +4405,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.22</th>
-    <td>Monitoring, review and change management of supplier services</td>
+    <th scope="row" title="Monitor, review and manage changes to supplier services so that agreed security levels are maintained. (Organisational; Local.)">A.5.22</th>
+    <td class="matrix-name" title="Monitor, review and manage changes to supplier services so that agreed security levels are maintained. (Organisational; Local.)">Monitoring, review and change management of supplier services</td>
+    <td class="matrix-full-desc">Monitor, review and manage changes to supplier services so that agreed security levels are maintained. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">May 2029</td>
@@ -4013,8 +4416,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.23</th>
-    <td>Information security for use of cloud services</td>
+    <th scope="row" title="Set security requirements for the use of cloud services, and manage those services throughout the relationship. (Organisational; Central.)">A.5.23</th>
+    <td class="matrix-name" title="Set security requirements for the use of cloud services, and manage those services throughout the relationship. (Organisational; Central.)">Information security for use of cloud services</td>
+    <td class="matrix-full-desc">Set security requirements for the use of cloud services, and manage those services throughout the relationship. (Organisational; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2029</td>
@@ -4023,8 +4427,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.24</th>
-    <td>Information security incident management planning and preparation</td>
+    <th scope="row" title="Plan and prepare for information-security incidents, including roles, processes and communications. (Organisational; Local.)">A.5.24</th>
+    <td class="matrix-name" title="Plan and prepare for information-security incidents, including roles, processes and communications. (Organisational; Local.)">Information security incident management planning and preparation</td>
+    <td class="matrix-full-desc">Plan and prepare for information-security incidents, including roles, processes and communications. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Jun 2029</td>
@@ -4033,8 +4438,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Jun 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.25</th>
-    <td>Assessment and decision on information security events</td>
+    <th scope="row" title="Assess security-relevant events and decide which of them should be treated as incidents. (Organisational; Central.)">A.5.25</th>
+    <td class="matrix-name" title="Assess security-relevant events and decide which of them should be treated as incidents. (Organisational; Central.)">Assessment and decision on information security events</td>
+    <td class="matrix-full-desc">Assess security-relevant events and decide which of them should be treated as incidents. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2029</td>
@@ -4043,8 +4449,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.26</th>
-    <td>Response to information security incidents</td>
+    <th scope="row" title="Respond to confirmed information-security incidents according to documented procedures. (Organisational; Local.)">A.5.26</th>
+    <td class="matrix-name" title="Respond to confirmed information-security incidents according to documented procedures. (Organisational; Local.)">Response to information security incidents</td>
+    <td class="matrix-full-desc">Respond to confirmed information-security incidents according to documented procedures. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Jun 2029</td>
@@ -4053,8 +4460,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Jun 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.27</th>
-    <td>Learning from information security incidents</td>
+    <th scope="row" title="Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat. (Organisational; Central.)">A.5.27</th>
+    <td class="matrix-name" title="Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat. (Organisational; Central.)">Learning from information security incidents</td>
+    <td class="matrix-full-desc">Take lessons from incidents and use them to strengthen controls and reduce the chance of a repeat. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2029</td>
@@ -4063,8 +4471,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.28</th>
-    <td>Collection of evidence</td>
+    <th scope="row" title="Identify, collect and preserve evidence that may be needed after an incident or for an investigation. (Organisational; Central.)">A.5.28</th>
+    <td class="matrix-name" title="Identify, collect and preserve evidence that may be needed after an incident or for an investigation. (Organisational; Central.)">Collection of evidence</td>
+    <td class="matrix-full-desc">Identify, collect and preserve evidence that may be needed after an incident or for an investigation. (Organisational; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -4073,8 +4482,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.29</th>
-    <td>Information security during disruption</td>
+    <th scope="row" title="Keep information security at an agreed level during disruption, as part of wider continuity arrangements. (Organisational; Central.)">A.5.29</th>
+    <td class="matrix-name" title="Keep information security at an agreed level during disruption, as part of wider continuity arrangements. (Organisational; Central.)">Information security during disruption</td>
+    <td class="matrix-full-desc">Keep information security at an agreed level during disruption, as part of wider continuity arrangements. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2029</td>
@@ -4083,8 +4493,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.30</th>
-    <td>ICT readiness for business continuity</td>
+    <th scope="row" title="Make sure ICT can be recovered to the level the business needs, and test that this readiness works. (Organisational; Central.)">A.5.30</th>
+    <td class="matrix-name" title="Make sure ICT can be recovered to the level the business needs, and test that this readiness works. (Organisational; Central.)">ICT readiness for business continuity</td>
+    <td class="matrix-full-desc">Make sure ICT can be recovered to the level the business needs, and test that this readiness works. (Organisational; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2029</td>
@@ -4093,8 +4504,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.31</th>
-    <td>Legal, statutory, regulatory and contractual requirements</td>
+    <th scope="row" title="Identify and meet legal, regulatory and contractual obligations that apply to information security. (Organisational; Local.)">A.5.31</th>
+    <td class="matrix-name" title="Identify and meet legal, regulatory and contractual obligations that apply to information security. (Organisational; Local.)">Legal, statutory, regulatory and contractual requirements</td>
+    <td class="matrix-full-desc">Identify and meet legal, regulatory and contractual obligations that apply to information security. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2029</td>
@@ -4103,8 +4515,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.32</th>
-    <td>Intellectual property rights</td>
+    <th scope="row" title="Protect the organisation’s intellectual property and respect the intellectual-property rights of others. (Organisational; Local.)">A.5.32</th>
+    <td class="matrix-name" title="Protect the organisation’s intellectual property and respect the intellectual-property rights of others. (Organisational; Local.)">Intellectual property rights</td>
+    <td class="matrix-full-desc">Protect the organisation’s intellectual property and respect the intellectual-property rights of others. (Organisational; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td class="matrix-medium">Jun 2029</td>
@@ -4113,8 +4526,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-medium">Jun 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.33</th>
-    <td>Protection of records</td>
+    <th scope="row" title="Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed. (Organisational; Local.)">A.5.33</th>
+    <td class="matrix-name" title="Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed. (Organisational; Local.)">Protection of records</td>
+    <td class="matrix-full-desc">Protect records from loss, falsification, unauthorised access and unauthorised release for as long as they are needed. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2029</td>
@@ -4123,8 +4537,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.34</th>
-    <td>Privacy and protection of PII</td>
+    <th scope="row" title="Protect personally identifiable information in line with privacy law and the organisation’s own commitments. (Organisational; Local.)">A.5.34</th>
+    <td class="matrix-name" title="Protect personally identifiable information in line with privacy law and the organisation’s own commitments. (Organisational; Local.)">Privacy and protection of PII</td>
+    <td class="matrix-full-desc">Protect personally identifiable information in line with privacy law and the organisation’s own commitments. (Organisational; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2029</td>
@@ -4133,8 +4548,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.5.35</th>
-    <td>Independent review of information security</td>
+    <th scope="row" title="Have information security independently reviewed at planned intervals, or after a significant change. (Organisational; Central.)">A.5.35</th>
+    <td class="matrix-name" title="Have information security independently reviewed at planned intervals, or after a significant change. (Organisational; Central.)">Independent review of information security</td>
+    <td class="matrix-full-desc">Have information security independently reviewed at planned intervals, or after a significant change. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Aug 2029</td>
@@ -4143,8 +4559,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.36</th>
-    <td>Compliance with policies, rules and standards for information security</td>
+    <th scope="row" title="Check regularly that information-security policies, rules and standards are being followed in practice. (Organisational; Central.)">A.5.36</th>
+    <td class="matrix-name" title="Check regularly that information-security policies, rules and standards are being followed in practice. (Organisational; Central.)">Compliance with policies, rules and standards for information security</td>
+    <td class="matrix-full-desc">Check regularly that information-security policies, rules and standards are being followed in practice. (Organisational; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2029</td>
@@ -4153,8 +4570,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.5.37</th>
-    <td>Documented operating procedures</td>
+    <th scope="row" title="Document operating procedures for activities that need to be carried out in a consistent, secure way. (Organisational; Central.)">A.5.37</th>
+    <td class="matrix-name" title="Document operating procedures for activities that need to be carried out in a consistent, secure way. (Organisational; Central.)">Documented operating procedures</td>
+    <td class="matrix-full-desc">Document operating procedures for activities that need to be carried out in a consistent, secure way. (Organisational; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td class="matrix-medium">Apr 2029</td>
@@ -4163,8 +4581,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.6.1</th>
-    <td>Screening</td>
+    <th scope="row" title="Screen people before they are given access, to a depth that matches the role and the associated risk. (People; Local.)">A.6.1</th>
+    <td class="matrix-name" title="Screen people before they are given access, to a depth that matches the role and the associated risk. (People; Local.)">Screening</td>
+    <td class="matrix-full-desc">Screen people before they are given access, to a depth that matches the role and the associated risk. (People; Local.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Local</td>
     <td class="matrix-standard">Sep 2029</td>
@@ -4173,8 +4592,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-standard">Sep 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.6.2</th>
-    <td>Terms and conditions of employment</td>
+    <th scope="row" title="Include information-security responsibilities in terms and conditions of employment or engagement. (People; Local.)">A.6.2</th>
+    <td class="matrix-name" title="Include information-security responsibilities in terms and conditions of employment or engagement. (People; Local.)">Terms and conditions of employment</td>
+    <td class="matrix-full-desc">Include information-security responsibilities in terms and conditions of employment or engagement. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td></td>
@@ -4183,8 +4603,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.6.3</th>
-    <td>Information security awareness, education and training</td>
+    <th scope="row" title="Provide awareness, education and training so that people can fulfil their information-security duties. (People; Local.)">A.6.3</th>
+    <td class="matrix-name" title="Provide awareness, education and training so that people can fulfil their information-security duties. (People; Local.)">Information security awareness, education and training</td>
+    <td class="matrix-full-desc">Provide awareness, education and training so that people can fulfil their information-security duties. (People; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2029</td>
@@ -4193,8 +4614,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.6.4</th>
-    <td>Disciplinary process</td>
+    <th scope="row" title="Apply a disciplinary process to information-security breaches, and make people aware that it exists. (People; Local.)">A.6.4</th>
+    <td class="matrix-name" title="Apply a disciplinary process to information-security breaches, and make people aware that it exists. (People; Local.)">Disciplinary process</td>
+    <td class="matrix-full-desc">Apply a disciplinary process to information-security breaches, and make people aware that it exists. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td></td>
@@ -4203,8 +4625,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.6.5</th>
-    <td>Responsibilities after termination or change of employment</td>
+    <th scope="row" title="When someone leaves or changes role, withdraw access and make any remaining duties clear. (People; Local.)">A.6.5</th>
+    <td class="matrix-name" title="When someone leaves or changes role, withdraw access and make any remaining duties clear. (People; Local.)">Responsibilities after termination or change of employment</td>
+    <td class="matrix-full-desc">When someone leaves or changes role, withdraw access and make any remaining duties clear. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td></td>
@@ -4213,8 +4636,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.6.6</th>
-    <td>Confidentiality or non-disclosure agreements</td>
+    <th scope="row" title="Use confidentiality or non-disclosure agreements where people have access to sensitive information. (People; Local.)">A.6.6</th>
+    <td class="matrix-name" title="Use confidentiality or non-disclosure agreements where people have access to sensitive information. (People; Local.)">Confidentiality or non-disclosure agreements</td>
+    <td class="matrix-full-desc">Use confidentiality or non-disclosure agreements where people have access to sensitive information. (People; Local.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Local</td>
     <td></td>
@@ -4223,8 +4647,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.6.7</th>
-    <td>Remote working</td>
+    <th scope="row" title="Set and apply security measures for remote working, including the environments people work from. (People; Local.)">A.6.7</th>
+    <td class="matrix-name" title="Set and apply security measures for remote working, including the environments people work from. (People; Local.)">Remote working</td>
+    <td class="matrix-full-desc">Set and apply security measures for remote working, including the environments people work from. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td></td>
@@ -4233,8 +4658,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.6.8</th>
-    <td>Information security event reporting</td>
+    <th scope="row" title="Provide a way for people to report information-security events, and make sure they know how to use it. (People; Local.)">A.6.8</th>
+    <td class="matrix-name" title="Provide a way for people to report information-security events, and make sure they know how to use it. (People; Local.)">Information security event reporting</td>
+    <td class="matrix-full-desc">Provide a way for people to report information-security events, and make sure they know how to use it. (People; Local.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Local</td>
     <td></td>
@@ -4243,8 +4669,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.7.1</th>
-    <td>Physical security perimeters</td>
+    <th scope="row" title="Use physical perimeters to protect areas that contain information and related assets. (Physical; Physical.)">A.7.1</th>
+    <td class="matrix-name" title="Use physical perimeters to protect areas that contain information and related assets. (Physical; Physical.)">Physical security perimeters</td>
+    <td class="matrix-full-desc">Use physical perimeters to protect areas that contain information and related assets. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td></td>
@@ -4253,8 +4680,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.7.2</th>
-    <td>Physical entry</td>
+    <th scope="row" title="Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted. (Physical; Physical.)">A.7.2</th>
+    <td class="matrix-name" title="Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted. (Physical; Physical.)">Physical entry</td>
+    <td class="matrix-full-desc">Control entry to sites and secure areas so that only authorised people and escorted visitors are admitted. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2029<br>Sep 2029</td>
@@ -4263,8 +4691,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.7.3</th>
-    <td>Securing offices, rooms and facilities</td>
+    <th scope="row" title="Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold. (Physical; Physical.)">A.7.3</th>
+    <td class="matrix-name" title="Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold. (Physical; Physical.)">Securing offices, rooms and facilities</td>
+    <td class="matrix-full-desc">Secure offices, rooms and facilities in line with the sensitivity of the information and assets they hold. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2029<br>Sep 2029</td>
@@ -4273,8 +4702,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.7.4</th>
-    <td>Physical security monitoring</td>
+    <th scope="row" title="Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected. (Physical; Physical.)">A.7.4</th>
+    <td class="matrix-name" title="Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected. (Physical; Physical.)">Physical security monitoring</td>
+    <td class="matrix-full-desc">Monitor physical security — for example with alarms, patrols or cameras — so unauthorised access can be detected. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2029<br>Sep 2029</td>
@@ -4283,8 +4713,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.7.5</th>
-    <td>Protecting against physical and environmental threats</td>
+    <th scope="row" title="Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather. (Physical; Physical.)">A.7.5</th>
+    <td class="matrix-name" title="Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather. (Physical; Physical.)">Protecting against physical and environmental threats</td>
+    <td class="matrix-full-desc">Protect premises and equipment against physical and environmental hazards such as fire, flood and extreme weather. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2029<br>Sep 2029</td>
@@ -4293,8 +4724,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.7.6</th>
-    <td>Working in secure areas</td>
+    <th scope="row" title="Set rules for working in secure areas so that people and activities there do not put information at risk. (Physical; Physical.)">A.7.6</th>
+    <td class="matrix-name" title="Set rules for working in secure areas so that people and activities there do not put information at risk. (Physical; Physical.)">Working in secure areas</td>
+    <td class="matrix-full-desc">Set rules for working in secure areas so that people and activities there do not put information at risk. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td></td>
@@ -4303,8 +4735,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.7.7</th>
-    <td>Clear desk and clear screen</td>
+    <th scope="row" title="Require a clear desk and a clear screen so that information is not left visible or unattended. (Physical; Physical.)">A.7.7</th>
+    <td class="matrix-name" title="Require a clear desk and a clear screen so that information is not left visible or unattended. (Physical; Physical.)">Clear desk and clear screen</td>
+    <td class="matrix-full-desc">Require a clear desk and a clear screen so that information is not left visible or unattended. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td></td>
@@ -4313,8 +4746,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.7.8</th>
-    <td>Equipment siting and protection</td>
+    <th scope="row" title="Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm. (Physical; Physical.)">A.7.8</th>
+    <td class="matrix-name" title="Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm. (Physical; Physical.)">Equipment siting and protection</td>
+    <td class="matrix-full-desc">Place and protect equipment so it is not easy to tamper with, steal, or expose to environmental harm. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2029<br>Sep 2029</td>
@@ -4323,8 +4757,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.7.9</th>
-    <td>Security of assets off-premises</td>
+    <th scope="row" title="Protect assets that are used or taken off-site, including during travel and remote work. (Physical; Physical.)">A.7.9</th>
+    <td class="matrix-name" title="Protect assets that are used or taken off-site, including during travel and remote work. (Physical; Physical.)">Security of assets off-premises</td>
+    <td class="matrix-full-desc">Protect assets that are used or taken off-site, including during travel and remote work. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td></td>
@@ -4333,8 +4768,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.7.10</th>
-    <td>Storage media</td>
+    <th scope="row" title="Manage storage media through its life cycle, including use, transport, reuse and disposal. (Physical; Physical.)">A.7.10</th>
+    <td class="matrix-name" title="Manage storage media through its life cycle, including use, transport, reuse and disposal. (Physical; Physical.)">Storage media</td>
+    <td class="matrix-full-desc">Manage storage media through its life cycle, including use, transport, reuse and disposal. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td></td>
@@ -4343,8 +4779,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.7.11</th>
-    <td>Supporting utilities</td>
+    <th scope="row" title="Protect supporting utilities such as power, cooling and telecommunications against failure or tampering. (Physical; Physical.)">A.7.11</th>
+    <td class="matrix-name" title="Protect supporting utilities such as power, cooling and telecommunications against failure or tampering. (Physical; Physical.)">Supporting utilities</td>
+    <td class="matrix-full-desc">Protect supporting utilities such as power, cooling and telecommunications against failure or tampering. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td></td>
@@ -4353,8 +4790,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.7.12</th>
-    <td>Cabling security</td>
+    <th scope="row" title="Protect power and network cabling from interception, interference or damage. (Physical; Physical.)">A.7.12</th>
+    <td class="matrix-name" title="Protect power and network cabling from interception, interference or damage. (Physical; Physical.)">Cabling security</td>
+    <td class="matrix-full-desc">Protect power and network cabling from interception, interference or damage. (Physical; Physical.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Physical</td>
     <td></td>
@@ -4363,8 +4801,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.7.13</th>
-    <td>Equipment maintenance</td>
+    <th scope="row" title="Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements. (Physical; Physical.)">A.7.13</th>
+    <td class="matrix-name" title="Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements. (Physical; Physical.)">Equipment maintenance</td>
+    <td class="matrix-full-desc">Maintain equipment so it remains available and in a secure state, using authorised maintenance arrangements. (Physical; Physical.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Physical</td>
     <td class="matrix-high">Mar 2029<br>Sep 2029</td>
@@ -4373,8 +4812,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">May 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.7.14</th>
-    <td>Secure disposal or re-use of equipment</td>
+    <th scope="row" title="Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered. (Physical; Physical.)">A.7.14</th>
+    <td class="matrix-name" title="Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered. (Physical; Physical.)">Secure disposal or re-use of equipment</td>
+    <td class="matrix-full-desc">Sanitize or securely destroy equipment and storage before reuse or disposal, so information cannot be recovered. (Physical; Physical.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Physical</td>
     <td></td>
@@ -4383,8 +4823,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td></td>
     </tr>
     <tr>
-    <th scope="row">A.8.1</th>
-    <td>User endpoint devices</td>
+    <th scope="row" title="Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access. (Technological; Local.)">A.8.1</th>
+    <td class="matrix-name" title="Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access. (Technological; Local.)">User endpoint devices</td>
+    <td class="matrix-full-desc">Protect user endpoint devices — such as laptops and mobiles — and the information they hold or access. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2029</td>
@@ -4393,8 +4834,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.8.2</th>
-    <td>Privileged access rights</td>
+    <th scope="row" title="Restrict and review privileged access rights so that powerful accounts are limited and accountable. (Technological; Central.)">A.8.2</th>
+    <td class="matrix-name" title="Restrict and review privileged access rights so that powerful accounts are limited and accountable. (Technological; Central.)">Privileged access rights</td>
+    <td class="matrix-full-desc">Restrict and review privileged access rights so that powerful accounts are limited and accountable. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2029</td>
@@ -4403,8 +4845,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.3</th>
-    <td>Information access restriction</td>
+    <th scope="row" title="Restrict access to information and other assets in line with the organisation’s access policy. (Technological; Central.)">A.8.3</th>
+    <td class="matrix-name" title="Restrict access to information and other assets in line with the organisation’s access policy. (Technological; Central.)">Information access restriction</td>
+    <td class="matrix-full-desc">Restrict access to information and other assets in line with the organisation’s access policy. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4413,8 +4856,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.4</th>
-    <td>Access to source code</td>
+    <th scope="row" title="Control access to source code and related development tools, and record who has it. (Technological; Central.)">A.8.4</th>
+    <td class="matrix-name" title="Control access to source code and related development tools, and record who has it. (Technological; Central.)">Access to source code</td>
+    <td class="matrix-full-desc">Control access to source code and related development tools, and record who has it. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4423,8 +4867,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.5</th>
-    <td>Secure authentication</td>
+    <th scope="row" title="Authenticate users and other entities securely, adding further factors where the risk justifies it. (Technological; Central.)">A.8.5</th>
+    <td class="matrix-name" title="Authenticate users and other entities securely, adding further factors where the risk justifies it. (Technological; Central.)">Secure authentication</td>
+    <td class="matrix-full-desc">Authenticate users and other entities securely, adding further factors where the risk justifies it. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4433,8 +4878,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.6</th>
-    <td>Capacity management</td>
+    <th scope="row" title="Monitor and manage capacity so that shortages do not undermine performance or security. (Technological; Central.)">A.8.6</th>
+    <td class="matrix-name" title="Monitor and manage capacity so that shortages do not undermine performance or security. (Technological; Central.)">Capacity management</td>
+    <td class="matrix-full-desc">Monitor and manage capacity so that shortages do not undermine performance or security. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4443,8 +4889,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.7</th>
-    <td>Protection against malware</td>
+    <th scope="row" title="Prevent, detect and recover from malware, and keep those measures up to date. (Technological; Central.)">A.8.7</th>
+    <td class="matrix-name" title="Prevent, detect and recover from malware, and keep those measures up to date. (Technological; Central.)">Protection against malware</td>
+    <td class="matrix-full-desc">Prevent, detect and recover from malware, and keep those measures up to date. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4453,8 +4900,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.8</th>
-    <td>Management of technical vulnerabilities</td>
+    <th scope="row" title="Identify, evaluate and treat technical vulnerabilities in a timely way. (Technological; Central.)">A.8.8</th>
+    <td class="matrix-name" title="Identify, evaluate and treat technical vulnerabilities in a timely way. (Technological; Central.)">Management of technical vulnerabilities</td>
+    <td class="matrix-full-desc">Identify, evaluate and treat technical vulnerabilities in a timely way. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2029</td>
@@ -4463,8 +4911,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.9</th>
-    <td>Configuration management</td>
+    <th scope="row" title="Establish, record, apply and monitor security configurations for hardware, software and services. (Technological; Local.)">A.8.9</th>
+    <td class="matrix-name" title="Establish, record, apply and monitor security configurations for hardware, software and services. (Technological; Local.)">Configuration management</td>
+    <td class="matrix-full-desc">Establish, record, apply and monitor security configurations for hardware, software and services. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Apr 2029</td>
@@ -4473,8 +4922,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Apr 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.8.10</th>
-    <td>Information deletion</td>
+    <th scope="row" title="Delete information when it is no longer required, using a method that prevents recovery where needed. (Technological; Local.)">A.8.10</th>
+    <td class="matrix-name" title="Delete information when it is no longer required, using a method that prevents recovery where needed. (Technological; Local.)">Information deletion</td>
+    <td class="matrix-full-desc">Delete information when it is no longer required, using a method that prevents recovery where needed. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Feb 2029</td>
@@ -4483,8 +4933,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Feb 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.8.11</th>
-    <td>Data masking</td>
+    <th scope="row" title="Use masking or similar techniques to limit exposure of sensitive data, especially outside production use. (Technological; Local.)">A.8.11</th>
+    <td class="matrix-name" title="Use masking or similar techniques to limit exposure of sensitive data, especially outside production use. (Technological; Local.)">Data masking</td>
+    <td class="matrix-full-desc">Use masking or similar techniques to limit exposure of sensitive data, especially outside production use. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Apr 2029</td>
@@ -4493,8 +4944,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Apr 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.8.12</th>
-    <td>Data leakage prevention</td>
+    <th scope="row" title="Detect and prevent unauthorised disclosure or extraction of information across systems and channels. (Technological; Local.)">A.8.12</th>
+    <td class="matrix-name" title="Detect and prevent unauthorised disclosure or extraction of information across systems and channels. (Technological; Local.)">Data leakage prevention</td>
+    <td class="matrix-full-desc">Detect and prevent unauthorised disclosure or extraction of information across systems and channels. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Apr 2029</td>
@@ -4503,8 +4955,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Apr 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.8.13</th>
-    <td>Information backup</td>
+    <th scope="row" title="Take backups of information, software and systems, and test that they can be restored. (Technological; Central.)">A.8.13</th>
+    <td class="matrix-name" title="Take backups of information, software and systems, and test that they can be restored. (Technological; Central.)">Information backup</td>
+    <td class="matrix-full-desc">Take backups of information, software and systems, and test that they can be restored. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jun 2029</td>
@@ -4513,8 +4966,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.14</th>
-    <td>Redundancy of information processing facilities</td>
+    <th scope="row" title="Build enough redundancy into processing facilities to meet the organisation’s availability needs. (Technological; Central.)">A.8.14</th>
+    <td class="matrix-name" title="Build enough redundancy into processing facilities to meet the organisation’s availability needs. (Technological; Central.)">Redundancy of information processing facilities</td>
+    <td class="matrix-full-desc">Build enough redundancy into processing facilities to meet the organisation’s availability needs. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4523,8 +4977,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.15</th>
-    <td>Logging</td>
+    <th scope="row" title="Produce, protect and review logs of activities, exceptions, faults and other relevant events. (Technological; Central.)">A.8.15</th>
+    <td class="matrix-name" title="Produce, protect and review logs of activities, exceptions, faults and other relevant events. (Technological; Central.)">Logging</td>
+    <td class="matrix-full-desc">Produce, protect and review logs of activities, exceptions, faults and other relevant events. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Mar 2029</td>
@@ -4533,8 +4988,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.16</th>
-    <td>Monitoring activities</td>
+    <th scope="row" title="Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found. (Technological; Central.)">A.8.16</th>
+    <td class="matrix-name" title="Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found. (Technological; Central.)">Monitoring activities</td>
+    <td class="matrix-full-desc">Monitor networks, systems and applications for unusual or unauthorised activity, and respond to what is found. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4543,8 +4999,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.17</th>
-    <td>Clock synchronisation</td>
+    <th scope="row" title="Keep clocks on relevant systems in sync so that logs and other records can be correlated. (Technological; Central.)">A.8.17</th>
+    <td class="matrix-name" title="Keep clocks on relevant systems in sync so that logs and other records can be correlated. (Technological; Central.)">Clock synchronisation</td>
+    <td class="matrix-full-desc">Keep clocks on relevant systems in sync so that logs and other records can be correlated. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2029</td>
@@ -4553,8 +5010,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.18</th>
-    <td>Use of privileged utility programs</td>
+    <th scope="row" title="Restrict and control utility programs that can override ordinary system or application controls. (Technological; Central.)">A.8.18</th>
+    <td class="matrix-name" title="Restrict and control utility programs that can override ordinary system or application controls. (Technological; Central.)">Use of privileged utility programs</td>
+    <td class="matrix-full-desc">Restrict and control utility programs that can override ordinary system or application controls. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -4563,8 +5021,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.19</th>
-    <td>Installation of software on operational systems</td>
+    <th scope="row" title="Control the installation of software on operational systems, and limit who is allowed to do it. (Technological; Central.)">A.8.19</th>
+    <td class="matrix-name" title="Control the installation of software on operational systems, and limit who is allowed to do it. (Technological; Central.)">Installation of software on operational systems</td>
+    <td class="matrix-full-desc">Control the installation of software on operational systems, and limit who is allowed to do it. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4573,8 +5032,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.20</th>
-    <td>Networks security</td>
+    <th scope="row" title="Protect networks and network devices, and safeguard information as it travels across them. (Technological; Local.)">A.8.20</th>
+    <td class="matrix-name" title="Protect networks and network devices, and safeguard information as it travels across them. (Technological; Local.)">Networks security</td>
+    <td class="matrix-full-desc">Protect networks and network devices, and safeguard information as it travels across them. (Technological; Local.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Local</td>
     <td class="matrix-high">Mar 2029</td>
@@ -4583,8 +5043,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-high">Mar 2029</td>
     </tr>
     <tr>
-    <th scope="row">A.8.21</th>
-    <td>Security of network services</td>
+    <th scope="row" title="Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier. (Technological; Central.)">A.8.21</th>
+    <td class="matrix-name" title="Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier. (Technological; Central.)">Security of network services</td>
+    <td class="matrix-full-desc">Set and apply security mechanisms and service levels for network services, whether run in-house or by a supplier. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4593,8 +5054,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.22</th>
-    <td>Segregation of networks</td>
+    <th scope="row" title="Segregate groups of services, users and systems on the network where doing so reduces risk. (Technological; Central.)">A.8.22</th>
+    <td class="matrix-name" title="Segregate groups of services, users and systems on the network where doing so reduces risk. (Technological; Central.)">Segregation of networks</td>
+    <td class="matrix-full-desc">Segregate groups of services, users and systems on the network where doing so reduces risk. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4603,8 +5065,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.23</th>
-    <td>Web filtering</td>
+    <th scope="row" title="Manage access to external websites — for example by filtering — to reduce exposure to harmful content. (Technological; Central.)">A.8.23</th>
+    <td class="matrix-name" title="Manage access to external websites — for example by filtering — to reduce exposure to harmful content. (Technological; Central.)">Web filtering</td>
+    <td class="matrix-full-desc">Manage access to external websites — for example by filtering — to reduce exposure to harmful content. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2029</td>
@@ -4613,8 +5076,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.24</th>
-    <td>Use of cryptography</td>
+    <th scope="row" title="Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys. (Technological; Central.)">A.8.24</th>
+    <td class="matrix-name" title="Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys. (Technological; Central.)">Use of cryptography</td>
+    <td class="matrix-full-desc">Use cryptography to protect confidentiality, integrity or authenticity, with agreed arrangements for managing keys. (Technological; Central.)</td>
     <td class="matrix-high">1 - High</td>
     <td>Central</td>
     <td class="matrix-high">Jan 2029</td>
@@ -4623,8 +5087,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.25</th>
-    <td>Secure development life cycle</td>
+    <th scope="row" title="Apply a secure development life cycle, so security activities are built into each stage of development. (Technological; Central.)">A.8.25</th>
+    <td class="matrix-name" title="Apply a secure development life cycle, so security activities are built into each stage of development. (Technological; Central.)">Secure development life cycle</td>
+    <td class="matrix-full-desc">Apply a secure development life cycle, so security activities are built into each stage of development. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4633,8 +5098,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.26</th>
-    <td>Application security requirements</td>
+    <th scope="row" title="Specify security requirements when applications are developed or acquired, and check that those requirements are met. (Technological; Central.)">A.8.26</th>
+    <td class="matrix-name" title="Specify security requirements when applications are developed or acquired, and check that those requirements are met. (Technological; Central.)">Application security requirements</td>
+    <td class="matrix-full-desc">Specify security requirements when applications are developed or acquired, and check that those requirements are met. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4643,8 +5109,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.27</th>
-    <td>Secure system architecture and engineering principles</td>
+    <th scope="row" title="Establish and apply principles for secure architecture and system engineering, and use them in design decisions. (Technological; Central.)">A.8.27</th>
+    <td class="matrix-name" title="Establish and apply principles for secure architecture and system engineering, and use them in design decisions. (Technological; Central.)">Secure system architecture and engineering principles</td>
+    <td class="matrix-full-desc">Establish and apply principles for secure architecture and system engineering, and use them in design decisions. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Jul 2029</td>
@@ -4653,8 +5120,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.28</th>
-    <td>Secure coding</td>
+    <th scope="row" title="Apply secure coding practices, and check that they are followed. (Technological; Central.)">A.8.28</th>
+    <td class="matrix-name" title="Apply secure coding practices, and check that they are followed. (Technological; Central.)">Secure coding</td>
+    <td class="matrix-full-desc">Apply secure coding practices, and check that they are followed. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4663,8 +5131,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.29</th>
-    <td>Security testing in development and acceptance</td>
+    <th scope="row" title="Test security during development and before acceptance, and keep a record of the results. (Technological; Central.)">A.8.29</th>
+    <td class="matrix-name" title="Test security during development and before acceptance, and keep a record of the results. (Technological; Central.)">Security testing in development and acceptance</td>
+    <td class="matrix-full-desc">Test security during development and before acceptance, and keep a record of the results. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4673,8 +5142,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.30</th>
-    <td>Outsourced development</td>
+    <th scope="row" title="Direct, monitor and review information security when development work is outsourced to a supplier. (Technological; Central.)">A.8.30</th>
+    <td class="matrix-name" title="Direct, monitor and review information security when development work is outsourced to a supplier. (Technological; Central.)">Outsourced development</td>
+    <td class="matrix-full-desc">Direct, monitor and review information security when development work is outsourced to a supplier. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
@@ -4683,8 +5153,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.31</th>
-    <td>Separation of development, test and production environments</td>
+    <th scope="row" title="Separate development, test and production environments, and control how changes and data move between them. (Technological; Central.)">A.8.31</th>
+    <td class="matrix-name" title="Separate development, test and production environments, and control how changes and data move between them. (Technological; Central.)">Separation of development, test and production environments</td>
+    <td class="matrix-full-desc">Separate development, test and production environments, and control how changes and data move between them. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Aug 2029</td>
@@ -4693,8 +5164,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.32</th>
-    <td>Change management</td>
+    <th scope="row" title="Manage changes to information-processing facilities and systems in a controlled, recorded way. (Technological; Central.)">A.8.32</th>
+    <td class="matrix-name" title="Manage changes to information-processing facilities and systems in a controlled, recorded way. (Technological; Central.)">Change management</td>
+    <td class="matrix-full-desc">Manage changes to information-processing facilities and systems in a controlled, recorded way. (Technological; Central.)</td>
     <td class="matrix-medium">2 - Medium</td>
     <td>Central</td>
     <td></td>
@@ -4703,8 +5175,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.33</th>
-    <td>Test information</td>
+    <th scope="row" title="Select, protect and control test information so that production data is not exposed inappropriately. (Technological; Central.)">A.8.33</th>
+    <td class="matrix-name" title="Select, protect and control test information so that production data is not exposed inappropriately. (Technological; Central.)">Test information</td>
+    <td class="matrix-full-desc">Select, protect and control test information so that production data is not exposed inappropriately. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td class="matrix-standard">Jul 2029</td>
@@ -4713,8 +5186,9 @@ The tables below are a transposed view of the workbook: each row is a clause or 
     <td class="matrix-na">N/A – central (HQ)</td>
     </tr>
     <tr>
-    <th scope="row">A.8.34</th>
-    <td>Protection of information systems during audit testing</td>
+    <th scope="row" title="Plan and protect audit testing so that operational systems and the evidence gathered are not compromised. (Technological; Central.)">A.8.34</th>
+    <td class="matrix-name" title="Plan and protect audit testing so that operational systems and the evidence gathered are not compromised. (Technological; Central.)">Protection of information systems during audit testing</td>
+    <td class="matrix-full-desc">Plan and protect audit testing so that operational systems and the evidence gathered are not compromised. (Technological; Central.)</td>
     <td class="matrix-standard">3 - Standard</td>
     <td>Central</td>
     <td></td>
