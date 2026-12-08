@@ -16,7 +16,7 @@
         <link rel="prev" href="../method/">
       
       
-        <link rel="next" href="../template-and-process/">
+        <link rel="next" href="../how-it-was-built/">
       
       
         
@@ -710,10 +710,49 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#using-the-control-list-workbook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using the Control List workbook
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../how-it-was-built/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How it was built
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -979,6 +1018,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#using-the-control-list-workbook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using the Control List workbook
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1053,6 +1103,17 @@
 <p>Send the plan to your information security board or governance forum for approval. After each audit, update the Control Test Record conclusions, the three-year overview, the CIP, and the next due date for any open trail.</p>
 <h2 id="connection-to-the-dashboard-template">Connection to the dashboard template<a class="headerlink" href="#connection-to-the-dashboard-template" title="Permanent link">&para;</a></h2>
 <p>If you also use the <a href="../../">Power BI dashboard template</a>, map owners, finding types and control identifiers consistently. The planner is the forward programme; the dashboard shows whether actions are closing on time and which themes may be <a href="../../04-risk-candidate-rules/">risk candidates</a>.</p>
+<h2 id="using-the-control-list-workbook">Using the Control List workbook<a class="headerlink" href="#using-the-control-list-workbook" title="Permanent link">&para;</a></h2>
+<p>The <a href="../downloads/#control-list-workbook-excel-365">Control List workbook</a> needs Excel for Microsoft 365 or Excel 2021+. The yellow cells are the only ones you type in; everything else recalculates.</p>
+<ol>
+<li><strong>Replace Previous Findings.</strong> Delete the synthetic rows and paste your own results: Audit ID, Year, Entity, Site, Audit Title, Control ID, Result (MEETS, OFI, MINNC, TRAIL or MAJNC). Pick the audit title from the drop-down so it matches the standard list. Check that the <em>In Control List?</em> column says <strong>Y</strong> on every row.</li>
+<li><strong>Check the Control List.</strong> Confirm the Location (Central or Local) for each control. Look at <em>Suggested priority</em>; if you need a manual bump, choose a value in <em>Priority override</em> and say why in the reason.</li>
+<li><strong>Confirm home audits.</strong> Compare <em>Suggested home audit</em> with <em>Home audit (final)</em> (cells that differ are shaded blue). Clauses go to ISMS audits; local controls go to an audit type with no site, such as <em>Local IT</em>.</li>
+<li><strong>Set the calendar.</strong> On the Audit Calendar, adjust the month for each audit and site. Keep Entity FR, DE and ES out of July and August, and keep everything within January–September. The Controls column fills itself.</li>
+<li><strong>Run the Checks.</strong> Every line should read <strong>OK</strong>. Fix any MISMATCH, FAIL, NOT SCHEDULED or GAP before you share the plan.</li>
+<li><strong>Spot-check one control</strong> by hand (see <a href="../how-it-was-built/#validation-tests">How it was built</a>) and then share the plan for approval.</li>
+</ol>
+<p>Re-run steps 1–5 after each audit, or at least at the annual plan review. Because the rotation counts down the list, adding or removing rows can move a few Medium and Low controls between years; that is expected, and the Checks tab confirms that coverage still holds.</p>
 
 
 
@@ -1129,13 +1190,13 @@
         
         
           
-          <a href="../template-and-process/" class="md-footer__link md-footer__link--next" aria-label="Next: Audit template and process">
+          <a href="../how-it-was-built/" class="md-footer__link md-footer__link--next" aria-label="Next: How it was built">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Audit template and process
+                How it was built
               </div>
             </div>
             <div class="md-footer__button md-icon">

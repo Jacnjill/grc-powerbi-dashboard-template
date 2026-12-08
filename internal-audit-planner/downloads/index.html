@@ -591,6 +591,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../how-it-was-built/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How it was built
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../template-and-process/" class="md-nav__link">
         
   
@@ -746,6 +774,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#control-list-workbook-excel-365" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Control List workbook (Excel 365)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#location-matrix" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -859,6 +898,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#control-list-workbook-excel-365" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Control List workbook (Excel 365)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#location-matrix" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -946,6 +996,29 @@
 </tr>
 </tbody>
 </table>
+<h2 id="control-list-workbook-excel-365">Control List workbook (Excel 365)<a class="headerlink" href="#control-list-workbook-excel-365" title="Permanent link">&para;</a></h2>
+<p>The newer, formula-driven design: priority from previous findings, a rotation across 2027–2029, home audits that keep the familiar function-based audit grouping, an Audit Calendar and a Checks tab. Every cell that is not yellow is a live formula. See <a href="../how-it-was-built/">How it was built</a> for each formula explained.</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Description</th>
+<th>Raw GitHub URL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../downloads/Internal_Audit_Plan_Control_List_SAMPLE.xlsx">Internal_Audit_Plan_Control_List_SAMPLE.xlsx</a></td>
+<td>README, Control List (116 rows), Previous Findings (218 synthetic results), Checks, Audit Calendar, Control Coverage Plan and Lists tabs. Needs Excel for Microsoft 365 or Excel 2021+.</td>
+<td><a href="https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Plan_Control_List_SAMPLE.xlsx">https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Plan_Control_List_SAMPLE.xlsx</a></td>
+</tr>
+<tr>
+<td><a href="../../downloads/generate_control_list_workbook.py">generate_control_list_workbook.py</a></td>
+<td>Rebuilds the Control List workbook (same fictional data every time).</td>
+<td><a href="https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/scripts/generate_control_list_workbook.py">https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/scripts/generate_control_list_workbook.py</a></td>
+</tr>
+</tbody>
+</table>
 <h2 id="location-matrix">Location matrix<a class="headerlink" href="#location-matrix" title="Permanent link">&para;</a></h2>
 <p>A wide view of the same sample plan: one column per clause and Annex A control, one row per location. See the <a href="../location-matrix/">location matrix</a> page for a transposed preview and a key.</p>
 <table>
@@ -1010,6 +1083,7 @@
 </table>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>scripts/requirements.txt
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>python3<span class="w"> </span>scripts/generate_internal_audit_plan.py
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>python3<span class="w"> </span>scripts/generate_control_list_workbook.py
 </code></pre></div>
 <p>Python 3 with <code>openpyxl</code> and <code>python-docx</code> is required only if you want to regenerate the files.</p>
 
