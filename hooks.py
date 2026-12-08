@@ -31,6 +31,7 @@ def on_pre_build(config) -> None:
         ROOT / "theme" / "powerbi-theme.json",
         ROOT / "scripts" / "generate_sample_data.py",
         ROOT / "sample-data" / "internal-audit-planner" / "Internal_Audit_Plan_SAMPLE.xlsx",
+        ROOT / "sample-data" / "internal-audit-planner" / "Internal_Audit_Plan_Control_List_SAMPLE.xlsx",
         ROOT / "sample-data" / "internal-audit-planner" / "plan.csv",
         ROOT / "sample-data" / "internal-audit-planner" / "calendar.csv",
         ROOT / "sample-data" / "internal-audit-planner" / "Clause_Control_Location_Matrix_SAMPLE.xlsx",
@@ -38,6 +39,7 @@ def on_pre_build(config) -> None:
         ROOT / "sample-data" / "internal-audit-planner" / "Internal_Audit_Report_TEMPLATE.docx",
         ROOT / "sample-data" / "internal-audit-planner" / "Internal_Audit_Process_TEMPLATE.docx",
         ROOT / "scripts" / "generate_internal_audit_plan.py",
+        ROOT / "scripts" / "generate_control_list_workbook.py",
     ]
     for src in copies:
         if not src.exists():

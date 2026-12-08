@@ -101,6 +101,7 @@ nav:
       - Overview: internal-audit-planner/index.md
       - Method: internal-audit-planner/method.md
       - How to use the template: internal-audit-planner/how-to-use.md
+      - How it was built: internal-audit-planner/how-it-was-built.md
       - Audit template and process: internal-audit-planner/template-and-process.md
       - Sample plan: internal-audit-planner/sample-plan.md
       - Location matrix: internal-audit-planner/location-matrix.md

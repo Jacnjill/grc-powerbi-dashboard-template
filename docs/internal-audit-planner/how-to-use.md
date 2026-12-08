@@ -70,3 +70,16 @@ Send the plan to your information security board or governance forum for approva
 ## Connection to the dashboard template
 
 If you also use the [Power BI dashboard template](../index.md), map owners, finding types and control identifiers consistently. The planner is the forward programme; the dashboard shows whether actions are closing on time and which themes may be [risk candidates](../04-risk-candidate-rules.md).
+
+## Using the Control List workbook
+
+The [Control List workbook](downloads.md#control-list-workbook-excel-365) needs Excel for Microsoft 365 or Excel 2021+. The yellow cells are the only ones you type in; everything else recalculates.
+
+1. **Replace Previous Findings.** Delete the synthetic rows and paste your own results: Audit ID, Year, Entity, Site, Audit Title, Control ID, Result (MEETS, OFI, MINNC, TRAIL or MAJNC). Pick the audit title from the drop-down so it matches the standard list. Check that the *In Control List?* column says **Y** on every row.
+2. **Check the Control List.** Confirm the Location (Central or Local) for each control. Look at *Suggested priority*; if you need a manual bump, choose a value in *Priority override* and say why in the reason.
+3. **Confirm home audits.** Compare *Suggested home audit* with *Home audit (final)* (cells that differ are shaded blue). Clauses go to ISMS audits; local controls go to an audit type with no site, such as *Local IT*.
+4. **Set the calendar.** On the Audit Calendar, adjust the month for each audit and site. Keep Entity FR, DE and ES out of July and August, and keep everything within January–September. The Controls column fills itself.
+5. **Run the Checks.** Every line should read **OK**. Fix any MISMATCH, FAIL, NOT SCHEDULED or GAP before you share the plan.
+6. **Spot-check one control** by hand (see [How it was built](how-it-was-built.md#validation-tests)) and then share the plan for approval.
+
+Re-run steps 1–5 after each audit, or at least at the annual plan review. Because the rotation counts down the list, adding or removing rows can move a few Medium and Low controls between years; that is expected, and the Checks tab confirms that coverage still holds.

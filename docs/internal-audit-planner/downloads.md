@@ -16,6 +16,15 @@ Site links below are the built copies. Raw GitHub URLs point at the same files o
 | [plan.csv](../downloads/plan.csv) | CSV copy of the Plan tab. | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/plan.csv](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/plan.csv) |
 | [calendar.csv](../downloads/calendar.csv) | CSV copy of the Calendar tab (one row per control-month). | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/calendar.csv](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/calendar.csv) |
 
+## Control List workbook (Excel 365)
+
+The newer, formula-driven design: priority from previous findings, a rotation across 2027–2029, home audits that keep the familiar function-based audit grouping, an Audit Calendar and a Checks tab. Every cell that is not yellow is a live formula. See [How it was built](how-it-was-built.md) for each formula explained.
+
+| File | Description | Raw GitHub URL |
+| --- | --- | --- |
+| [Internal_Audit_Plan_Control_List_SAMPLE.xlsx](../downloads/Internal_Audit_Plan_Control_List_SAMPLE.xlsx) | README, Control List (116 rows), Previous Findings (218 synthetic results), Checks, Audit Calendar, Control Coverage Plan and Lists tabs. Needs Excel for Microsoft 365 or Excel 2021+. | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Plan_Control_List_SAMPLE.xlsx](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Plan_Control_List_SAMPLE.xlsx) |
+| [generate_control_list_workbook.py](../downloads/generate_control_list_workbook.py) | Rebuilds the Control List workbook (same fictional data every time). | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/scripts/generate_control_list_workbook.py](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/scripts/generate_control_list_workbook.py) |
+
 ## Location matrix
 
 A wide view of the same sample plan: one column per clause and Annex A control, one row per location. See the [location matrix](location-matrix.md) page for a transposed preview and a key.
@@ -41,6 +50,7 @@ A wide view of the same sample plan: one column per clause and Annex A control, 
 ```bash
 pip install -r scripts/requirements.txt
 python3 scripts/generate_internal_audit_plan.py
+python3 scripts/generate_control_list_workbook.py
 ```
 
 Python 3 with `openpyxl` and `python-docx` is required only if you want to regenerate the files.
