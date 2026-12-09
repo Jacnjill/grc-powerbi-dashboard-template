@@ -11,6 +11,9 @@ This page walks through the [Control List workbook](downloads.md#control-list-wo
 
 The sample data is fictional. **Example Org** has a headquarters, **HQ (UK)**, a second UK site (**UK Site A**) and three overseas entities: **Entity FR** (one office), **Entity DE** (Site 1 and Site 2) and **Entity ES** (one office). The 218 previous-audit results (IDs `EX-24-001` onwards) were generated at random by `scripts/generate_control_list_workbook.py`.
 
+!!! tip "Worked example"
+    The [Control-based schedule](control-based-schedule.md) page shows the finished result of this design — one month per audit and all 116 controls across 2027–2029 — with its own [workbook](../downloads/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx). That workbook replaces the Audit Calendar with an **Audit Schedule** tab (one month per home audit) and adds an *Audit month* column to the Control List: `=XLOOKUP(O3,'Audit Schedule'!$A$2:$A$26,'Audit Schedule'!$B$2:$B$26,"")&""`.
+
 ## The big picture
 
 ```text

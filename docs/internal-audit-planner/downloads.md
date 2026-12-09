@@ -25,6 +25,15 @@ The newer, formula-driven design: priority from previous findings, a rotation ac
 | [Internal_Audit_Plan_Control_List_SAMPLE.xlsx](../downloads/Internal_Audit_Plan_Control_List_SAMPLE.xlsx) | README, Control List (116 rows), Previous Findings (218 synthetic results), Checks, Audit Calendar, Control Coverage Plan and Lists tabs. Needs Excel for Microsoft 365 or Excel 2021+. | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Plan_Control_List_SAMPLE.xlsx](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Plan_Control_List_SAMPLE.xlsx) |
 | [generate_control_list_workbook.py](../downloads/generate_control_list_workbook.py) | Rebuilds the Control List workbook (same fictional data every time). | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/scripts/generate_control_list_workbook.py](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/scripts/generate_control_list_workbook.py) |
 
+## Control-based schedule workbook (Excel 365)
+
+The worked control-based schedule: Audit Schedule (one month per audit, used in 2027, 2028 and 2029), Control Coverage Plan (all 116 controls with the month they are audited in each year, plus a summary), and the Control List and Previous Findings working behind them. See the [Control-based schedule](control-based-schedule.md) page for the same results as tables.
+
+| File | Description | Raw GitHub URL |
+| --- | --- | --- |
+| [Internal_Audit_Plan_Control_Based_SAMPLE.xlsx](../downloads/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx) | README, Audit Schedule, Control Coverage Plan, Control List, Previous Findings, Checks and Lists tabs. Needs Excel for Microsoft 365 or Excel 2021+. | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx) |
+| [generate_control_based_workbook.py](../downloads/generate_control_based_workbook.py) | Rebuilds the workbook and the Control-based schedule page (same fictional data every time). | [https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/scripts/generate_control_based_workbook.py](https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/scripts/generate_control_based_workbook.py) |
+
 ## Location matrix
 
 A wide view of the same sample plan: one column per clause and Annex A control, one row per location. See the [location matrix](location-matrix.md) page for a transposed preview and a key.
@@ -51,6 +60,7 @@ A wide view of the same sample plan: one column per clause and Annex A control, 
 pip install -r scripts/requirements.txt
 python3 scripts/generate_internal_audit_plan.py
 python3 scripts/generate_control_list_workbook.py
+python3 scripts/generate_control_based_workbook.py --page
 ```
 
 Python 3 with `openpyxl` and `python-docx` is required only if you want to regenerate the files.
