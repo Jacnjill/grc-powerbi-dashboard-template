@@ -4,6 +4,8 @@ comments: true
 
 # Control-based schedule (worked example)
 
+[Audit Schedule 2027-2029 formulas (9 Dec 2026)](audit-schedule-formulas.md#9-december-2026-audit-schedule-2027-2029-one-row-per-control-years-stacked)
+
 This page shows the worked control-based schedule for the fictional Example Org, as tables you can read in a browser. The same data, with live formulas, is in the [control-based workbook](../downloads/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx). How each formula works is explained on [How it was built](how-it-was-built.md).
 
 The formulas that build a month-by-month schedule for 2027-2029 from the Control Coverage Plan are on [Audit Schedule (Auto) - Excel formulas](audit-schedule-formulas.md).

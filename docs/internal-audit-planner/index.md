@@ -4,6 +4,8 @@ comments: true
 
 # Internal Audit Planner
 
+[Audit Schedule 2027-2029 formulas (9 Dec 2026)](audit-schedule-formulas.md#9-december-2026-audit-schedule-2027-2029-one-row-per-control-years-stacked)
+
 A reusable, control-based approach to planning ISO/IEC 27001:2022 internal audits — one row per clause and Annex A control, prioritised by risk, and scheduled across a three-year cycle.
 
 The [sample plan](sample-plan.md) and the downloadable workbook are **fictional**. They belong to a made-up organisation called Example Org and must not be used as live evidence.

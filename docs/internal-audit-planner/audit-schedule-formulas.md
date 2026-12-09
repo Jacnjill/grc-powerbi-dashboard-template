@@ -4,6 +4,100 @@ comments: true
 
 # Audit Schedule (Auto) - Excel formulas
 
+## 9 December 2026 - Audit Schedule 2027-2029 (one row per control, years stacked)
+
+Builds one row per control, grouped under its audit, sorted by year, then month, then audit, then control. Each month can hold two or three audit groups. Year and audit title show only on the first row of a group so they look merged.
+
+Build this on a new blank tab named `Audit Schedule 2027-2029`. Do not format it as an Excel Table. Spill formulas fail inside tables.
+
+### Step 1 - headers
+
+Row 1, A1:K1:
+
+| A | B | C | D | E | F | G | H | I | J | K |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Year | Audit Title | Clause/Control | Control name | Month Due | Location | Auditor | Auditee | Date Scheduled | Previous audit | Audit Report |
+
+Helper headers in M1:P1: **Yr**, **Mo**, **Audit**, **Ctrl**. Columns G:K are typed by hand.
+
+### Step 2 - helper list
+
+Enter this once in M2. It is a single spill formula and fills M:P. Keep M:P empty below row 2.
+
+```excel
+=LET(ids,'Control Coverage Plan'!$A$2:$A$117,f,LAMBDA(g,BYROW((g&"")="1",LAMBDA(r,IFERROR(XMATCH(TRUE,r),0)))),mo,VSTACK(f('Control Coverage Plan'!$J$2:$U$117),f('Control Coverage Plan'!$W$2:$AH$117),f('Control Coverage Plan'!$AJ$2:$AU$117)),y,VSTACK(SEQUENCE(ROWS(ids),1,2027,0),SEQUENCE(ROWS(ids),1,2028,0),SEQUENCE(ROWS(ids),1,2029,0)),c,VSTACK(ids,ids,ids),a,XLOOKUP(c,'Control List'!$B$3:$B$118,'Control List'!$N$3:$N$118,"?"),SORT(FILTER(HSTACK(y,mo,a,c),mo>0),{1,2,3,4}))
+```
+
+!!! note "Notes / what didn't work"
+    `#SPILL!` means something is in M:P below row 2 or the tab is a table. `#NAME?` means the Excel version lacks BYROW/LAMBDA/VSTACK (needs Microsoft 365). If a control has two 1s in the same year, only the first month is used.
+
+### Step 3 - visible columns
+
+Enter these in row 2 and copy A2:F2 down to row 240.
+
+**A2 - Year**
+
+```excel
+=IF(M2="","",IF(M2=M1,"",M2))
+```
+
+**B2 - Audit Title**
+
+```excel
+=IF(M2="","",IF(AND(M2=M1,N2=N1,O2=O1),"",O2))
+```
+
+**C2 - Clause/Control**
+
+```excel
+=IF(M2="","",P2)
+```
+
+**D2 - Control name**
+
+```excel
+=IF(M2="","",XLOOKUP(P2,'Control Coverage Plan'!$A$2:$A$117,'Control Coverage Plan'!$B$2:$B$117,""))
+```
+
+**E2 - Month Due**
+
+Format the column as `mmm-yy`.
+
+```excel
+=IF(OR(M2="",B2=""),"",DATE(M2,N2,1))
+```
+
+**F2 - Location**
+
+```excel
+=IF(M2="","",XLOOKUP(P2,'Control Coverage Plan'!$A$2:$A$117,'Control Coverage Plan'!$E$2:$E$117,""))
+```
+
+### Step 4 - line between groups
+
+Select A2:K240. Conditional Formatting, New Rule, Use a formula:
+
+```excel
+=$B2<>""
+```
+
+Set a top border. Then hide columns M:P.
+
+!!! tip
+    Once final, paste as values and truly merge the Year and Audit Title cells.
+
+### Check
+
+In R1:
+
+```excel
+=ROWS(M2#)
+```
+
+The result should equal the total controls due across the three years (78 + 78 + 77 = 233 in the worked example). Any `?` in Audit Title means a control has no audit name in the Control List.
+
+## Audit Schedule (Auto)
+
 Builds a month-by-month audit schedule for 2027-2029 automatically from the Control Coverage Plan tab.
 
 Put the formulas on a new tab named **Audit Schedule (Auto)**. Do not format that tab as an Excel Table. Row 1 headers are **Year**, **Month no.**, **Month**, **Controls due**, **No. of controls** and **Audits**. Enter the formulas in row 2, then copy **A2:F2** down to row 37.
