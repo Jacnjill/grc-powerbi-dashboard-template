@@ -40,6 +40,7 @@ ISO/IEC 27001:2022 clause 9.2 requires a programme that takes into account impor
 - A [location matrix](location-matrix.md): every clause and Annex A control as its own column, and a row for each location where the test is performed.
 - A [Control List workbook](how-it-was-built.md) (Excel 365, live formulas) that turns previous findings into priorities, a three-year rotation, home audits and an Audit Calendar, with a plain-English build guide.
 - A worked [control-based schedule](control-based-schedule.md): one month per audit, a three-year view of all 116 controls and a coverage summary, readable in the browser and as a [workbook](../downloads/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx).
+- [Audit Schedule (Auto) formulas](audit-schedule-formulas.md): month-by-month formulas for 2027-2029 that read the Control Coverage Plan and list the controls and audits due each month.
 - [Downloads](downloads.md): Excel workbooks, CSV copies, Word templates, and the generator scripts.
 
 This section sits alongside the [Power BI dashboard template](../index.md). The planner produces the forward audit programme; the dashboard shows whether findings from that programme are actually being closed.
