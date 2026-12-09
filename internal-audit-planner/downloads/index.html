@@ -619,6 +619,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../control-based-schedule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Control-based schedule
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../template-and-process/" class="md-nav__link">
         
   
@@ -785,6 +813,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#control-based-schedule-workbook-excel-365" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Control-based schedule workbook (Excel 365)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#location-matrix" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -909,6 +948,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#control-based-schedule-workbook-excel-365" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Control-based schedule workbook (Excel 365)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#location-matrix" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1019,6 +1069,29 @@
 </tr>
 </tbody>
 </table>
+<h2 id="control-based-schedule-workbook-excel-365">Control-based schedule workbook (Excel 365)<a class="headerlink" href="#control-based-schedule-workbook-excel-365" title="Permanent link">&para;</a></h2>
+<p>The worked control-based schedule: Audit Schedule (one month per audit, used in 2027, 2028 and 2029), Control Coverage Plan (all 116 controls with the month they are audited in each year, plus a summary), and the Control List and Previous Findings working behind them. See the <a href="../control-based-schedule/">Control-based schedule</a> page for the same results as tables.</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Description</th>
+<th>Raw GitHub URL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../downloads/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx">Internal_Audit_Plan_Control_Based_SAMPLE.xlsx</a></td>
+<td>README, Audit Schedule, Control Coverage Plan, Control List, Previous Findings, Checks and Lists tabs. Needs Excel for Microsoft 365 or Excel 2021+.</td>
+<td><a href="https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx">https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/sample-data/internal-audit-planner/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx</a></td>
+</tr>
+<tr>
+<td><a href="../../downloads/generate_control_based_workbook.py">generate_control_based_workbook.py</a></td>
+<td>Rebuilds the workbook and the Control-based schedule page (same fictional data every time).</td>
+<td><a href="https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/scripts/generate_control_based_workbook.py">https://raw.githubusercontent.com/Jacnjill/grc-powerbi-dashboard-template/main/scripts/generate_control_based_workbook.py</a></td>
+</tr>
+</tbody>
+</table>
 <h2 id="location-matrix">Location matrix<a class="headerlink" href="#location-matrix" title="Permanent link">&para;</a></h2>
 <p>A wide view of the same sample plan: one column per clause and Annex A control, one row per location. See the <a href="../location-matrix/">location matrix</a> page for a transposed preview and a key.</p>
 <table>
@@ -1084,6 +1157,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>scripts/requirements.txt
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>python3<span class="w"> </span>scripts/generate_internal_audit_plan.py
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>python3<span class="w"> </span>scripts/generate_control_list_workbook.py
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>python3<span class="w"> </span>scripts/generate_control_based_workbook.py<span class="w"> </span>--page
 </code></pre></div>
 <p>Python 3 with <code>openpyxl</code> and <code>python-docx</code> is required only if you want to regenerate the files.</p>
 
