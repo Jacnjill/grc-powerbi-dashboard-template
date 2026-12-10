@@ -45,10 +45,11 @@ let
             let
                 v = Text.Trim(_)
             in
-                if List.Contains({"UK", "GB", "United Kingdom", "Great Britain"}, v) then "United Kingdom"
-                else if List.Contains({"ES", "Spain", "España", "Espana"}, v) then "Spain"
-                else if List.Contains({"FR", "France"}, v) then "France"
-                else if List.Contains({"DE", "Germany", "Deutschland"}, v) then "Germany"
+                // Map the codes and spellings your source uses to one entity name. Replace with your own.
+                if List.Contains({"HQ", "Headquarters", "Head office"}, v) then "HQ"
+                else if List.Contains({"EA", "Entity A", "EntityA"}, v) then "Entity A"
+                else if List.Contains({"EB", "Entity B", "EntityB"}, v) then "Entity B"
+                else if List.Contains({"EC", "Entity C", "EntityC"}, v) then "Entity C"
                 else v,
             type text
         }}

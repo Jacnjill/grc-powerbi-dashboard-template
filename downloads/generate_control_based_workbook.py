@@ -11,7 +11,7 @@ Run from the repository root:
 
 Outputs:
     sample-data/internal-audit-planner/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx
-    docs/internal-audit-planner/control-based-schedule.md   (with --page)
+    docs/plan/worked-schedule.md   (with --page; every line of the page, including its links, comes from here)
 """
 from __future__ import annotations
 
@@ -33,19 +33,19 @@ from generate_control_list_workbook import CONTROLS  # noqa: E402  (ISO 27001:20
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "sample-data" / "internal-audit-planner" / "Internal_Audit_Plan_Control_Based_SAMPLE.xlsx"
-PAGE = ROOT / "docs" / "internal-audit-planner" / "control-based-schedule.md"
+PAGE = ROOT / "docs" / "plan" / "worked-schedule.md"
 
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep"]
 YEARS = [2027, 2028, 2029]
-ENTITIES = ["UK", "FR", "DE", "ES"]
+ENTITIES = ["HQ", "EA", "EB", "EC"]
 SITES = {  # site -> entity (Example Org)
-    "HQ (UK)": "UK", "UK Site A": "UK", "UK Site B": "UK",
-    "Entity FR office": "FR",
-    "Entity DE Site 1": "DE", "Entity DE Site 2": "DE",
-    "Entity ES office": "ES",
+    "HQ": "HQ", "HQ Site 2": "HQ", "HQ Site 3": "HQ",
+    "Entity A office": "EA",
+    "Entity B Site 1": "EB", "Entity B Site 2": "EB",
+    "Entity C office": "EC",
 }
 PER_SITE = {"Physical Security", "Local IT"}
-PER_ENTITY = {"Asset Management and BYOD", "Supplier Management", "HR Security", "Data Protection"}
+PER_ENTITY = {"Asset and Endpoint Management", "Supplier Management", "HR Security", "Data Protection"}
 
 HOME_AUDITS = {  # home audit -> controls tested in it (one home per control)
     'ISMS: Context (Clause 4)': ['4.1', '4.2', '4.3', '4.4', 'A.5.5', 'A.5.6'],
@@ -58,16 +58,16 @@ HOME_AUDITS = {  # home audit -> controls tested in it (one home per control)
     'ISMS: Improvement (Clause 10)': ['10.1', '10.2'],
     'Information Classification': ['A.5.14'],
     'Incident Management': ['A.5.28'],
-    'Problem Management': ['A.5.27'],
+    'Post-Incident Review': ['A.5.27'],
     'Disaster Recovery': ['A.5.29'],
     'Project Management': ['A.5.8'],
     'Software Engineering': ['A.8.4', 'A.8.24', 'A.8.27', 'A.8.28', 'A.8.31', 'A.8.32', 'A.8.33', 'A.8.34'],
     'IT Applications': ['A.5.30', 'A.8.2', 'A.8.6', 'A.8.16', 'A.8.18', 'A.8.23', 'A.8.26', 'A.8.29'],
     'IT Operations': ['A.8.7', 'A.8.14', 'A.8.17', 'A.8.19', 'A.8.21', 'A.8.22'],
     'Cyber and Cryptography': ['A.5.1', 'A.5.2', 'A.5.3'],
-    'Client Onboarding and Access Lockdown': ['A.5.37', 'A.8.3', 'A.8.30'],
-    'Client Services Systems': ['A.8.5', 'A.8.15', 'A.8.25'],
-    'Asset Management and BYOD': ['A.5.9', 'A.5.10', 'A.5.11', 'A.5.16', 'A.8.1', 'A.8.8', 'A.8.12', 'A.8.13'],
+    'Customer Onboarding and Access': ['A.5.37', 'A.8.3', 'A.8.30'],
+    'Customer-Facing Systems': ['A.8.5', 'A.8.15', 'A.8.25'],
+    'Asset and Endpoint Management': ['A.5.9', 'A.5.10', 'A.5.11', 'A.5.16', 'A.8.1', 'A.8.8', 'A.8.12', 'A.8.13'],
     'Supplier Management': ['A.5.19', 'A.5.20', 'A.5.21', 'A.5.22', 'A.5.23'],
     'HR Security': ['A.6.1', 'A.6.2', 'A.6.4', 'A.6.5', 'A.6.6', 'A.6.7', 'A.6.8'],
     'Data Protection': ['A.5.12', 'A.5.13', 'A.5.24', 'A.5.25', 'A.5.31', 'A.5.32', 'A.5.33', 'A.5.34', 'A.6.3'],
@@ -85,31 +85,31 @@ OVERRIDE_REASON = 'Certification body observation (example) - manual bump'
 REF_ORDER = ['4.1', '4.2', '4.3', '4.4', '5.1', '5.2', '5.3', '6.1', '6.2', '6.3', '7.1', '7.2', '7.3', '7.4', '7.5', '8.1', '8.2', '8.3', '9.1', '9.2', '9.3', '10.1', '10.2', 'A.5.1', 'A.5.2', 'A.5.3', 'A.5.4', 'A.5.5', 'A.5.6', 'A.5.7', 'A.5.8', 'A.5.9', 'A.5.10', 'A.5.11', 'A.5.12', 'A.5.13', 'A.5.14', 'A.5.15', 'A.5.16', 'A.5.17', 'A.5.18', 'A.5.19', 'A.5.20', 'A.5.21', 'A.5.22', 'A.5.23', 'A.5.24', 'A.5.25', 'A.5.26', 'A.5.27', 'A.5.28', 'A.5.29', 'A.5.30', 'A.5.31', 'A.5.32', 'A.5.33', 'A.5.34', 'A.5.35', 'A.5.36', 'A.5.37', 'A.6.1', 'A.6.2', 'A.6.3', 'A.6.4', 'A.6.5', 'A.6.6', 'A.6.7', 'A.6.8', 'A.7.1', 'A.7.2', 'A.7.3', 'A.7.4', 'A.7.5', 'A.7.6', 'A.7.7', 'A.7.8', 'A.7.9', 'A.7.10', 'A.7.11', 'A.7.12', 'A.7.13', 'A.7.14', 'A.8.1', 'A.8.2', 'A.8.3', 'A.8.4', 'A.8.5', 'A.8.6', 'A.8.7', 'A.8.8', 'A.8.9', 'A.8.10', 'A.8.11', 'A.8.12', 'A.8.13', 'A.8.14', 'A.8.15', 'A.8.16', 'A.8.17', 'A.8.18', 'A.8.19', 'A.8.20', 'A.8.21', 'A.8.22', 'A.8.23', 'A.8.24', 'A.8.25', 'A.8.26', 'A.8.27', 'A.8.28', 'A.8.29', 'A.8.30', 'A.8.31', 'A.8.32', 'A.8.33', 'A.8.34']
 
 AUDIT_SCHEDULE = [  # audit, month, reason, scope - one row per home audit, ordered by month
-    ("ISMS: Context (Clause 4)", "Jan", "ISMS order: context (clause 4) opens the cycle.", "UK only"),
-    ("Data Protection", "Jan", "4 High controls, so Jan-Apr. Per entity incl. FR/DE/ES (allowed in Jan).", "UK + FR/DE/ES"),
-    ("Incident Management", "Jan", "UK only, 1 control; light add-on to balance Jan.", "UK only"),
-    ("ISMS: Leadership (Clause 5)", "Feb", "ISMS order: leadership straight after context.", "UK only"),
-    ("ISMS: Planning (Clause 6)", "Feb", "ISMS order: planning/risk early; 1 High.", "UK only"),
-    ("Asset Management and BYOD", "Feb", "6 High controls (joint most), so Jan-Apr. Per entity incl. FR/DE/ES.", "UK + FR/DE/ES"),
-    ("Physical Security", "Mar", "6 High controls and the largest audit (15 controls), so Jan-Apr with its own month. Site visits incl. FR/DE/ES.", "UK + FR/DE/ES"),
-    ("Information Classification", "Mar", "UK only, 1 control; light pairing with Physical Security.", "UK only"),
-    ("Local IT", "Apr", "4 High controls, so Jan-Apr. Site visits incl. FR/DE/ES; kept apart from Physical Security to spread load.", "UK + FR/DE/ES"),
-    ("Supplier Management", "Apr", "3 High controls, so Jan-Apr. Per entity incl. FR/DE/ES.", "UK + FR/DE/ES"),
-    ("ISMS: Support (Clause 7)", "May", "ISMS order: support after planning; no Highs, so after the High-heavy Jan-Apr block.", "UK only"),
-    ("ISMS: Operation (Clause 8)", "May", "ISMS order: operation after support; 1 High (Jan-Apr already full).", "UK only"),
-    ("Disaster Recovery", "May", "UK only, 1 control; balances May.", "UK only"),
-    ("Problem Management", "Jun", "UK only, 1 control; balances Jun.", "UK only"),
-    ("Client Onboarding and Access Lockdown", "Jun", "UK only, no Highs; balances Jun.", "UK only"),
-    ("HR Security", "Jun", "No Highs. Per entity incl. FR/DE/ES, so must be Jan-Jun or Sep; Jun is the last pre-summer slot.", "UK + FR/DE/ES"),
-    ("Cyber and Cryptography", "Jul", "UK only, so can run in Jul; 1 High (Jan-Apr already full).", "UK only"),
-    ("Client Services Systems", "Jul", "UK only, so can run in Jul; 1 High (Jan-Apr already full).", "UK only"),
-    ("IT Operations", "Jul", "UK only, so can run in Jul; no Highs.", "UK only"),
-    ("ISMS: Performance Evaluation (Clause 9)", "Aug", "ISMS order: performance evaluation incl. management review (9.3) in Aug-Sep.", "UK only"),
-    ("ISMS: Internal Audit (Clause 9.2)", "Aug", "ISMS order: internal audit (9.2) in Aug-Sep, once most of the year's audits are done.", "UK only"),
-    ("Software Engineering", "Aug", "UK only, so can run in Aug; 1 High (Jan-Apr already full).", "UK only"),
-    ("ISMS: Improvement (Clause 10)", "Sep", "ISMS order: improvement (clause 10) closes the cycle.", "UK only"),
-    ("Project Management", "Sep", "UK only, 1 control; balances Sep.", "UK only"),
-    ("IT Applications", "Sep", "UK only; 1 High (Jan-Apr already full); balances Sep.", "UK only"),
+    ("ISMS: Context (Clause 4)", "Jan", "ISMS order: context (clause 4) opens the cycle.", "HQ only"),
+    ("Data Protection", "Jan", "4 High controls, so Jan-Apr. Per entity incl. overseas entities (allowed in Jan).", "HQ + Entities A-C"),
+    ("Incident Management", "Jan", "HQ only, 1 control; light add-on to balance Jan.", "HQ only"),
+    ("ISMS: Leadership (Clause 5)", "Feb", "ISMS order: leadership straight after context.", "HQ only"),
+    ("ISMS: Planning (Clause 6)", "Feb", "ISMS order: planning/risk early; 1 High.", "HQ only"),
+    ("Asset and Endpoint Management", "Feb", "6 High controls (joint most), so Jan-Apr. Per entity incl. overseas entities.", "HQ + Entities A-C"),
+    ("Physical Security", "Mar", "6 High controls and the largest audit (15 controls), so Jan-Apr with its own month. Site visits incl. overseas entities.", "HQ + Entities A-C"),
+    ("Information Classification", "Mar", "HQ only, 1 control; light pairing with Physical Security.", "HQ only"),
+    ("Local IT", "Apr", "4 High controls, so Jan-Apr. Site visits incl. overseas entities; kept apart from Physical Security to spread load.", "HQ + Entities A-C"),
+    ("Supplier Management", "Apr", "3 High controls, so Jan-Apr. Per entity incl. overseas entities.", "HQ + Entities A-C"),
+    ("ISMS: Support (Clause 7)", "May", "ISMS order: support after planning; no Highs, so after the High-heavy Jan-Apr block.", "HQ only"),
+    ("ISMS: Operation (Clause 8)", "May", "ISMS order: operation after support; 1 High (Jan-Apr already full).", "HQ only"),
+    ("Disaster Recovery", "May", "HQ only, 1 control; balances May.", "HQ only"),
+    ("Post-Incident Review", "Jun", "HQ only, 1 control; balances Jun.", "HQ only"),
+    ("Customer Onboarding and Access", "Jun", "HQ only, no Highs; balances Jun.", "HQ only"),
+    ("HR Security", "Jun", "No Highs. Per entity incl. overseas entities, so must be Jan-Jun or Sep; Jun is the last pre-summer slot.", "HQ + Entities A-C"),
+    ("Cyber and Cryptography", "Jul", "HQ only, so can run in Jul; 1 High (Jan-Apr already full).", "HQ only"),
+    ("Customer-Facing Systems", "Jul", "HQ only, so can run in Jul; 1 High (Jan-Apr already full).", "HQ only"),
+    ("IT Operations", "Jul", "HQ only, so can run in Jul; no Highs.", "HQ only"),
+    ("ISMS: Performance Evaluation (Clause 9)", "Aug", "ISMS order: performance evaluation incl. management review (9.3) in Aug-Sep.", "HQ only"),
+    ("ISMS: Internal Audit (Clause 9.2)", "Aug", "ISMS order: internal audit (9.2) in Aug-Sep, once most of the year's audits are done.", "HQ only"),
+    ("Software Engineering", "Aug", "HQ only, so can run in Aug; 1 High (Jan-Apr already full).", "HQ only"),
+    ("ISMS: Improvement (Clause 10)", "Sep", "ISMS order: improvement (clause 10) closes the cycle.", "HQ only"),
+    ("Project Management", "Sep", "HQ only, 1 control; balances Sep.", "HQ only"),
+    ("IT Applications", "Sep", "HQ only; 1 High (Jan-Apr already full); balances Sep.", "HQ only"),
 ]
 
 AUDITS = [a for a, _, _, _ in AUDIT_SCHEDULE]
@@ -127,7 +127,7 @@ def places_for(audit: str) -> list[tuple[str, str]]:
         return [(e, s) for s, e in SITES.items()]
     if audit in PER_ENTITY:
         return [(e, "") for e in ENTITIES]
-    return [("UK", "HQ (UK)")]
+    return [("HQ", "HQ")]
 
 
 def suggested(c: str) -> str:
@@ -200,6 +200,43 @@ def mirror(findings):
     return out
 
 
+MONTH_NAME = {"Jan": "January", "Feb": "February", "Mar": "March", "Apr": "April", "May": "May",
+              "Jun": "June", "Jul": "July", "Aug": "August", "Sep": "September"}
+NONE_RECORDED = "None recorded"
+EXAMPLE_ID = "2027-7"  # the row pre-filled in the example Word report
+SCOPE_LABEL = {"HQ only": "HQ", "HQ + Entities A-C": "HQ and Entities A, B and C"}
+MERGE_COLS = ["Audit_ID", "Year", "Scheduled_Month", "Home_Audit", "Entity_Site", "Previous_Audit_IDs",
+              "Previous_Audit_Titles", "Control_ID", "Control_Name", "Theme", "Priority", "Operation"]
+
+
+def merge_rows(rows, findings):
+    """One row per control-audit (control due in a year), numbered YEAR-n in schedule order."""
+    order = {c: i for i, c in enumerate(REF_ORDER)}
+    hist = {}
+    for aid, _y, _e, _s, title, c, _res in findings:
+        h = hist.setdefault(c, ([], []))
+        if aid not in h[0]:
+            h[0].append(aid)
+        if title not in h[1]:
+            h[1].append(title)
+    out = []
+    for yi, year in enumerate(YEARS):
+        due = [r for r in rows if r["years"][yi] == "Y"]
+        due.sort(key=lambda r: (MON.index(r["month"]), AUDITS.index(r["home"]), order[r["id"]]))
+        for n, r in enumerate(due, 1):
+            ids, titles = hist.get(r["id"], ([], []))
+            out.append({
+                "Audit_ID": f"{year}-{n}", "Year": year, "Scheduled_Month": MONTH_NAME[r["month"]],
+                "Home_Audit": r["home"], "Entity_Site": SCOPE_LABEL[SCOPE_OF[r["home"]]],
+                "Previous_Audit_IDs": ", ".join(ids) or NONE_RECORDED,
+                "Previous_Audit_Titles": ", ".join(titles) or NONE_RECORDED,
+                "Control_ID": r["id"], "Control_Name": r["name"], "Theme": r["theme"],
+                "Priority": r["fin"],
+                "Operation": "Physical" if r["home"] == "Physical Security" else ("Local" if r["id"] in LOCAL else "Central"),
+            })
+    return out
+
+
 # ---------------------------------------------------------------- styling (plain)
 HFILL = PatternFill("solid", fgColor="D9D9D9")
 INP = PatternFill("solid", fgColor="FFF2CC")
@@ -237,7 +274,7 @@ CC = "'Control Coverage Plan'"
 PF = "'Previous Findings'"
 
 
-def build(findings) -> Path:
+def build(findings, rows) -> Path:
     wb = Workbook()
 
     # ------------------------------------------------ README
@@ -255,12 +292,13 @@ def build(findings) -> Path:
         "Control List - working: finding counts, suggested and final priority, home audit, rotation, year flags and audit month.",
         "Previous Findings - working: one row per past audit result. Replace with your own data.",
         "Checks - every line should read OK.",
+        "Mail Merge Source - one row per control-audit with an Audit_ID, ready for the Word mail-merge report template. Values, not formulas, so Word can read them.",
         "Lists - drop-down values.",
         "",
         "RULES",
         "Priority: any minor NC, major NC or open trail = High; otherwise any OFI, or a clause = Medium; otherwise Low. Manual overrides need a reason.",
         "Frequency: High every year; Medium two years in three; Low once in three years (rotation spreads Medium and Low evenly).",
-        "Months: January to September only. Audits that include FR, DE or ES sites never run in July or August. One month per audit, the same in each year.",
+        "Months: January to September only. Audits that include the overseas entities (A, B, C) never run in July or August. One month per audit, the same in each year.",
         "",
         "Input cells are shaded pale yellow. All other cells are formulas.",
     ]
@@ -283,8 +321,8 @@ def build(findings) -> Path:
         asch.cell(i, 6, f'=COUNTIFS({CL}!$O$3:$O${LAST},$A{i},{CL}!$J$3:$J${LAST},"High")')
         for j, col in enumerate("QRS"):
             asch.cell(i, 7 + j, f'=COUNTIFS({CL}!$O$3:$O${LAST},$A{i},{CL}!${col}$3:${col}${LAST},"Y")')
-        asch.cell(i, 10, f'=IF($B{i}="","NO MONTH",IF(AND($D{i}<>"UK only",OR($B{i}="Jul",$B{i}="Aug")),'
-                         f'"BREACH: FR/DE/ES in Jul/Aug",IF(ISNA(MATCH($B{i},Lists!$H$2:$H$10,0)),"BREACH: outside Jan-Sep","OK")))')
+        asch.cell(i, 10, f'=IF($B{i}="","NO MONTH",IF(AND($D{i}<>"HQ only",OR($B{i}="Jul",$B{i}="Aug")),'
+                         f'"BREACH: overseas in Jul/Aug",IF(ISNA(MATCH($B{i},Lists!$H$2:$H$10,0)),"BREACH: outside Jan-Sep","OK")))')
     r = NA + 2
     asch.cell(r, 1, "Total controls (expect 116)").font = BOLD
     asch.cell(r, 5, f"=SUM(E2:E{NA})")
@@ -360,7 +398,7 @@ def build(findings) -> Path:
     ver = [
         ("Due controls with a blank month", f'=SUMPRODUCT(({anyY}>0)*({rng("U")}=""))'),
         ("Controls never audited in 2027-2029", f"=SUMPRODUCT(--({anyY}=0))"),
-        ("FR/DE/ES audits in Jul/Aug", f'=COUNTIF({AS}!$J$2:$J${NA},"BREACH*")'),
+        ("Overseas-entity audits in Jul/Aug", f'=COUNTIF({AS}!$J$2:$J${NA},"BREACH*")'),
         ("High controls not set in every year", f'=SUMPRODUCT(({rng("J")}="High")*({anyY}<3))'),
         ("Home audits with no row in Audit Schedule",
          f'=SUMPRODUCT(({rng("O")}<>"")*ISNA(MATCH({rng("O")},{AS}!$A$2:$A${NA},0)))'),
@@ -377,7 +415,7 @@ def build(findings) -> Path:
     cl["A1"] = ("Control List (working) - one row per clause and Annex A control. Pale yellow = input. "
                 "Priority: NC/trail > 0 = High; else OFI > 0 or clause = Medium; else Low.")
     cl["A1"].font = BOLD
-    heads = ["#", "Control ID", "Control / clause name", "Theme", "Location", "NC/Trail count", "OFI count",
+    heads = ["#", "Control ID", "Control / clause name", "Theme", "Operation", "NC/Trail count", "OFI count",
              "Suggested priority", "Priority override (input)", "Priority (final)", "Priority reason",
              "Previous audits", "Audit IDs", "Suggested home audit", "Home audit (final, input)", "Rotation",
              "2027", "2028", "2029", "Manual bump reason (input)", "Audit month"]
@@ -436,7 +474,7 @@ def build(findings) -> Path:
         ("Home audits not in the Audit Schedule", f"={CC}!M31", None, "zero"),
         ("Due controls with a blank month", f"={CC}!M27", None, "zero"),
         ("Controls never audited in 2027-2029", f"={CC}!M28", None, "zero"),
-        ("FR/DE/ES audits in Jul/Aug", f"={CC}!M29", None, "zero"),
+        ("Overseas-entity audits in Jul/Aug", f"={CC}!M29", None, "zero"),
         ("High controls not set in every year", f"={CC}!M30", None, "zero"),
         ("Months with fewer than 2 or more than 3 audits", f"={CC}!M32", None, "zero"),
         ("Control Coverage Plan rows not OK", f'=COUNTA({CC}!J2:J{NCC})-COUNTIF({CC}!J2:J{NCC},"OK")', None, "zero"),
@@ -453,12 +491,21 @@ def build(findings) -> Path:
         ck.cell(k, 5, {"eq": f'=IF(C{k}=D{k},"OK","MISMATCH")', "zero": f'=IF(C{k}=0,"OK","FAIL")', "info": '="INFO"'}[kind])
     flag_bad(ck, "E2:E30", "E2")
 
+    # ------------------------------------------------ Mail Merge Source (values, so Word can read them)
+    ms = wb.create_sheet("Mail Merge Source")
+    header(ms, 1, MERGE_COLS, [10, 6, 12, 34, 26, 30, 40, 10, 48, 14, 9, 9])
+    for i, rec in enumerate(merge_rows(rows, findings), 2):
+        for j, col in enumerate(MERGE_COLS, 1):
+            ms.cell(i, j, rec[col])
+    ms.freeze_panes = "A2"
+    ms.auto_filter.ref = f"A1:{L(len(MERGE_COLS))}{ms.max_row}"
+
     # ------------------------------------------------ Lists
     ls = wb.create_sheet("Lists")
     cols = {"A": ("Audit", AUDITS), "B": ("Scope", [SCOPE_OF[a] for a in AUDITS]),
             "D": ("Priority", ["High", "Medium", "Low"]), "E": ("Result code", ["MEETS", "OFI", "MINNC", "TRAIL", "MAJNC"]),
             "F": ("Entity", ENTITIES), "G": ("Site", list(SITES)), "H": ("Month (Jan-Sep)", MON),
-            "I": ("Location", ["Central", "Local"])}
+            "I": ("Operation", ["Central", "Local"])}
     for col, (h, vals) in cols.items():
         ls[f"{col}1"] = h
         ls[f"{col}1"].font, ls[f"{col}1"].fill = BOLD, HFILL
@@ -479,62 +526,86 @@ def build(findings) -> Path:
 
 
 def write_page(rows, findings) -> Path:
-    """Render the three outputs as Markdown tables for the documentation site."""
+    """Render the worked schedule as Markdown. Every line, including links, is generated here."""
     by_aud = {a: [r for r in rows if r["home"] == a] for a in AUDITS}
-    yr = [[sum(r["years"][i] == "Y" for r in rows) for i in range(3)]]
+    yr = [sum(r["years"][i] == "Y" for r in rows) for i in range(3)]
+    merge = merge_rows(rows, findings)
     lines = [
-        "---", "comments: true", "---", "",
-        "# Control-based schedule (worked example)", "",
-        "This page shows the worked control-based schedule for the fictional Example Org, as tables you can "
-        "read in a browser. The same data, with live formulas, is in the "
+        "---", "comments: true",
+        "purpose: Show the finished three-year, control-based audit schedule for the fictional Example Org, in the browser.",
+        "roles: [auditor, grc, ciso]",
+        "inputs: Previous audit results, the Control List priorities and one month per home audit.",
+        "outputs: An Audit Schedule, a Control Coverage Plan for all 116 controls, coverage checks and a mail-merge source.",
+        "tools: A web browser, or Excel for Microsoft 365 / Excel 2021+ for the workbook.",
+        "downloads: [Internal_Audit_Plan_Control_Based_SAMPLE.xlsx]",
+        "next: {title: Schedule the year (Excel formulas), url: schedule-formulas.md}",
+        "---", "",
+        "<!-- Generated by scripts/generate_control_based_workbook.py --page. Edit the generator, not this file. -->", "",
+        "# Worked schedule (control-based, 2027–2029)", "",
+        "This is the **default sample** for the Internal Audit Planner. The same data, with live formulas, is in the "
         "[control-based workbook](../downloads/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx). "
-        "How each formula works is explained on [How it was built](how-it-was-built.md).", "",
+        "Each formula is explained in the [formula reference](formula-reference.md); the month-by-month and "
+        "one-row-per-control views are built with the [schedule formulas](schedule-formulas.md); and each "
+        "control-audit becomes a report through the [audit report template](../run/audit-report-template.md). "
+        "The page is one step of the [end-to-end worked example](../start-here/worked-example.md).", "",
         "Each control has one home audit. Each audit has one month, used in 2027, 2028 and 2029. "
         "A control is audited in a year when its priority and rotation make it due that year.", "",
         "## Audit Schedule", "",
-        "One row per audit, in month order. Audits that include FR, DE or ES sites run between January and June or in September.", "",
+        "One row per audit, in month order. Audits that include the overseas entities (A, B and C) run between "
+        "January and June or in September.", "",
         "| Audit | Month | Scope | Controls | High | 2027 | 2028 | 2029 | Reason |",
         "| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |",
     ]
     for a, m, reason, scope in AUDIT_SCHEDULE:
         rs = by_aud[a]
         due = [sum(r["years"][i] == "Y" for r in rs) for i in range(3)]
-        lines.append(f"| {a} | {m} | {scope} | {len(rs)} | {sum(r['fin'] == 'High' for r in rs)} | "
-                     f"{due[0]} | {due[1]} | {due[2]} | {reason} |")
-    lines += ["", "## Control Coverage Plan", "",
-              "One row per clause and Annex A control, in standard order. The year columns show the month in which the "
-              "control is audited; a blank cell means it is not due that year.", "",
-              "| Control | Name | Priority | Frequency | Tested in | 2027 | 2028 | 2029 | Times |",
-              "| --- | --- | --- | --- | --- | --- | --- | --- | ---: |"]
-    freq = {"High": "Every year", "Medium": "2 in 3 years", "Low": "Once in 3 years"}
-    for r in rows:
-        s = r["sched"]
-        lines.append(f"| {r['id']} | {r['name']} | {r['fin']} | {freq[r['fin']]} | {r['home']} | "
-                     f"{s[0]} | {s[1]} | {s[2]} | {sum(1 for x in s if x)} |")
+        lines.append(f"| {a} | {m} | {scope.replace('A-C', 'A–C')} | {len(rs)} | {sum(r['fin'] == 'High' for r in rs)} | "
+                     f"{due[0]} | {due[1]} | {due[2]} | {reason.replace('Jan-', 'Jan–').replace('Aug-', 'Aug–')} |")
     covered = sum(1 for r in rows if "Y" in r["years"])
     lines += ["", "## Coverage summary", "",
               "| Year | Controls audited | High | Medium | Low |", "| --- | ---: | ---: | ---: | ---: |"]
     for i, y in enumerate(YEARS):
         c = Counter(r["fin"] for r in rows if r["years"][i] == "Y")
-        lines.append(f"| {y} | {yr[0][i]} | {c['High']} | {c['Medium']} | {c['Low']} |")
-    lines.append(f"| Total | {sum(yr[0])} | | | |")
+        lines.append(f"| {y} | {yr[i]} | {c['High']} | {c['Medium']} | {c['Low']} |")
+    lines.append(f"| Total | {sum(yr)} | | | |")
     lines += ["", f"Coverage after three years: **{covered} of {len(rows)}** controls.", "",
               "Controls audited per month:", "",
               "| Month | 2027 | 2028 | 2029 | Audits |", "| --- | ---: | ---: | ---: | ---: |"]
     for m in MON:
         v = [sum(1 for r in rows if r["sched"][i] == m) for i in range(3)]
         lines.append(f"| {m} | {v[0]} | {v[1]} | {v[2]} | {sum(1 for a in AUDITS if MONTH_OF[a] == m)} |")
-    pri = Counter(r["fin"] for r in rows)
-    intl_summer = sum(1 for a in AUDITS if SCOPE_OF[a] != "UK only" and MONTH_OF[a] in ("Jul", "Aug"))
+    intl_summer = sum(1 for a in AUDITS if SCOPE_OF[a] != "HQ only" and MONTH_OF[a] in ("Jul", "Aug"))
     lines += ["", "Checks (all should be zero):", "",
               "| Check | Result |", "| --- | ---: |",
               f"| Due controls with no month | {sum(1 for r in rows for s, y in zip(r['sched'], r['years']) if y == 'Y' and not s)} |",
-              f"| Controls never audited in 2027-2029 | {len(rows) - covered} |",
-              f"| FR/DE/ES audits in July or August | {intl_summer} |",
+              f"| Controls never audited in 2027–2029 | {len(rows) - covered} |",
+              f"| Overseas-entity audits in July or August | {intl_summer} |",
               f"| High controls not due every year | {sum(1 for r in rows if r['fin'] == 'High' and r['years'] != ['Y', 'Y', 'Y'])} |",
+              "", "## Control Coverage Plan", "",
+              "One row per clause and Annex A control, in standard order. The year columns show the month in which the "
+              "control is audited; a blank cell means it is not due that year.", "",
+              '??? note "Full table: 116 controls"', "",
+              "    | Control | Name | Priority | Frequency | Tested in | 2027 | 2028 | 2029 | Times |",
+              "    | --- | --- | --- | --- | --- | --- | --- | --- | ---: |"]
+    freq = {"High": "Every year", "Medium": "2 in 3 years", "Low": "Once in 3 years"}
+    for r in rows:
+        s = r["sched"]
+        lines.append(f"    | {r['id']} | {r['name']} | {r['fin']} | {freq[r['fin']]} | {r['home']} | "
+                     f"{s[0]} | {s[1]} | {s[2]} | {sum(1 for x in s if x)} |")
+    ex = next(x for x in merge if x["Audit_ID"] == EXAMPLE_ID)
+    pri = Counter(r["fin"] for r in rows)
+    lines += ["", "## Mail Merge Source", "",
+              f"The workbook's **Mail Merge Source** tab has one row per control-audit ({len(merge)} rows, numbered "
+              "`YEAR-n` in schedule order). It is the data source for the Word report template. The first rows:", "",
+              "| " + " | ".join(MERGE_COLS[:8]) + " |", "| " + " | ".join(["---"] * 8) + " |"]
+    for x in merge[:6]:
+        lines.append("| " + " | ".join(str(x[c]) for c in MERGE_COLS[:8]) + " |")
+    lines += ["", f"The [example report](../downloads/Control_Based_Audit_Template_EXAMPLE_{EXAMPLE_ID}.docx) is row "
+              f"`{EXAMPLE_ID}`: {ex['Control_ID']} {ex['Control_Name']}, {ex['Home_Audit']}, {ex['Scheduled_Month']} {ex['Year']}.",
               "", "## The working behind it", "",
-              f"- **Previous Findings** holds {len(findings)} fictional results from 2024-2026 (audit IDs EX-24-001 onwards). "
-              "Each row is one control tested in one audit, with a result: MEETS, OFI, MINNC, TRAIL or MAJNC.",
+              f"- **Previous Findings** holds {len(findings)} fictional results from 2024–2026 (audit IDs EX-24-001 onwards). "
+              "Each row is one control tested in one audit, with a result: MEETS, OFI, MINNC, TRAIL or MAJNC "
+              "(see [finding codes](../track/finding-codes.md)).",
               f"- **Control List** counts each control's NCs, trails and OFIs and sets the priority: any NC or trail is High; "
               f"otherwise any OFI, or a clause, is Medium; otherwise Low. Three controls have a manual override. "
               f"Result: {pri['High']} High, {pri['Medium']} Medium, {pri['Low']} Low.",
@@ -544,6 +615,8 @@ def write_page(rows, findings) -> Path:
               "final choice is an input. Clauses go to the ISMS audits; local controls go to audits with no site in the name.",
               "- The **Audit Schedule** gives each audit one month. The **Audit month** on the Control List is an XLOOKUP of "
               "the home audit, and the Control Coverage Plan shows that month in each year the control is due.",
+              "- Clause 9.2 sits in **August** in this sample, after most of the year's audits. The [method](method.md#when-to-audit-clause-92) "
+              "explains when to hold it in January instead.",
               "- The **Checks** tab in the workbook repeats the checks above with live formulas.", ""]
     PAGE.write_text("\n".join(lines), encoding="utf-8")
     return PAGE
@@ -556,7 +629,7 @@ def main() -> None:
     rows = mirror(findings)
     for r in rows:
         assert r["sug"] == suggested(r["id"]), r["id"]
-    print("Wrote", build(findings))
+    print("Wrote", build(findings, rows))
     if "--page" in sys.argv:
         print("Wrote", write_page(rows, findings))
 

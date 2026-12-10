@@ -12,7 +12,7 @@
 //   Dim Date[Date] → Fact Findings[Target_Date]     (inactive)
 //   Dim Date[Date] → Fact Findings[Closed_Date]     (inactive)
 //
-// All comments are in UK English. Thresholds live in the _Parameters folder
+// All comments are in British English. Thresholds live in the _Parameters folder
 // so you can retune rules without rewriting measures.
 // =============================================================================
 
@@ -43,7 +43,7 @@ _Param Days To Close Green = 45
 _Param Days To Close Amber = 90
 _Param Overdue Amber Cap = 4
 // KPI RAG helpers. Visual conditional formatting should use the same numbers
-// (see docs/05-theme-and-style.md).
+// (see docs/dashboard/theme-and-style.md).
 
 
 // -----------------------------------------------------------------------------
@@ -435,7 +435,7 @@ IF (
 
 Risk Candidate Score :=
 // 0–100 index for sorting the candidate table. Not a likelihood or impact.
-// Weights and bumps are documented in docs/04-risk-candidate-rules.md.
+// Weights and bumps are documented in docs/track/risk-candidate-rules.md.
 VAR RepeatFlag = [Flag Repeat NC]
 VAR AgeFlag = [Flag Ageing]
 VAR MaturityFlag = [Flag Low Maturity NC]
@@ -530,7 +530,7 @@ CALCULATE (
 )
 
 Derived Likelihood :=
-// 1–5, first-match bands. See docs/04-risk-candidate-rules.md.
+// 1–5, first-match bands. See docs/track/risk-candidate-rules.md.
 VAR RepeatEntities = [Entities With Open NC]
 VAR OpenNCs = [Open NC]
 VAR AgeFlag = [Flag Ageing]
@@ -592,3 +592,65 @@ CALCULATE ( [Open Findings], 'Fact Findings'[Severity] = "Critical" ) * 5
     + CALCULATE ( [Open Findings], 'Fact Findings'[Severity] = "High" ) * 4
     + CALCULATE ( [Open Findings], 'Fact Findings'[Severity] = "Medium" ) * 3
     + CALCULATE ( [Open Findings], 'Fact Findings'[Severity] = "Low" ) * 2
+
+
+// -----------------------------------------------------------------------------
+// Display folder: Audit coverage
+// Needs the optional Fact Audit Log query (powerquery/09-audit-log.m).
+// One row = one control due in one year of the audit programme. A control-audit
+// counts as tested once Report_Issued is filled in. Definitions, thresholds and
+// owners are on the KPIs and KRIs page (docs/report/kpis-and-kris.md).
+// -----------------------------------------------------------------------------
+
+Planned Control Audits :=
+COUNTROWS ( 'Fact Audit Log' )
+
+Planned Control Audits To Date :=
+CALCULATE (
+    COUNTROWS ( 'Fact Audit Log' ),
+    'Fact Audit Log'[Planned_Month] <= [As At Date]
+)
+
+Control Audits Tested :=
+CALCULATE (
+    COUNTROWS ( 'Fact Audit Log' ),
+    NOT ISBLANK ( 'Fact Audit Log'[Report_Issued] )
+)
+
+Control Audits Tested To Date :=
+CALCULATE (
+    [Control Audits Tested],
+    'Fact Audit Log'[Planned_Month] <= [As At Date]
+)
+
+Audit Coverage % :=
+// Tested vs planned, for control-audits whose planned month has passed.
+DIVIDE ( [Control Audits Tested To Date], [Planned Control Audits To Date] )
+
+Control Audits Behind Plan :=
+[Planned Control Audits To Date] - [Control Audits Tested To Date]
+
+High Controls Planned This Year :=
+CALCULATE (
+    COUNTROWS ( 'Fact Audit Log' ),
+    'Fact Audit Log'[Priority] = "High",
+    'Fact Audit Log'[Year] = YEAR ( [As At Date] )
+)
+
+High Controls Tested This Year :=
+CALCULATE (
+    [Control Audits Tested],
+    'Fact Audit Log'[Priority] = "High",
+    'Fact Audit Log'[Year] = YEAR ( [As At Date] )
+)
+
+Controls Not Yet Tested In Cycle :=
+// Distinct controls in the programme with no issued report in any year so far.
+VAR AllControls = DISTINCT ( 'Fact Audit Log'[Control_ID] )
+VAR Tested =
+    CALCULATETABLE (
+        DISTINCT ( 'Fact Audit Log'[Control_ID] ),
+        NOT ISBLANK ( 'Fact Audit Log'[Report_Issued] )
+    )
+RETURN
+    COUNTROWS ( EXCEPT ( AllControls, Tested ) )

@@ -1,7 +1,7 @@
 // =============================================================================
 // Query name: Dim Entity
 // Enable load. Small lookup of reporting entities. The sample uses four
-// countries plus a Group row for central owners. Extend EntityCatalogue
+// fictional entities plus a Group row for central owners. Extend EntityCatalogue
 // to match your organisation; do not leave short-code aliases only in
 // Fact Findings — keep this table as the authority for display names.
 // =============================================================================
@@ -14,10 +14,10 @@ let
             Entity_Sort = Int64.Type
         ],
         {
-            {"United Kingdom", "UK",      1},
-            {"Spain",          "Spain",   2},
-            {"France",         "France",  3},
-            {"Germany",        "Germany", 4},
+            {"HQ",             "HQ",      1},
+            {"Entity A",       "EA",      2},
+            {"Entity B",       "EB",      3},
+            {"Entity C",       "EC",      4},
             {"Group",          "Group",   9}
         }
     ),

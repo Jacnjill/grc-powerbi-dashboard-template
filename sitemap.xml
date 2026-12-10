@@ -5,75 +5,179 @@
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/01-source-workbook-spec/</loc>
-         <lastmod>2026-12-10</lastmod>
-    </url>
-    <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/02-data-model/</loc>
-         <lastmod>2026-12-10</lastmod>
-    </url>
-    <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/03-report-pages/</loc>
-         <lastmod>2026-12-10</lastmod>
-    </url>
-    <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/04-risk-candidate-rules/</loc>
-         <lastmod>2026-12-10</lastmod>
-    </url>
-    <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/05-theme-and-style/</loc>
-         <lastmod>2026-12-10</lastmod>
-    </url>
-    <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/06-build-checklist/</loc>
-         <lastmod>2026-12-10</lastmod>
-    </url>
-    <url>
          <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/downloads/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/</loc>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/about/changelog/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/audit-report-template/</loc>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/about/contributing/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/audit-schedule-formulas/</loc>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/about/licence/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/control-based-schedule/</loc>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/about/tags/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/downloads/</loc>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/dashboard/build-checklist/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/how-it-was-built/</loc>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/dashboard/data-model/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/how-to-use/</loc>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/dashboard/source-workbook/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/location-matrix/</loc>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/dashboard/theme-and-style/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/method/</loc>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/plan/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/sample-plan/</loc>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/plan/alternative-tiered-plan/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/internal-audit-planner/template-and-process/</loc>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/plan/build-the-plan/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/plan/formula-reference/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/plan/location-matrix/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/plan/method/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/plan/schedule-formulas/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/plan/soa-link-up/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/plan/worked-schedule/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/report/kpis-and-kris/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/report/management-review/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/report/report-pages/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/roles/ciso/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/roles/control-owner/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/roles/grc-analyst/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/roles/internal-auditor/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/roles/privacy-officer/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/roles/risk-manager/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/roles/security-engineer/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/roles/smb-owner/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/run/audit-process/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/run/audit-report-template/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/run/auditee-guide/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/run/follow-up-and-closure/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/run/technical-evidence-guide/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/run/timescales/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/start-here/choose-your-path/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/start-here/glossary/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/start-here/smb-quick-start/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/start-here/worked-example/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/track/finding-codes/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/track/findings-tracker/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/track/privacy-lens/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/track/risk-candidate-rules/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://jacnjill.github.io/grc-powerbi-dashboard-template/track/risk-workshop/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
 </urlset>
