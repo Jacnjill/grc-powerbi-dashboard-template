@@ -6,6 +6,8 @@ comments: true
 
 [Audit Schedule 2027-2029 formulas (9 Dec 2026)](audit-schedule-formulas.md#9-december-2026-audit-schedule-2027-2029-one-row-per-control-years-stacked)
 
+[Audit report template (Word + Mail Merge)](audit-report-template.md)
+
 A reusable, control-based approach to planning ISO/IEC 27001:2022 internal audits — one row per clause and Annex A control, prioritised by risk, and scheduled across a three-year cycle.
 
 The [sample plan](sample-plan.md) and the downloadable workbook are **fictional**. They belong to a made-up organisation called Example Org and must not be used as live evidence.
@@ -43,6 +45,7 @@ ISO/IEC 27001:2022 clause 9.2 requires a programme that takes into account impor
 - A [Control List workbook](how-it-was-built.md) (Excel 365, live formulas) that turns previous findings into priorities, a three-year rotation, home audits and an Audit Calendar, with a plain-English build guide.
 - A worked [control-based schedule](control-based-schedule.md): one month per audit, a three-year view of all 116 controls and a coverage summary, readable in the browser and as a [workbook](../downloads/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx).
 - [Audit Schedule (Auto) formulas](audit-schedule-formulas.md): month-by-month formulas for 2027-2029 that read the Control Coverage Plan and list the controls and audits due each month.
+- [Audit report template (Word + Mail Merge)](audit-report-template.md): one report per control, filled from a spreadsheet with Word mail merge.
 - [Downloads](downloads.md): Excel workbooks, CSV copies, Word templates, and the generator scripts.
 
 This section sits alongside the [Power BI dashboard template](../index.md). The planner produces the forward audit programme; the dashboard shows whether findings from that programme are actually being closed.
