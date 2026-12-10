@@ -17,10 +17,10 @@ let
 
     // Prefixes used in the sample workbook. Replace or extend for your entities.
     EntityBlocks = {
-        [Code = "UK",      Name = "United Kingdom"],
-        [Code = "Spain",   Name = "Spain"],
-        [Code = "France",  Name = "France"],
-        [Code = "Germany", Name = "Germany"]
+        [Code = "HQ", Name = "HQ"],
+        [Code = "EA", Name = "Entity A"],
+        [Code = "EB", Name = "Entity B"],
+        [Code = "EC", Name = "Entity C"]
     },
 
     SharedColumns = {"Control_ID", "Control_Name", "Annex_Category"},
@@ -36,7 +36,7 @@ let
 
     Unpivoted = Table.UnpivotOtherColumns(KeptShared, SharedColumns, "Attribute", "Value"),
 
-    // Split "UK_Maturity" → Entity_Code = "UK", Metric = "Maturity".
+    // Split "HQ_Maturity" → Entity_Code = "HQ", Metric = "Maturity".
     // Split on the first underscore so entity codes themselves may not contain "_".
     Split = Table.AddColumn(
         Unpivoted,

@@ -1,7 +1,7 @@
 // =============================================================================
 // Query name: Dim Date
 // Enable load. Mark as a date table on the Date column after load.
-// Fiscal year starts 1 April (common in the UK). Change FiscalYearStartMonth
+// Fiscal year starts 1 April (a common UK and public-sector year-end). Change FiscalYearStartMonth
 // if your organisation uses a different year-end.
 //
 // If pStartDate / pEndDate parameters exist, they are used. Otherwise the

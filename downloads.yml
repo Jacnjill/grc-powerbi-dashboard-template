@@ -1,0 +1,205 @@
+# Single source for every downloadable file on the site.
+# hooks.py copies each `src` into docs/downloads/ at build time and renders the
+# Downloads page from this list (placeholder: <!-- downloads:all -->).
+# `needs` is the software required to use the file; `built_by` is the script
+# that regenerates it; `page` is the site page that explains it. Files are served
+# at downloads/<file name>, except powerquery/ files, which keep their folder.
+
+groups:
+  - title: Internal Audit Planner – default kit
+    intro: >-
+      The canonical method: one row per clause and Annex A control, High / Medium / Low priority from previous
+      findings, one home audit per control and one month per audit. Start here.
+    files:
+      - src: sample-data/internal-audit-planner/Internal_Audit_Plan_Control_Based_SAMPLE.xlsx
+        desc: Default sample plan. Audit Schedule, Control Coverage Plan (116 controls, 2027–2029), Control List, Previous Findings, Checks and Mail Merge Source tabs.
+        needs: Excel for Microsoft 365 or Excel 2021+
+        built_by: scripts/generate_control_based_workbook.py
+        page: plan/worked-schedule.md
+      - src: sample-data/internal-audit-planner/Control_Based_Audit_Template_ISO27001_2022_DRAFT.docx
+        desc: Word report template with merge fields, one report per control-audit. Merge it from the Mail Merge Source tab.
+        needs: Microsoft Word (mail merge)
+        built_by: scripts/build_audit_template.py
+        page: run/audit-report-template.md
+      - src: sample-data/internal-audit-planner/Control_Based_Audit_Template_EXAMPLE_2027-7.docx
+        desc: The same template, pre-filled with Mail Merge Source row 2027-7 (A.5.24, Data Protection, January 2027).
+        needs: Word or any .docx viewer
+        built_by: scripts/build_audit_template.py
+        page: run/audit-report-template.md
+      - src: sample-data/internal-audit-planner/Internal_Audit_Process_TEMPLATE.docx
+        desc: Generic internal audit process (planning, evidence, reporting, follow-up, closure), aligned with the report template.
+        needs: Word or any .docx viewer
+        built_by: scripts/generate_internal_audit_plan.py
+        page: run/audit-process.md
+      - src: sample-data/internal-audit-planner/Clause_Control_Location_Matrix_SAMPLE.xlsx
+        desc: Location-by-control matrix of the default plan. One column per clause and Annex A control, one row per location.
+        needs: Excel, Google Sheets or LibreOffice
+        built_by: scripts/generate_internal_audit_plan.py
+        page: plan/location-matrix.md
+      - src: sample-data/internal-audit-planner/location_matrix.csv
+        desc: Long CSV of the location matrix (one row per location and control).
+        needs: Any spreadsheet or text editor
+        built_by: scripts/generate_internal_audit_plan.py
+        page: plan/location-matrix.md
+
+  - title: Findings tracker
+    intro: >-
+      The register that joins the planner and the dashboard. Its Internal Audit Findings tab uses the dashboard's
+      column names, plus Audit_ID and Result_Code from the audit report.
+    files:
+      - src: sample-data/Findings_Tracker_TEMPLATE.xlsx
+        desc: Internal Audit Findings, Audit Trails, SoA, Audit Log, Code Map and Lists tabs. Seeded with the worked-example findings.
+        needs: Excel (any recent version)
+        built_by: scripts/generate_findings_tracker.py
+        page: track/findings-tracker.md
+
+  - title: Internal Audit Planner – alternatives
+    intro: >-
+      Two other ways to build a plan. Use them only if the default does not fit; the method page explains when.
+    files:
+      - src: sample-data/internal-audit-planner/Internal_Audit_Plan_Control_List_SAMPLE.xlsx
+        desc: Simpler variant. Control List with per-site audit calendar instead of one month per audit.
+        needs: Excel for Microsoft 365 or Excel 2021+
+        built_by: scripts/generate_control_list_workbook.py
+        page: plan/formula-reference.md
+      - src: sample-data/internal-audit-planner/Internal_Audit_Plan_SAMPLE.xlsx
+        desc: Manual tiered plan (1 – High, 2 – Medium, 3 – Standard) with Plan, Calendar and Key tabs. No formulas.
+        needs: Excel, Google Sheets or LibreOffice
+        built_by: scripts/generate_internal_audit_plan.py
+        page: plan/alternative-tiered-plan.md
+      - src: sample-data/internal-audit-planner/plan.csv
+        desc: CSV copy of the tiered plan's Plan tab.
+        needs: Any spreadsheet or text editor
+        built_by: scripts/generate_internal_audit_plan.py
+        page: plan/alternative-tiered-plan.md
+      - src: sample-data/internal-audit-planner/calendar.csv
+        desc: CSV copy of the tiered plan's Calendar tab (one row per control-month).
+        needs: Any spreadsheet or text editor
+        built_by: scripts/generate_internal_audit_plan.py
+        page: plan/alternative-tiered-plan.md
+
+  - title: Dashboard sample data
+    intro: >-
+      Fictional Continual Improvement Plan workbook for prototyping the Power BI report before you connect live data.
+    files:
+      - src: sample-data/Continual_Improvement_Plan_SAMPLE.xlsx
+        desc: Internal Audit Findings (61 fictional findings), Control Maturity (93 Annex A controls × four entities), Risk Theme Mapping and Owners tabs.
+        needs: Excel; Power BI Desktop to build the report
+        built_by: scripts/generate_sample_data.py
+        page: dashboard/source-workbook.md
+      - src: sample-data/findings.csv
+        desc: CSV copy of Internal Audit Findings.
+        needs: Any spreadsheet or text editor
+        built_by: scripts/generate_sample_data.py
+        page: dashboard/source-workbook.md
+      - src: sample-data/control_maturity.csv
+        desc: CSV copy of Control Maturity (wide layout, before the Power Query unpivot).
+        needs: Any spreadsheet or text editor
+        built_by: scripts/generate_sample_data.py
+        page: dashboard/source-workbook.md
+      - src: sample-data/risk_theme_mapping.csv
+        desc: CSV copy of Risk Theme Mapping.
+        needs: Any spreadsheet or text editor
+        built_by: scripts/generate_sample_data.py
+        page: dashboard/source-workbook.md
+      - src: sample-data/owners.csv
+        desc: CSV copy of Owners.
+        needs: Any spreadsheet or text editor
+        built_by: scripts/generate_sample_data.py
+        page: dashboard/source-workbook.md
+
+  - title: Power BI theme and DAX
+    files:
+      - src: theme/powerbi-theme.json
+        desc: Importable Power BI theme (View → Browse for themes).
+        needs: Power BI Desktop
+        page: dashboard/theme-and-style.md
+      - src: dax/measures.dax
+        desc: Full measure set, including the audit-coverage measures. Paste into a measures table.
+        needs: Power BI Desktop
+        page: report/kpis-and-kris.md
+
+  - title: Power Query (M) scripts
+    intro: >-
+      Paste each into a blank query in Power BI Desktop after creating the parameters. Query names are in the first
+      comment of each file.
+    files:
+      - src: powerquery/01-parameters.m
+        desc: Parameters and a source-workbook staging note.
+        needs: Power BI Desktop
+        page: dashboard/data-model.md
+      - src: powerquery/02-findings.m
+        desc: Fact Findings.
+        needs: Power BI Desktop
+        page: dashboard/data-model.md
+      - src: powerquery/03-control-maturity.m
+        desc: Fact Control Maturity (unpivots the entity blocks).
+        needs: Power BI Desktop
+        page: dashboard/data-model.md
+      - src: powerquery/04-date-table.m
+        desc: Dim Date.
+        needs: Power BI Desktop
+        page: dashboard/data-model.md
+      - src: powerquery/05-controls.m
+        desc: Dim Control.
+        needs: Power BI Desktop
+        page: dashboard/data-model.md
+      - src: powerquery/06-entities.m
+        desc: Dim Entity.
+        needs: Power BI Desktop
+        page: dashboard/data-model.md
+      - src: powerquery/07-owners.m
+        desc: Dim Owner.
+        needs: Power BI Desktop
+        page: dashboard/data-model.md
+      - src: powerquery/08-risk-themes.m
+        desc: Dim Risk Theme.
+        needs: Power BI Desktop
+        page: dashboard/data-model.md
+      - src: powerquery/09-audit-log.m
+        desc: Fact Audit Log (optional; feeds the audit-coverage measures).
+        needs: Power BI Desktop
+        page: report/kpis-and-kris.md
+
+  - title: Generator scripts
+    intro: >-
+      Python 3 with openpyxl and python-docx (pip install -r scripts/requirements.txt). Needed only if you want to
+      regenerate the samples. Run from the repository root.
+    files:
+      - src: scripts/requirements.txt
+        desc: Python packages for the generators.
+        needs: Python 3.10+
+      - src: scripts/generate_control_based_workbook.py
+        desc: Builds the default plan workbook and the worked-schedule page (python3 scripts/generate_control_based_workbook.py --page).
+        needs: Python 3.10+
+        page: plan/worked-schedule.md
+      - src: scripts/build_audit_template.py
+        desc: Builds the Word report template and the pre-filled example (use --force to overwrite).
+        needs: Python 3.10+
+        page: run/audit-report-template.md
+      - src: scripts/generate_findings_tracker.py
+        desc: Builds the findings tracker template.
+        needs: Python 3.10+
+        page: track/findings-tracker.md
+      - src: scripts/generate_internal_audit_plan.py
+        desc: Builds the tiered plan, the location matrix, the matrix preview and the process template.
+        needs: Python 3.10+
+        page: plan/location-matrix.md
+      - src: scripts/generate_control_list_workbook.py
+        desc: Builds the Control List workbook.
+        needs: Python 3.10+
+        page: plan/formula-reference.md
+      - src: scripts/generate_sample_data.py
+        desc: Builds the dashboard sample workbook and CSVs.
+        needs: Python 3.10+
+        page: dashboard/source-workbook.md
+
+# Old download URLs that must keep working after the 2026-12-10 restructure.
+# `url` is relative to the site root.
+legacy:
+  - url: downloads/Internal_Audit_Report_TEMPLATE.docx
+    src: archive/2026-12-10-restructure/sample-data/internal-audit-planner/Internal_Audit_Report_TEMPLATE.docx
+  - url: internal-audit-planner/downloads/Control_Based_Audit_Template_ISO27001_2022_DRAFT.docx
+    src: sample-data/internal-audit-planner/Control_Based_Audit_Template_ISO27001_2022_DRAFT.docx
+  - url: internal-audit-planner/downloads/Control_Based_Audit_Template_EXAMPLE_2027-7.docx
+    src: sample-data/internal-audit-planner/Control_Based_Audit_Template_EXAMPLE_2027-7.docx

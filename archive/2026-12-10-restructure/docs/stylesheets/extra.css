@@ -1,0 +1,173 @@
+/* Neutral executive palette, aligned with the Power BI theme (navy / ink). */
+:root {
+  --md-primary-fg-color: #1B365D;
+  --md-primary-fg-color--light: #2E6B8A;
+  --md-primary-fg-color--dark: #12243E;
+  --md-accent-fg-color: #2E6B8A;
+  --md-accent-fg-color--transparent: rgba(46, 107, 138, 0.1);
+  --md-typeset-a-color: #2E6B8A;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #2E6B8A;
+  --md-primary-fg-color--light: #4A9BB4;
+  --md-primary-fg-color--dark: #1B365D;
+  --md-accent-fg-color: #4A9BB4;
+  --md-typeset-a-color: #4A9BB4;
+}
+
+.md-typeset h1,
+.md-typeset h2 {
+  font-weight: 600;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: #1B365D;
+  color: #ffffff;
+}
+
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th {
+  background-color: #2E6B8A;
+}
+
+
+/* Transposed location-matrix preview: sticky first columns, priority fills. */
+.matrix-scroll {
+  overflow: auto;
+  max-height: 70vh;
+  margin: 0.8rem 0 1.2rem;
+  border: 1px solid var(--md-default-fg-color--lightest, #d0d5da);
+  border-radius: 4px;
+}
+
+.matrix-preview {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.72rem;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.matrix-preview th,
+.matrix-preview td {
+  padding: 0.35rem 0.55rem;
+  border-right: 1px solid var(--md-default-fg-color--lightest, #e6e8eb);
+  border-bottom: 1px solid var(--md-default-fg-color--lightest, #e6e8eb);
+  vertical-align: top;
+}
+
+.matrix-preview thead th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background-color: #1B365D;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.matrix-preview tbody th,
+.matrix-preview thead th:nth-child(1),
+.matrix-preview thead th:nth-child(2) {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background-color: var(--md-default-bg-color, #ffffff);
+}
+
+.matrix-preview thead th:nth-child(1),
+.matrix-preview thead th:nth-child(2) {
+  z-index: 4;
+  background-color: #1B365D;
+  color: #ffffff;
+}
+
+.matrix-preview tbody th {
+  min-width: 4.2rem;
+  font-weight: 600;
+}
+
+.matrix-preview td:nth-child(2),
+.matrix-preview thead th:nth-child(2) {
+  position: sticky;
+  left: 4.2rem;
+  min-width: 16rem;
+  max-width: 22rem;
+  white-space: normal;
+}
+
+.matrix-preview tbody td:nth-child(2) {
+  position: sticky;
+  left: 4.2rem;
+  z-index: 2;
+  background-color: var(--md-default-bg-color, #ffffff);
+  white-space: normal;
+}
+
+.matrix-preview .matrix-high {
+  background-color: #F4C7C3;
+  color: #9C2B27;
+}
+
+.matrix-preview .matrix-medium {
+  background-color: #FCE8B2;
+  color: #8A5A00;
+}
+
+.matrix-preview .matrix-standard {
+  background-color: #C8E6C9;
+  color: #1E6B3A;
+}
+
+.matrix-preview .matrix-na {
+  background-color: #E6E8EB;
+  color: #5B6770;
+  font-style: italic;
+}
+
+[data-md-color-scheme="slate"] .matrix-preview thead th,
+[data-md-color-scheme="slate"] .matrix-preview thead th:nth-child(1),
+[data-md-color-scheme="slate"] .matrix-preview thead th:nth-child(2) {
+  background-color: #2E6B8A;
+}
+
+[data-md-color-scheme="slate"] .matrix-preview tbody th,
+[data-md-color-scheme="slate"] .matrix-preview tbody td:nth-child(2) {
+  background-color: var(--md-default-bg-color);
+}
+
+.matrix-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin: 0.4rem 0 1rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--md-default-fg-color--lightest, #d0d5da);
+  border-radius: 4px;
+  background: var(--md-code-bg-color, #f5f7f9);
+}
+
+.matrix-toolbar label {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.matrix-toolbar-hint {
+  color: var(--md-default-fg-color--light, #5b6770);
+  font-size: 0.85em;
+}
+
+.matrix-preview .matrix-full-desc {
+  display: none;
+}
+
+body:has(#matrix-show-full:checked) .matrix-preview .matrix-full-desc {
+  display: table-cell;
+  white-space: normal;
+  min-width: 16rem;
+  max-width: 28rem;
+}
+
+body:has(#matrix-show-full:checked) .matrix-preview thead th.matrix-full-desc {
+  display: table-cell;
+}

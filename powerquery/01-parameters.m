@@ -58,6 +58,22 @@
 // #date(2024, 1, 1) meta [IsParameterQuery = true, Type = type date, IsParameterQueryRequired = false]
 
 // -----------------------------------------------------------------------------
+// Name:        pTrackerPath     (optional; only for Fact Audit Log)
+// Type:        Text
+// Description: Path or URL of the findings tracker workbook
+//              (Findings_Tracker_TEMPLATE.xlsx or your copy). If your findings
+//              and audit log live in the same workbook, set it to pWorkbookPath.
+// -----------------------------------------------------------------------------
+// "C:\Data\Findings_Tracker.xlsx" meta [IsParameterQuery = true, Type = type text, IsParameterQueryRequired = false]
+
+// -----------------------------------------------------------------------------
+// Name:        pAuditLogSheet     (optional; only for Fact Audit Log)
+// Type:        Text
+// Default:     Audit Log
+// -----------------------------------------------------------------------------
+// "Audit Log" meta [IsParameterQuery = true, Type = type text, IsParameterQueryRequired = false]
+
+// -----------------------------------------------------------------------------
 // Name:        pEndDate     (optional)
 // Type:        Date
 // Description: Last date in Dim Date. Leave unset to use 31 December of next year.

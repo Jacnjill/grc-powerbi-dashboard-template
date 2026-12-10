@@ -1,6 +1,11 @@
 MIT License
 
-Copyright (c) 2026 the repository owner
+This licence covers the code in this repository (scripts, Power Query, DAX, theme JSON,
+hooks and site configuration). The documentation and templates are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Jacnjill
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

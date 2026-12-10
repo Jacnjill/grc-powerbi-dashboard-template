@@ -1,10 +1,10 @@
-site_name: GRC Power BI dashboard template
-site_description: A reusable Power BI template for an executive ISO 27001 continual improvement and internal audit dashboard.
+site_name: ISO 27001 assurance kit
+site_description: A generic ISO/IEC 27001:2022 assurance kit – a control-based internal audit planner, audit templates, a findings tracker and a Power BI dashboard.
 site_url: https://jacnjill.github.io/grc-powerbi-dashboard-template/
 repo_url: https://github.com/Jacnjill/grc-powerbi-dashboard-template
 repo_name: Jacnjill/grc-powerbi-dashboard-template
 edit_uri: edit/main/docs/
-copyright: Released under the MIT Licence. Sample data is fictional and is not live evidence.
+copyright: Code under the MIT Licence; documentation and templates under CC BY 4.0. Sample data is fictional and is not live evidence.
 
 theme:
   name: material
@@ -30,7 +30,6 @@ theme:
     code: Roboto Mono
   features:
     - navigation.sections
-    - navigation.expand
     - navigation.top
     - navigation.footer
     - search.highlight
@@ -44,12 +43,39 @@ theme:
 hooks:
   - hooks.py
 
+# Strict builds fail on broken internal links and anchors.
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
 exclude_docs: |
-  internal-audit-planner/includes/**
+  includes/**
 
 plugins:
   - search:
       lang: en
+  - tags
+  - redirects:
+      redirect_maps:
+        01-source-workbook-spec.md: dashboard/source-workbook.md
+        02-data-model.md: dashboard/data-model.md
+        03-report-pages.md: report/report-pages.md
+        04-risk-candidate-rules.md: track/risk-candidate-rules.md
+        05-theme-and-style.md: dashboard/theme-and-style.md
+        06-build-checklist.md: dashboard/build-checklist.md
+        internal-audit-planner/index.md: plan/index.md
+        internal-audit-planner/method.md: plan/method.md
+        internal-audit-planner/how-to-use.md: plan/build-the-plan.md
+        internal-audit-planner/how-it-was-built.md: plan/formula-reference.md
+        internal-audit-planner/control-based-schedule.md: plan/worked-schedule.md
+        internal-audit-planner/audit-schedule-formulas.md: plan/schedule-formulas.md
+        internal-audit-planner/audit-report-template.md: run/audit-report-template.md
+        internal-audit-planner/template-and-process.md: run/audit-process.md
+        internal-audit-planner/sample-plan.md: plan/alternative-tiered-plan.md
+        internal-audit-planner/location-matrix.md: plan/location-matrix.md
+        internal-audit-planner/downloads.md: downloads.md
 
 extra:
   comments: true
@@ -64,6 +90,7 @@ extra_css:
 markdown_extensions:
   - admonition
   - attr_list
+  - def_list
   - md_in_html
   - tables
   - toc:
@@ -90,23 +117,56 @@ markdown_extensions:
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
 nav:
-  - Home: index.md
-  - Source workbook: 01-source-workbook-spec.md
-  - Data model: 02-data-model.md
-  - Report pages: 03-report-pages.md
-  - Risk-candidate rules: 04-risk-candidate-rules.md
-  - Theme and style: 05-theme-and-style.md
-  - Build checklist: 06-build-checklist.md
-  - Internal Audit Planner:
-      - Overview: internal-audit-planner/index.md
-      - Method: internal-audit-planner/method.md
-      - How to use the template: internal-audit-planner/how-to-use.md
-      - How it was built: internal-audit-planner/how-it-was-built.md
-      - Control-based schedule: internal-audit-planner/control-based-schedule.md
-      - Audit Schedule (Auto): internal-audit-planner/audit-schedule-formulas.md
-      - Audit report template: internal-audit-planner/audit-report-template.md
-      - Audit template and process: internal-audit-planner/template-and-process.md
-      - Sample plan: internal-audit-planner/sample-plan.md
-      - Location matrix: internal-audit-planner/location-matrix.md
-      - Downloads: internal-audit-planner/downloads.md
+  - Start here:
+      - What this kit is: index.md
+      - Choose your path: start-here/choose-your-path.md
+      - Worked example: start-here/worked-example.md
+      - Small-business quick start: start-here/smb-quick-start.md
+      - Glossary: start-here/glossary.md
+      - Roles:
+          - CISO / Head of Security: roles/ciso.md
+          - GRC / ISMS analyst: roles/grc-analyst.md
+          - Internal auditor: roles/internal-auditor.md
+          - Control owner / auditee: roles/control-owner.md
+          - Risk manager: roles/risk-manager.md
+          - Privacy officer / DPO: roles/privacy-officer.md
+          - Security engineer: roles/security-engineer.md
+          - Small-business owner: roles/smb-owner.md
+  - Plan your audit programme:
+      - Concepts: plan/index.md
+      - Method: plan/method.md
+      - Build the plan in Excel: plan/build-the-plan.md
+      - Formula reference: plan/formula-reference.md
+      - Worked schedule: plan/worked-schedule.md
+      - Schedule the year (Excel formulas): plan/schedule-formulas.md
+      - Link the plan to the SoA: plan/soa-link-up.md
+      - Location matrix: plan/location-matrix.md
+      - "Alternative: manual tiered plan": plan/alternative-tiered-plan.md
+  - Run an audit:
+      - Audit process: run/audit-process.md
+      - Audit report template: run/audit-report-template.md
+      - Auditee guide: run/auditee-guide.md
+      - Technical evidence guide: run/technical-evidence-guide.md
+      - Follow-up and closure: run/follow-up-and-closure.md
+      - Timescales: run/timescales.md
+  - Track findings and risks:
+      - Findings tracker: track/findings-tracker.md
+      - Finding codes and mapping: track/finding-codes.md
+      - Risk-candidate rules: track/risk-candidate-rules.md
+      - Risk workshop: track/risk-workshop.md
+      - Privacy lens: track/privacy-lens.md
+  - Report to the board:
+      - KPIs and KRIs: report/kpis-and-kris.md
+      - Dashboard report pages: report/report-pages.md
+      - Management review pack: report/management-review.md
+  - Build the dashboard:
+      - Source workbook specification: dashboard/source-workbook.md
+      - Data model: dashboard/data-model.md
+      - Theme and style: dashboard/theme-and-style.md
+      - Build checklist: dashboard/build-checklist.md
   - Downloads: downloads.md
+  - About:
+      - Pages by role: about/tags.md
+      - Changelog: about/changelog.md
+      - Licence: about/licence.md
+      - Contributing and feedback: about/contributing.md

@@ -1,9 +1,9 @@
 {% if page.meta.comments %}
   <h2 id="__comments">{{ lang.t("meta.comments") }}</h2>
-  <!-- Comments use giscus (GitHub Discussions). The giscus GitHub App must be
-       installed on this repository: https://github.com/apps/giscus
-       The Comments category could not be created via API; this site uses the
-       default Announcements category (announcement format, which giscus recommends). -->
+  <!-- Comments use giscus (GitHub Discussions); the giscus GitHub App must be
+       installed on the repository. To move comments to a dedicated category,
+       create it in the repository's Discussions settings and update
+       data-category and data-category-id below. -->
   <script src="https://giscus.app/client.js"
           data-repo="Jacnjill/grc-powerbi-dashboard-template"
           data-repo-id="R_kgDOVqxk-Q"

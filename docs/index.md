@@ -4,74 +4,64 @@ hide:
   - footer
 ---
 
-# GRC Power BI dashboard template
+# ISO 27001 assurance kit
 
-A reusable Power BI template for an **executive ISO 27001 continual improvement and internal audit dashboard**, fed from a single Excel workbook (typically a *Continual Improvement Plan*).
+A free, generic kit for running an **ISO/IEC 27001:2022 internal audit programme** and showing leadership whether it is changing anything. It has two halves that share one data set:
 
-This site is the documentation for a **design and build kit**, not a pre-built `.pbix`. Use it to stand up a four-page executive report from a well-structured workbook, then point the same model at your own data.
+- An **Internal Audit Planner**: a control-based, three-year audit programme in Excel, a Word report template filled by mail merge, and a generic audit process.
+- A **Power BI dashboard** design: a source-workbook specification, a star-schema model, Power Query and DAX, a theme and a four-page executive report.
 
-All placeholders are generic (`<Entity>`, `<Country>`, `<Owner>`). There is no client or organisation-specific content. Every sample record is clearly marked as fictional.
+The **findings tracker** joins the two. Audit reports feed it; the dashboard reads it.
+
+All examples belong to a fictional organisation, **Example Org** (entities HQ, Entity A, Entity B and Entity C). Every sample record is marked as fictional. Nothing here is from a real organisation.
+
+## How the pieces fit
+
+```mermaid
+flowchart LR
+    P[Plan the programme] --> R[Run each audit]
+    R --> T[Track findings and risks]
+    T --> B[Report to the board]
+    T -.next year's priorities.-> P
+    D[Build the dashboard] --> B
+```
+
+In words: you **plan** a three-year programme from previous results; you **run** one audit per control and issue a report; you **track** its findings, trails and risk candidates in one register; and you **report** progress to leadership through the dashboard. Open findings and trails raise the control's priority in next year's plan.
+
+## Start here
+
+- **New to this?** Read [choose your path](start-here/choose-your-path.md) and pick your role.
+- **Want to see it working?** Follow the [worked example](start-here/worked-example.md): one control from plan to dashboard.
+- **Small organisation, no Power BI?** Use the [small-business quick start](start-here/smb-quick-start.md).
+- **Unfamiliar term?** See the [glossary](start-here/glossary.md).
+- **Just want the files?** Go to [downloads](downloads.md).
 
 ## What you get
 
-- A [source workbook specification](01-source-workbook-spec.md) and a column-mapping table to complete against your own headings
-- A [star-schema data model](02-data-model.md) and example Power Query (M) scripts
-- A full [DAX measure set](downloads.md)
-- A [four-page report specification](03-report-pages.md)
-- Configurable [risk-candidate rules](04-risk-candidate-rules.md) and a heat-map method
-- An [executive colour theme](05-theme-and-style.md), including a valid Power BI theme file
-- [Fictional sample data](downloads.md) so you can prototype before connecting a live workbook
-- A step-by-step [Desktop build, publishing and reuse checklist](06-build-checklist.md)
-- A [control-based Internal Audit Planner](internal-audit-planner/index.md), with a fictional sample plan, location matrix, calendar and Word templates
+The table below lists the main outputs and where each is explained.
 
-## Quick start
+| Area | What you get |
+| --- | --- |
+| [Plan your audit programme](plan/index.md) | A method, a formula-driven workbook (116 clauses and controls, 2027–2029), Excel 365 schedule formulas, an SoA link-up and a location matrix. |
+| [Run an audit](run/audit-process.md) | A process template, a mail-merge report template, an auditee guide, a technical evidence guide, and follow-up, closure and timescale rules. |
+| [Track findings and risks](track/findings-tracker.md) | A findings and nonconformity tracker, a code mapping from audit results to dashboard types, risk-candidate rules, a risk workshop pack and a privacy lens. |
+| [Report to the board](report/kpis-and-kris.md) | KPI and KRI definitions with owners and thresholds, four report pages, and a management-review pack. |
+| [Build the dashboard](dashboard/source-workbook.md) | The source workbook specification, data model, theme and a build checklist. |
 
-1. Download the [sample workbook](downloads/Continual_Improvement_Plan_SAMPLE.xlsx) (or clone the [repository](https://github.com/Jacnjill/grc-powerbi-dashboard-template)).
-2. Fill in the **column-mapping table** in the [source workbook specification](01-source-workbook-spec.md) against your real workbook.
-3. Open Power BI Desktop, create the parameters from the [Power Query examples](downloads.md), and add the remaining queries.
-4. Paste the measures from [`measures.dax`](downloads/measures.dax) into the model.
-5. Import [`powerbi-theme.json`](downloads/powerbi-theme.json) (**View → Browse for themes**).
-6. Build the four report pages from the [page specification](03-report-pages.md).
-7. Work through the [build checklist](06-build-checklist.md) before publishing.
-
-The [Internal Audit Planner](internal-audit-planner/index.md) is a separate kit in the same repository: a method, a sample 2027–2029 control-based audit plan, a location-by-control matrix, and generic report and process templates. It does not require Power BI.
-
-If your column names differ, keep the mapping table as the single source of truth and rename columns in Power Query. Leave the DAX names and page specifications unchanged where you can.
-
-## What the dashboard is for
-
-Leadership should be able to see, at a glance:
-
-- How many findings are open, overdue and closed on time
-- Where findings sit by type (nonconformity, opportunity for improvement, gap, observation), severity and entity
-- Whether named owners are closing actions to target — a direct measure of whether change is actually happening
-- Which strategic risk themes are accumulating findings, and which are credible **candidates** for the risk register
-- How control maturity compares across entities, and where low maturity coincides with open nonconformities
-
-ISO 27001 asks whether a process exists. This dashboard is designed to show whether the process is changing anything.
+The dashboard half is a **design and build kit**, not a pre-built `.pbix`: you build the report in Power BI Desktop from the specification, against the sample data first and then your own.
 
 ## Design principles
 
-- **Generic and reusable.** Swap the workbook path, sheet names and column map. Leave measures and page layouts alone where possible.
-- **Star schema.** Fact tables connect through shared dimensions (Date, Control, Entity, Owner, Risk Theme). Do not relate the two fact tables to each other.
-- **Evidence over assertion.** Measures prefer dates and status over narrative fields.
-- **Promotion, not automation.** Risk-candidate flags are decision support. A person still decides whether to raise an item on the risk register.
-
-## Finding types
-
-| Code | Meaning |
-| --- | --- |
-| NC | Nonconformity — a control or requirement is not met |
-| OFI | Opportunity for improvement — the control works, but could be stronger |
-| Gap | A required control or process is missing or incomplete |
-| OBS | Observation — a noteworthy point that is not (yet) an NC or OFI |
-
-These codes are the template default. If your workbook uses different labels, map them in Power Query to these four values so the measures keep working.
+- **One row per control.** Every clause and Annex A control is planned, tested and concluded on its own.
+- **One register.** Findings live in one tracker, with the dashboard's column names, so nothing is re-keyed.
+- **Evidence over assertion.** Measures use dates and status, not narrative fields.
+- **Promotion, not automation.** Risk-candidate flags are decision support. A person decides what goes on the risk register.
+- **Generic and reusable.** Swap names, paths and column maps; leave measures and layouts alone where you can.
 
 ## Licence and disclaimer
 
-Released under the [MIT Licence](https://github.com/Jacnjill/grc-powerbi-dashboard-template/blob/main/LICENSE).
+Code is under the MIT Licence; documentation and templates are under CC BY 4.0. See the [licence](about/licence.md) page.
 
-This template is a technical starting point for a management-system dashboard. It is not legal, audit or certification advice. Sample data is entirely fictional and must not be used as live evidence.
+This kit is a technical starting point. It is not legal, audit or certification advice, and it does not reproduce the ISO/IEC 27001 standard, which you need to buy. Sample data is entirely fictional and must not be used as live evidence.
 
-Comments on each page of this site are stored as [GitHub Discussions](https://github.com/Jacnjill/grc-powerbi-dashboard-template/discussions) (via giscus).
+Questions and suggestions are welcome: see [contributing and feedback](about/contributing.md). Comments on each page are stored as [GitHub Discussions](https://github.com/Jacnjill/grc-powerbi-dashboard-template/discussions) (via giscus).

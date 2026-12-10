@@ -26,11 +26,22 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install documentation dependencies
-        run: pip install -r requirements-docs.txt
+      - name: Install dependencies
+        run: pip install -r requirements-docs.txt -r scripts/requirements.txt
+
+      # The .xlsx and .docx outputs carry build timestamps, so only text outputs are compared.
+      - name: Check generated files are up to date
+        run: |
+          python scripts/generate_sample_data.py
+          python scripts/generate_control_based_workbook.py --page
+          python scripts/generate_control_list_workbook.py
+          python scripts/generate_internal_audit_plan.py
+          python scripts/generate_findings_tracker.py
+          python scripts/build_audit_template.py --force
+          git diff --exit-code -- '*.csv' '*.md'
 
       - name: Build the site
-        run: mkdocs build --strict
+        run: python -m mkdocs build --strict
 
       - name: Upload the Pages artefact
         uses: actions/upload-pages-artifact@v3

@@ -145,31 +145,31 @@ CONTROLS = [
 ]
 
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep"]
-ENTITIES = ["UK", "FR", "DE", "ES"]
+ENTITIES = ["HQ", "EA", "EB", "EC"]
 SITES = {  # site -> entity (Example Org)
-    "HQ (UK)": "UK", "UK Site A": "UK",
-    "Entity FR office": "FR",
-    "Entity DE Site 1": "DE", "Entity DE Site 2": "DE",
-    "Entity ES office": "ES",
+    "HQ": "HQ", "HQ Site 2": "HQ",
+    "Entity A office": "EA",
+    "Entity B Site 1": "EB", "Entity B Site 2": "EB",
+    "Entity C office": "EC",
 }
-# Function-based audit list: title, scope, usual month per site/entity (no FR/DE/ES in Jul/Aug)
+# Function-based audit list: title, scope, usual month per site/entity (no overseas entity in Jul/Aug)
 AUDITS = [
-    ("ISMS Management", "Central", {"HQ (UK)": "Jan"}),
-    ("ISMS Performance and Improvement", "Central", {"HQ (UK)": "Feb"}),
-    ("Access Control", "Central", {"HQ (UK)": "Mar"}),
-    ("IT Operations", "Central", {"HQ (UK)": "Apr"}),
-    ("Software Engineering", "Central", {"HQ (UK)": "May"}),
-    ("Incident Management", "Central", {"HQ (UK)": "Jun"}),
-    ("Business Continuity", "Central", {"HQ (UK)": "Jul"}),
-    ("Change Management", "Central", {"HQ (UK)": "Aug"}),
-    ("Supplier Management", "Per entity", {"UK": "Mar", "FR": "Apr", "DE": "Jun", "ES": "May"}),
-    ("HR Security", "Per entity", {"UK": "Feb", "FR": "Apr", "DE": "Jun", "ES": "May"}),
-    ("Data Protection", "Per entity", {"UK": "Jul", "FR": "Apr", "DE": "Jun", "ES": "May"}),
-    ("Asset Management", "Per entity", {"UK": "Aug", "FR": "Apr", "DE": "Jun", "ES": "May"}),
-    ("Physical Security", "Per site", {"HQ (UK)": "Sep", "UK Site A": "Sep", "Entity FR office": "Apr",
-                                        "Entity DE Site 1": "Jun", "Entity DE Site 2": "Jun", "Entity ES office": "May"}),
-    ("Local IT", "Per site", {"HQ (UK)": "Sep", "UK Site A": "Sep", "Entity FR office": "Apr",
-                               "Entity DE Site 1": "Jun", "Entity DE Site 2": "Jun", "Entity ES office": "May"}),
+    ("ISMS Management", "Central", {"HQ": "Jan"}),
+    ("ISMS Performance and Improvement", "Central", {"HQ": "Feb"}),
+    ("Access Control", "Central", {"HQ": "Mar"}),
+    ("IT Operations", "Central", {"HQ": "Apr"}),
+    ("Software Engineering", "Central", {"HQ": "May"}),
+    ("Incident Management", "Central", {"HQ": "Jun"}),
+    ("Business Continuity", "Central", {"HQ": "Jul"}),
+    ("Change Management", "Central", {"HQ": "Aug"}),
+    ("Supplier Management", "Per entity", {"HQ": "Mar", "EA": "Apr", "EB": "Jun", "EC": "May"}),
+    ("HR Security", "Per entity", {"HQ": "Feb", "EA": "Apr", "EB": "Jun", "EC": "May"}),
+    ("Data Protection", "Per entity", {"HQ": "Jul", "EA": "Apr", "EB": "Jun", "EC": "May"}),
+    ("Asset Management", "Per entity", {"HQ": "Aug", "EA": "Apr", "EB": "Jun", "EC": "May"}),
+    ("Physical Security", "Per site", {"HQ": "Sep", "HQ Site 2": "Sep", "Entity A office": "Apr",
+                                        "Entity B Site 1": "Jun", "Entity B Site 2": "Jun", "Entity C office": "May"}),
+    ("Local IT", "Per site", {"HQ": "Sep", "HQ Site 2": "Sep", "Entity A office": "Apr",
+                               "Entity B Site 1": "Jun", "Entity B Site 2": "Jun", "Entity C office": "May"}),
 ]
 SCOPE = {t: s for t, s, _ in AUDITS}
 
@@ -291,7 +291,7 @@ def build() -> Path:
         "RULES",
         "Priority: NC/trail count above 0 = High; otherwise any OFI, or a clause = Medium; otherwise Low. Use 'Priority override' for a manual bump and write the reason.",
         "Frequency in 2027-2029: High every year; Medium twice; Low once. The rotation column spreads Medium and Low controls evenly across the three years.",
-        "Calendar: January to September only; no fieldwork at Entity FR, Entity DE or Entity ES in July or August.",
+        "Calendar: January to September only; no fieldwork at Entity A, Entity B or Entity C in July or August.",
         "",
         "Licence: MIT (same as the repository). See HOW-IT-WAS-BUILT on the documentation site for every formula explained.",
     ]
@@ -307,7 +307,7 @@ def build() -> Path:
     cols = {"A": ("Audit Title", [t for t, _, _ in AUDITS]), "B": ("Scope", [s for _, s, _ in AUDITS]),
             "D": ("Priority", ["High", "Medium", "Low"]), "E": ("Result code", list(CODES)),
             "F": ("Entity", ENTITIES), "G": ("Site", list(SITES)), "H": ("Month (Jan-Sep)", MON),
-            "I": ("Location", ["Central", "Local"])}
+            "I": ("Operation", ["Central", "Local"])}
     for col, (h, vals) in cols.items():
         ls[f"{col}1"] = h
         ls[f"{col}1"].font, ls[f"{col}1"].fill = WF, HDR
@@ -340,7 +340,7 @@ def build() -> Path:
     cl = wb.create_sheet("Control List", 1)
     cl["A1"] = "Control List - one row per clause and Annex A control. Yellow cells are inputs; everything else is a formula."
     cl["A1"].font = Font(bold=True)
-    heads = ["#", "Control ID", "Control / clause name", "Theme", "Location", "NC/Trail count", "OFI count", "Suggested priority",
+    heads = ["#", "Control ID", "Control / clause name", "Theme", "Operation", "NC/Trail count", "OFI count", "Suggested priority",
              "Priority override (input)", "Priority (final)", "Priority reason", "Previous audits", "Audit IDs", "Suggested home audit",
              "Home audit (final)", "Rotation", "2027", "2028", "2029"]
     header(cl, 2, heads, [4, 9, 44, 13, 9, 8, 7, 10, 10, 10, 34, 40, 30, 28, 28, 8, 6, 6, 6])
@@ -388,7 +388,7 @@ def build() -> Path:
         ac.cell(i, 1, y); ac.cell(i, 2, m); ac.cell(i, 3, t); ac.cell(i, 4, site)
         ac.cell(i, 5).value = ArrayFormula(f"E{i}", f'=_xlfn.TEXTJOIN(", ",TRUE,_xlfn._xlws.FILTER(ControlIDs,(HomeAudit=C{i})*(CHOOSE(A{i}-2026,Y2027,Y2028,Y2029)="Y"),""))')
         ac.cell(i, 6, f'=IF(E{i}="",0,LEN(E{i})-LEN(SUBSTITUTE(E{i},",",""))+1)')
-        ac.cell(i, 7, "No" if ent == "UK" else "Yes")
+        ac.cell(i, 7, "No" if ent == "HQ" else "Yes")
         ac.cell(i, 8, f'=IF(AND(G{i}="Yes",OR(B{i}="Jul",B{i}="Aug")),"BREACH: international in Jul/Aug",IF(ISNA(MATCH(B{i},Lists!$H$2:$H$10,0)),"BREACH: outside Jan-Sep",IF(F{i}=0,"INFO: no controls due","OK")))')
     NC = len(cal) + 1
     ac.freeze_panes = "D2"
