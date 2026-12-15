@@ -171,3 +171,122 @@ body:has(#matrix-show-full:checked) .matrix-preview .matrix-full-desc {
 body:has(#matrix-show-full:checked) .matrix-preview thead th.matrix-full-desc {
   display: table-cell;
 }
+
+.doc-date {
+  margin: 0 0 1rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+/* 2027 audit plan month table: a normal table when there is room, stacked
+   labelled rows when the article column is narrow (phones, and desktop with
+   the side navigation open). */
+.plan-month-table {
+  container-type: inline-size;
+  container-name: plan-month;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 0.8rem 0 1.2rem;
+}
+
+.plan-month-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.plan-month-table th,
+.plan-month-table td {
+  vertical-align: top;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+.plan-month-table th:nth-child(1),
+.plan-month-table td:nth-child(1) {
+  width: 4.5rem;
+}
+
+.plan-month-table th:nth-child(3),
+.plan-month-table td:nth-child(3) {
+  width: 26%;
+}
+
+.plan-month-table th:nth-child(4),
+.plan-month-table td:nth-child(4),
+.plan-month-table th:nth-child(5),
+.plan-month-table td:nth-child(5) {
+  width: 4.75rem;
+}
+
+.plan-month-table th.num,
+.plan-month-table td.num {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.plan-month-table tr.plan-total td {
+  font-weight: 600;
+}
+
+@container plan-month (max-width: 30rem) {
+  .plan-month-table {
+    overflow-x: visible;
+  }
+
+  .plan-month-table table,
+  .plan-month-table tbody,
+  .plan-month-table tr,
+  .plan-month-table td {
+    display: block;
+    width: auto;
+  }
+
+  .plan-month-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .plan-month-table tr {
+    margin: 0 0 0.75rem;
+    padding: 0.35rem 0.75rem 0.55rem;
+    border: 1px solid var(--md-default-fg-color--lightest, #d0d5da);
+    border-radius: 4px;
+  }
+
+  .plan-month-table th,
+  .plan-month-table td {
+    width: auto;
+  }
+
+  .plan-month-table td {
+    display: grid;
+    grid-template-columns: minmax(7.5rem, 38%) 1fr;
+    gap: 0.35rem 0.75rem;
+    padding: 0.28rem 0;
+    border: 0;
+    text-align: left;
+    white-space: normal;
+  }
+
+  .plan-month-table td:empty {
+    display: none;
+  }
+
+  .plan-month-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+  }
+
+  .plan-month-table td.num {
+    text-align: left;
+    white-space: normal;
+  }
+}
