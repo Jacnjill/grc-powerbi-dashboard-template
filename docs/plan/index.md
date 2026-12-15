@@ -14,6 +14,8 @@ A reusable approach to planning ISO/IEC 27001:2022 internal audits: one row per 
 
 All sample plans and workbooks are **fictional**. They belong to a made-up organisation called Example Org and must not be used as live evidence.
 
+[2027 audit plan - 15 December 2026](2027-audit-plan.md)
+
 ## What a control-based plan is
 
 In many ISMS programmes, the audit schedule is built around departments, processes or sites: "supplier relationships this quarter", "HR next month", "a walk-round of each office in September". Each visit covers a bundle of clauses and controls, and coverage is reconstructed afterwards on a heat map or three-year overview.
@@ -56,6 +58,7 @@ In words: previous results set the plan; the plan drives one report per control;
 
 | Page | Use it to |
 | --- | --- |
+| [2027 audit plan - 15 December 2026](2027-audit-plan.md) | Read the proposed 2027 control-based plan: committed work, what waits if time allows, and what is not in 2027. |
 | [Method](method.md) | Learn the default rules: priority, rotation, operation, home audit, one month per audit, and when to audit clause 9.2. |
 | [Build the plan in Excel](build-the-plan.md) | Replace the sample with your own results, step by step. |
 | [Formula reference](formula-reference.md) | Understand every formula in the Control List workbook (the simpler variant). |
