@@ -6,6 +6,10 @@ comments: true
 
 Dated changes to the kit, newest first. Pages themselves carry no dates; this page is the record.
 
+## 2026-12-15 – 2027 control-based audit plan
+
+- Added the [2027 audit plan - 15 December 2026](../plan/2027-audit-plan.md): the proposed committed plan, the list that waits until 2028 if hours are not added, and the controls not in 2027.
+
 ## 2026-12-10 – restructure (version 2.0)
 
 The site was reorganised around the audit workflow (plan, run, track, report, build) following a full site review.

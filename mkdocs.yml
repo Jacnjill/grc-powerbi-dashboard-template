@@ -134,6 +134,7 @@ nav:
           - Small-business owner: roles/smb-owner.md
   - Plan your audit programme:
       - Concepts: plan/index.md
+      - "2027 audit plan - 15 December 2026": plan/2027-audit-plan.md
       - Method: plan/method.md
       - Build the plan in Excel: plan/build-the-plan.md
       - Formula reference: plan/formula-reference.md
