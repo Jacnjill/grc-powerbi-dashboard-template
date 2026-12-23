@@ -119,6 +119,13 @@ def _downloads_tables(page) -> str:
             out.append(f"| {link}{raw} | {f['desc']}{built} | {f.get('needs', '')} | {_size(f['src'])} | "
                        f"{_last_updated(f['src'])} | {where} |")
         out.append("")
+    for folder in _manifest.get("folders", []):
+        out += [f"## {folder['title']}", ""]
+        if folder.get("intro"):
+            out += [folder["intro"].strip(), ""]
+        out += ["| Folder | What it is | You need | Explained on |", "| --- | --- | --- | --- |"]
+        where = f"[{_nav_titles[folder['page']]}]({_rel(folder['page'], page)})" if folder.get("page") else ""
+        out += [f"| [{folder['name']}]({folder['url']}) | {folder['desc']} | {folder.get('needs', '')} | {where} |", ""]
     return "\n".join(out)
 
 

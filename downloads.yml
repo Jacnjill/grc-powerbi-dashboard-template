@@ -196,6 +196,15 @@ groups:
 
 # Old download URLs that must keep working after the 2026-12-10 restructure.
 # `url` is relative to the site root.
+# Folders of templates kept in the repository. Each is listed on the Downloads page as a link.
+folders:
+  - title: 2027 audit report templates
+    name: 2027 Audit Report Word Templates (36 templates)
+    url: https://github.com/Jacnjill/grc-powerbi-dashboard-template/tree/main/templates/2027-audit-reports
+    desc: One sanitised ISO/IEC 27001:2022 control-based internal audit report template (.docx) for each of the 36 audits scheduled for 2027, with a README index. Each template is pre-filled with its Audit ID, controls, theme, audit title, entity or site and planned month.
+    needs: Microsoft Word or any .docx viewer
+    page: run/audit-report-template.md
+
 legacy:
   - url: downloads/Internal_Audit_Report_TEMPLATE.docx
     src: archive/2026-12-10-restructure/sample-data/internal-audit-planner/Internal_Audit_Report_TEMPLATE.docx
